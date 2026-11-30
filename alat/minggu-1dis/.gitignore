@@ -1,0 +1,7 @@
+a/
+out/
+*.html
+*.m4a
+*_v.mp4
+*.tmp.mp4
+render.log
