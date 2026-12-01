@@ -48,7 +48,7 @@ def main(p):
     raw = f'{tmp}/raw.mp4'; subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', raw], check=True)
     f = []
     f.append(f"drawbox=x=0:y=0:w=iw:h=520:color=black@0.35:t=fill:enable='lt(t,2.8)'")
-    f.append(dt(tmp, ep['hook'][0], 92, 170, 0, 2.8, box='0xFFD400@0.95', border=0, color='black'))
+    f.append(dt(tmp, ep['hook'][0], min(92, int(1750 / max(1, len(ep['hook'][0])))), 170, 0, 2.8, box='0xFFD400@0.95', border=0, color='black'))
     f.append(dt(tmp, ep['hook'][1], 62, 330, 0, 2.8))
     te = t - 3.2
     for a0, a1, txt in subs:
@@ -56,7 +56,7 @@ def main(p):
         if a1 - a0 < 0.15: continue
         f.append(dt(tmp, txt.upper(), 70, 1360, a0, a1, border=7))
     f.append(f"drawbox=x=0:y=ih-760:w=iw:h=520:color=black@0.45:t=fill:enable='gt(t,{te:.2f})'")
-    f.append(dt(tmp, ep['cta'][0], 62, 1180, te, t + 1, box='0xFFD400@0.95', border=0, color='black'))
+    f.append(dt(tmp, ep['cta'][0], min(62, int(1750 / max(1, len(ep['cta'][0])))), 1180, te, t + 1, box='0xFFD400@0.95', border=0, color='black'))
     f.append(dt(tmp, ep['cta'][1], 52, 1330, te, t + 1))
     f.append(dt(tmp, ep['label'], 30, 1840, border=3))
     mus = os.path.join(HERE, 'out/muzik-ceria.wav')
