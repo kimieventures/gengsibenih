@@ -58,6 +58,10 @@ def main(p):
     f.append(f"drawbox=x=0:y=ih-760:w=iw:h=520:color=black@0.45:t=fill:enable='gt(t,{te:.2f})'")
     f.append(dt(tmp, ep['cta'][0], min(62, int(1750 / max(1, len(ep['cta'][0])))), 1180, te, t + 1, box='0xFFD400@0.95', border=0, color='black'))
     f.append(dt(tmp, ep['cta'][1], 52, 1330, te, t + 1))
+    # CTA tetap dari ~3s hingga kad CTA akhir: penonton yang berminat tahu terus apa nak buat.
+    pin = ep.get('pin', 'Kalkulator PERCUMA · link di bio')
+    if pin:
+        f.append(dt(tmp, pin, min(44, int(1500 / max(1, len(pin)))), 1700, 2.85, te, box='0x5FA82E@0.92', border=0, color='white'))
     f.append(dt(tmp, ep['label'], 30, 1840, border=3))
     mus = os.path.join(HERE, 'out/muzik-ceria.wav')
     if not os.path.exists(mus):
