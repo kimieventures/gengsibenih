@@ -3,75 +3,184 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Geng Si Benih · Mula belajar</title>
-<meta name="description" content="Belajar urus duit dan saham dari kosong, BM santai. Hari 1–3 percuma.">
+<title>Geng Si Benih · Kira sendiri, percuma</title>
+<meta name="description" content="Kalkulator duit percuma dalam BM: duit kecil, kos beli 1 lot saham, dua harga emas. Tanpa daftar. Bahan pendidikan.">
+<meta property="og:title" content="Kira sendiri. Percuma. Tanpa daftar. · Geng Si Benih">
+<meta property="og:description" content="Kalkulator duit kecil, kos 1 lot saham & dua harga emas. Belajar urus duit dari kosong.">
 <style>
-:root{--bg:#FFF6E5;--ink:#3B2A1A;--muted:#5E4B37;--green:#5FA82E;--soft:#E4F3D6;--gold:#F5C04A}
+:root{--bg:#FFF6E5;--card:#fff;--ink:#2B2116;--muted:#5E4B37;--green:#4E9A28;--green-d:#3B7A1C;--soft:#E9F5DE;--gold:#FFD400;--line:#2B2116;--red:#C8473B}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:24px 16px}
-.box{max-width:440px;margin:0 auto;display:grid;gap:16px}
-h1{font-size:30px;line-height:1.15;margin:8px 0 0;text-align:center}
-.sub{text-align:center;color:var(--muted);margin:0}
-.card{background:#fff;border:2px solid var(--ink);border-radius:18px;padding:18px;box-shadow:0 4px 0 var(--ink);display:grid;gap:12px}
-.btn{display:block;text-align:center;text-decoration:none;font-weight:800;border:2px solid var(--ink);border-radius:14px;padding:15px;background:var(--green);color:#fff;box-shadow:0 3px 0 var(--ink);font-size:19px;cursor:pointer;width:100%;font-family:inherit}
-.btn.alt{background:#fff;color:var(--ink)}
-ol{margin:0;padding-left:22px}
-li{margin:4px 0}
-.dots{display:inline-block;background:var(--soft);border-radius:8px;padding:0 8px;font-weight:800}
-.note{font-size:13px;color:var(--muted);text-align:center}
-.ok{background:var(--soft);border-radius:12px;padding:10px 12px;font-weight:700;text-align:center}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:16px}
+main{max-width:460px;margin:0 auto;display:grid;gap:14px}
+.top{display:flex;align-items:center;gap:8px;font-weight:800;font-size:18px}
+h1{font-size:29px;line-height:1.15;margin:4px 0 0}
+h1 mark{background:var(--gold);padding:0 6px;border-radius:6px}
+.sub{color:var(--muted);margin:0}
+.card{background:var(--card);border:3px solid var(--line);border-radius:18px;padding:16px;box-shadow:4px 5px 0 var(--line)}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.tab{border:2px solid var(--line);background:#fff;border-radius:12px;padding:8px 4px;font:700 14px/1.2 inherit;color:var(--ink);cursor:pointer}
+.tab[aria-selected=true]{background:var(--soft);box-shadow:inset 0 -4px 0 var(--green)}
+label{display:block;font-weight:700;font-size:15px;margin:10px 0 4px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+input{width:100%;font:inherit;font-size:18px;padding:10px 12px;border:2px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+input:focus{outline:3px solid var(--gold);outline-offset:1px}
+.out{margin-top:14px;background:var(--soft);border-radius:14px;padding:12px 14px}
+.big{font-size:30px;font-weight:900;line-height:1.1}
+.big small{font-size:15px;font-weight:700;color:var(--muted)}
+.lines{margin:8px 0 0;padding:0;list-style:none;display:grid;gap:4px}
+.lines b{float:right}
+.warn{color:var(--red);font-weight:700}
+.note{font-size:13px;color:var(--muted);margin:8px 0 0}
+.cta h2{font-size:22px;margin:0 0 4px}
+.btn{display:block;width:100%;text-align:center;border:0;border-radius:14px;padding:14px;font:800 18px/1.2 inherit;color:#fff;background:var(--green);box-shadow:0 5px 0 var(--green-d);cursor:pointer;text-decoration:none;margin-top:12px}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 var(--green-d)}
+.btn[disabled]{opacity:.6}
+.ok{background:var(--soft);border-radius:12px;padding:12px;font-weight:700}
+.get{margin:8px 0 0;padding-left:20px}
+.foot{font-size:13px;color:var(--muted);text-align:center;margin:4px 0 24px}
+.link{color:var(--green-d);font-weight:700}
 [hidden]{display:none!important}
 </style>
 </head>
 <body>
-<main class="box">
-  <h1>🌱 Geng Si Benih</h1>
-  <p class="sub">Belajar urus duit &amp; saham dari kosong. Hari 1–3 percuma.</p>
+<main>
+  <div class="top">🌱 Geng Si Benih</div>
+  <div>
+    <h1 id="tajuk">Kira sendiri. <mark>Percuma.</mark> Tanpa daftar.</h1>
+    <p class="sub" id="subtajuk">Masukkan nombor korang, tengok jawapannya terus.</p>
+  </div>
 
-  <section class="card" id="biasa">
-    <p class="ok" id="tunggu">Sedang membuka kelas…</p>
-    <a class="btn" id="terus" href="#">Mula belajar ▶</a>
+  <section class="card">
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" data-t="kecil" aria-selected="true">☕ Duit kecil</button>
+      <button class="tab" role="tab" data-t="lot" aria-selected="false">📈 Kos 1 lot</button>
+      <button class="tab" role="tab" data-t="emas" aria-selected="false">🪙 Emas</button>
+    </div>
+
+    <div id="p-kecil">
+      <div class="row">
+        <div><label for="k-rm">Belanja sehari (RM)</label><input id="k-rm" type="number" inputmode="decimal" value="9" min="0" step="0.5"></div>
+        <div><label for="k-hari">Hari sebulan</label><input id="k-hari" type="number" inputmode="numeric" value="22" min="1" max="31"></div>
+      </div>
+      <div class="out">
+        <div class="big" id="k-bulan">RM0 <small>sebulan</small></div>
+        <ul class="lines"><li>Setahun <b id="k-tahun"></b></li><li>5 tahun <b id="k-5"></b></li></ul>
+        <p class="note">Jumlah mudah, tanpa faedah atau pulangan. Bukan suruh berhenti, cuma tahu ke mana duit pergi.</p>
+      </div>
+    </div>
+
+    <div id="p-lot" hidden>
+      <div class="row">
+        <div><label for="l-harga">Harga sesaham (RM)</label><input id="l-harga" type="number" inputmode="decimal" value="0.50" min="0.005" step="0.005"></div>
+        <div><label for="l-lot">Bilangan lot</label><input id="l-lot" type="number" inputmode="numeric" value="1" min="1" step="1"></div>
+      </div>
+      <div class="row">
+        <div><label for="l-pct">Brokeraj (%)</label><input id="l-pct" type="number" inputmode="decimal" value="0.1" min="0" step="0.01"></div>
+        <div><label for="l-min">Caj minimum (RM)</label><input id="l-min" type="number" inputmode="decimal" value="8" min="0" step="0.5"></div>
+      </div>
+      <div class="out">
+        <div class="big" id="l-kos">RM0 <small>kos beli</small></div>
+        <ul class="lines"><li>Nilai saham (1 lot = 100 unit) <b id="l-nilai"></b></li><li>Kos sebagai % modal <b id="l-kpct"></b></li><li>Perlu naik untuk pulang modal* <b id="l-bep"></b></li></ul>
+        <p class="note" id="l-amaran"></p>
+        <p class="note">Anggaran: brokeraj + SST 8%, yuran penjelasan 0.03%, duti setem RM1 setiap RM1,000. Kadar contoh, semak caj broker anda. *Kira kos beli + jual.</p>
+      </div>
+    </div>
+
+    <div id="p-emas" hidden>
+      <div class="row">
+        <div><label for="e-jual">Harga kedai jual (RM/g)</label><input id="e-jual" type="number" inputmode="decimal" value="460" min="1" step="1"></div>
+        <div><label for="e-beli">Harga beli balik (RM/g)</label><input id="e-beli" type="number" inputmode="decimal" value="425" min="0" step="1"></div>
+      </div>
+      <label for="e-gram">Berat (gram)</label><input id="e-gram" type="number" inputmode="decimal" value="10" min="0.1" step="0.1">
+      <div class="out">
+        <div class="big" id="e-beza">RM0 <small>hilang serta-merta</small></div>
+        <ul class="lines"><li>Beza dua harga <b id="e-pct"></b></li><li>Harga perlu naik untuk pulang modal <b id="e-bep"></b></li></ul>
+        <p class="note">Tanya DUA harga di kaunter: harga jual dan harga beli balik. Harga contoh sahaja.</p>
+      </div>
+    </div>
   </section>
 
-  <section class="card" id="dalamApp" hidden>
-    <b>Buka dalam browser dulu ye 🙏</b>
-    <p style="margin:0">Browser dalam app ini tak dapat paparkan kelas kami. Sila buka dalam Chrome atau Safari:</p>
-    <a class="btn" id="android" href="#" hidden>Buka dalam Chrome ▶</a>
-    <a class="btn" id="ios" href="#" hidden>Buka dalam Safari ▶</a>
-    <ol id="langkah">
-      <li>Tekan <span class="dots">⋯</span> atau <span class="dots">⋮</span> di penjuru atas kanan</li>
-      <li>Pilih <b>"Buka dalam browser"</b> / <b>"Open in Chrome/Safari"</b></li>
-    </ol>
-    <button class="btn alt" id="salin" type="button">Salin pautan</button>
-    <p class="note" id="disalin" hidden>Pautan disalin. Tampal dalam Chrome atau Safari.</p>
+  <section class="card cta" id="daftar">
+    <h2>Nak faham lebih dalam? 🌱</h2>
+    <p class="sub">Dapatkan kelas <b>Hari 1–3 PERCUMA</b>. Kami hantar pautan masuk ke e-mel, tekan sekali, terus belajar. Tiada kata laluan.</p>
+    <ul class="get"><li>Cara Bursa berfungsi dari kosong (lot, CDS, broker)</li><li>Kalkulator kos & latihan kira sendiri</li><li>Cara kenal tanda scam pelaburan</li></ul>
+    <form id="f" novalidate>
+      <label for="email">E-mel</label><input id="email" type="email" inputmode="email" autocomplete="email" placeholder="nama@contoh.com" required>
+      <label for="nama">Nama (pilihan)</label><input id="nama" type="text" autocomplete="given-name" maxlength="60">
+      <button class="btn" id="hantar" type="submit">Hantar pautan percuma ke e-mel saya ▶</button>
+      <p class="note warn" id="salah" hidden>Semak semula e-mel tu ye.</p>
+    </form>
+    <div class="ok" id="siap" hidden>✅ Dah hantar! Buka e-mel <span id="ke"></span> dan tekan butang <b>"Masuk kelas"</b>. Tak jumpa? Semak folder Spam / Promosi.</div>
+    <p class="note">Dah jadi ahli? <a class="link" id="masuk" href="#">Log masuk di sini</a></p>
   </section>
 
-  <p class="note">Bahan pendidikan, bukan nasihat pelaburan. Kami tidak akan meminta anda memindahkan wang untuk dilaburkan. Tertipu? Hubungi NSRC 997.</p>
+  <p class="foot">Bahan pendidikan, bukan nasihat pelaburan. Tiada tip saham, tiada isyarat beli/jual, tiada janji untung. Kami tidak akan meminta anda memindahkan wang untuk dilaburkan. Tertipu? Hubungi NSRC 997.</p>
 </main>
 <script>
 (function () {
   var APP = 'https://script.google.com/macros/s/AKfycbyTsRXFn83LhlYYKb9GD5IsV3lkW1rkc_XKFWuYDngYWpmJpGB4yrFLip07IXWyWIvh/exec';
-  var OK = { tt: 1, ig: 1, fb: 1, yt: 1, th: 1, wa: 1 };
-  var s = (new URLSearchParams(location.search).get('s') || '').toLowerCase().slice(0, 4);
-  var dest = APP + (OK[s] ? '?s=' + s : '');
-  var ua = navigator.userAgent || '';
-  var inApp = /Instagram|FBAN|FBAV|FB_IAB|FBIOS|Messenger|musical_ly|Bytedance|TikTok|Line\/|Threads|Barcelona/i.test(ua);
-  var android = /Android/i.test(ua), ios = /iPhone|iPad|iPod/i.test(ua);
+  var qs = new URLSearchParams(location.search);
+  var s = (qs.get('s') || 'terus').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 6) || 'terus';
+  var v = (qs.get('v') || '').toLowerCase();
   var $ = function (id) { return document.getElementById(id); };
-  $('terus').href = dest;
-  if (!inApp) { location.replace(dest); return; }
-  $('biasa').hidden = true; $('dalamApp').hidden = false;
-  if (android) {
-    var a = $('android');
-    a.href = 'intent://' + dest.replace(/^https:\/\//, '') + '#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=' + encodeURIComponent(dest) + ';end';
-    a.hidden = false;
-    setTimeout(function () { location.href = a.href; }, 400);
+  var rm = function (x) { return 'RM' + (Math.round(x * 100) / 100).toLocaleString('en-MY', { minimumFractionDigits: x < 100 ? 2 : 0, maximumFractionDigits: 2 }); };
+  var num = function (id) { var n = parseFloat($(id).value); return isFinite(n) && n >= 0 ? n : 0; };
+  var ping = function (extra) { try { fetch(APP + '?v=ping&s=lp' + s + (extra || ''), { mode: 'no-cors' }); } catch (e) {} };
+  ping();
+  $('masuk').href = APP + '?s=' + s;
+
+  var TAJUK = {
+    kecil: ['Belanja kecil sehari, <mark>berapa setahun?</mark>', 'Masukkan belanja harian korang (kopi, teh tarik, delivery).'],
+    lot: ['Beli 1 lot saham, <mark>kos sebenar berapa?</mark>', 'Ramai tak kira caj minimum broker. Cuba nombor korang.'],
+    emas: ['Beli emas: tanya <mark>DUA harga</mark>', 'Beza harga jual & harga beli balik = kos pertama korang.']
+  };
+  function pilih(t, kemasTajuk) {
+    document.querySelectorAll('.tab').forEach(function (b) { b.setAttribute('aria-selected', b.dataset.t === t ? 'true' : 'false'); });
+    ['kecil', 'lot', 'emas'].forEach(function (k) { $('p-' + k).hidden = k !== t; });
+    if (kemasTajuk) { $('tajuk').innerHTML = TAJUK[t][0]; $('subtajuk').textContent = TAJUK[t][1]; }
   }
-  if (ios) { var b = $('ios'); b.href = 'x-safari-' + dest; b.hidden = false; }
-  $('salin').addEventListener('click', function () {
-    var done = function () { $('disalin').hidden = false; };
-    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(dest).then(done, function () { prompt('Salin pautan ini:', dest); });
-    else prompt('Salin pautan ini:', dest);
+  document.querySelectorAll('.tab').forEach(function (b) { b.addEventListener('click', function () { pilih(b.dataset.t, false); ping('&k=' + b.dataset.t); }); });
+  var awal = /kopi|kecil|duit|sekolah|teh/.test(v) ? 'kecil' : /lot|saham|kos/.test(v) ? 'lot' : /emas/.test(v) ? 'emas' : '';
+  if (awal) pilih(awal, true);
+
+  function kecil() {
+    var b = num('k-rm') * Math.min(31, num('k-hari'));
+    $('k-bulan').innerHTML = rm(b) + ' <small>sebulan</small>';
+    $('k-tahun').textContent = rm(b * 12); $('k-5').textContent = rm(b * 60);
+  }
+  function kosSisi(nilai) {
+    var br = Math.max(nilai * num('l-pct') / 100, num('l-min')), sst = br * 0.08;
+    var clr = Math.min(nilai * 0.0003, 1000), duti = Math.min(Math.ceil(nilai / 1000), 1000);
+    return br + sst + clr + duti;
+  }
+  function lot() {
+    var nilai = num('l-harga') * 100 * Math.max(1, Math.round(num('l-lot')));
+    var k = kosSisi(nilai), pct = nilai > 0 ? k / nilai * 100 : 0;
+    var bep = nilai > 0 ? (k * 2) / nilai * 100 : 0;
+    $('l-kos').innerHTML = rm(k) + ' <small>kos beli</small>';
+    $('l-nilai').textContent = rm(nilai); $('l-kpct').textContent = pct.toFixed(1) + '%'; $('l-bep').textContent = bep.toFixed(1) + '%';
+    $('l-amaran').innerHTML = pct >= 5 ? '<span class="warn">⚠️ Kos makan ' + pct.toFixed(0) + '% modal sebelum mula. Belian kecil sangat = mahal.</span>' : '';
+  }
+  function emas() {
+    var j = num('e-jual'), b = num('e-beli'), g = num('e-gram');
+    var beza = Math.max(0, (j - b) * g), pct = j > 0 ? (j - b) / j * 100 : 0, bep = b > 0 ? (j - b) / b * 100 : 0;
+    $('e-beza').innerHTML = rm(beza) + ' <small>hilang serta-merta</small>';
+    $('e-pct').textContent = pct.toFixed(1) + '%'; $('e-bep').textContent = bep.toFixed(1) + '%';
+  }
+  ['k-rm', 'k-hari'].forEach(function (id) { $(id).addEventListener('input', kecil); });
+  ['l-harga', 'l-lot', 'l-pct', 'l-min'].forEach(function (id) { $(id).addEventListener('input', lot); });
+  ['e-jual', 'e-beli', 'e-gram'].forEach(function (id) { $(id).addEventListener('input', emas); });
+  kecil(); lot(); emas();
+
+  $('f').addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var e = $('email').value.trim().toLowerCase();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(e)) { $('salah').hidden = false; return; }
+    $('salah').hidden = true; $('hantar').disabled = true; $('hantar').textContent = 'Menghantar…';
+    var u = APP + '?v=daftar&s=lp' + s + '&e=' + encodeURIComponent(e) + '&n=' + encodeURIComponent($('nama').value.trim().slice(0, 60));
+    var siap = function () { $('f').hidden = true; $('ke').textContent = e; $('siap').hidden = false; };
+    try { fetch(u, { mode: 'no-cors' }).then(siap, siap); } catch (x) { new Image().src = u; siap(); }
   });
 })();
 </script>
