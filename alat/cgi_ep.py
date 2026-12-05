@@ -33,7 +33,7 @@ def dt(tmp, text, size, y, t0=None, t1=None, box=None, border=6, color='white'):
     return s
 
 def main(p):
-    ep = json.load(open(p)); tmp = tempfile.mkdtemp(); segs = []; t = 0.0; subs = []
+    ep = json.load(open(p)); tmp = tempfile.mkdtemp(); segs = []; t = 0.0; subs = []; starts = []
     for i, sc in enumerate(ep['scenes']):
         a = f'{tmp}/a{i}.mp3'; d, words = asyncio.run(tts(sc['say'], a)); dur = d + 0.35
         n = int(dur * FPS); z = "1+0.10*on/%d" % n if sc.get('zoom', 'in') == 'in' else "1.10-0.10*on/%d" % n
@@ -41,7 +41,7 @@ def main(p):
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-loop', '1', '-i', sc['img'], '-i', a, '-filter_complex',
             f"[0]scale={W}:-2,crop={W}:{H},zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS},format=yuv420p[v];[1]apad=pad_dur=0.35[a]",
             '-map', '[v]', '-map', '[a]', '-t', f'{dur:.3f}', '-r', str(FPS), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-c:a', 'aac', '-ar', '44100', v], check=True)
-        segs.append(v)
+        segs.append(v); starts.append(t)
         for c0, c1, txt in chunks(words): subs.append((t + c0, t + c1, txt))
         t += dur
     lst = f'{tmp}/l.txt'; open(lst, 'w').write(''.join(f"file '{s}'\n" for s in segs))
@@ -63,12 +63,25 @@ def main(p):
     if pin:
         f.append(dt(tmp, pin, min(44, int(1500 / max(1, len(pin)))), 1700, 2.85, te, box='0x5FA82E@0.92', border=0, color='white'))
     f.append(dt(tmp, ep['label'], min(30, int(1900 / max(1, len(ep['label'])))), 1840, border=3))
-    mus = os.path.join(HERE, 'out/muzik-ceria.wav')
-    if not os.path.exists(mus):
-        os.makedirs(os.path.join(HERE, 'out'), exist_ok=True); subprocess.run(['python3', 'muzik.py'], cwd=HERE, check=True)
-    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', raw, '-stream_loop', '-1', '-i', mus, '-filter_complex',
-        ','.join(f) + '[v];[1]volume=0.10[m];[0:a][m]amix=inputs=2:duration=first:dropout_transition=0,loudnorm=I=-16:TP=-1.5[a]',
-        '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', '-preset', 'medium', '-crf', '21', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', ep['out']], check=True)
+    vout = ['-map', '[v]', '-map', '[a]', '-c:v', 'libx264', '-preset', 'medium', '-crf', '21', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', ep['out']]
+    if ep.get('muzik', True):
+        mus = os.path.join(HERE, 'out/muzik-ceria.wav')
+        if not os.path.exists(mus):
+            os.makedirs(os.path.join(HERE, 'out'), exist_ok=True); subprocess.run(['python3', 'muzik.py'], cwd=HERE, check=True)
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', raw, '-stream_loop', '-1', '-i', mus, '-filter_complex',
+            ','.join(f) + '[v];[1]volume=0.10[m];[0:a][m]amix=inputs=2:duration=first:dropout_transition=0,loudnorm=I=-16:TP=-1.5[a]'] + vout, check=True)
+    else:
+        # Tanpa muzik: bunyi "tap" lembut setiap kali skrin bertukar (kalkulator), selain suara.
+        klik = f'{tmp}/klik.wav'
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'lavfi', '-i',
+            "aevalsrc='0.6*sin(2*PI*1800*t)*exp(-60*t)+0.3*sin(2*PI*900*t)*exp(-40*t)':s=44100:d=0.12", klik], check=True)
+        ts = [0.05] + [x + 0.02 for x in starts[1:]] if ep.get('klik', True) else []
+        ins, fc = [], []
+        for k, x in enumerate(ts):
+            ins += ['-i', klik]; fc.append(f'[{k+1}]adelay={int(x*1000)}|{int(x*1000)},volume=0.35[k{k}]')
+        mix = ''.join(f'[k{k}]' for k in range(len(ts)))
+        af = (';'.join(fc) + ';' if fc else '') + f'[0:a]{mix}amix=inputs={len(ts)+1}:duration=first:normalize=0,loudnorm=I=-16:TP=-1.5[a]'
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', raw] + ins + ['-filter_complex', ','.join(f) + '[v];' + af] + vout, check=True)
     print(ep['out'], round(t, 1), 's')
 
 if __name__ == '__main__': main(sys.argv[1])
