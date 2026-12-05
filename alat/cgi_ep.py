@@ -27,7 +27,7 @@ def chunks(words, n=3):
 
 def dt(tmp, text, size, y, t0=None, t1=None, box=None, border=6, color='white'):
     p = tempfile.mktemp(suffix='.txt', dir=tmp); open(p, 'w').write(text)
-    s = f"drawtext=fontfile={FONT}:textfile={p}:fontsize={size}:fontcolor={color}:borderw={border}:bordercolor=black:x=(w-text_w)/2:y={y}"
+    s = f"drawtext=fontfile={FONT}:textfile={p}:fontsize={size}:fontcolor={color}:borderw={border}:bordercolor=black:expansion=none:x=(w-text_w)/2:y={y}"
     if box: s += f":box=1:boxcolor={box}:boxborderw=18"
     if t0 is not None: s += f":enable='between(t,{t0:.2f},{t1:.2f})'"
     return s
@@ -47,14 +47,14 @@ def main(p):
     lst = f'{tmp}/l.txt'; open(lst, 'w').write(''.join(f"file '{s}'\n" for s in segs))
     raw = f'{tmp}/raw.mp4'; subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', raw], check=True)
     f = []
-    f.append(f"drawbox=x=0:y=0:w=iw:h=520:color=black@0.35:t=fill:enable='lt(t,2.8)'")
+    f.append(f"drawbox=x=0:y=0:w=iw:h=520:color=black@{ep.get('hookbg', 0.35)}:t=fill:enable='lt(t,2.8)'")
     f.append(dt(tmp, ep['hook'][0], min(92, int(1750 / max(1, len(ep['hook'][0])))), 170, 0, 2.8, box='0xFFD400@0.95', border=0, color='black'))
     f.append(dt(tmp, ep['hook'][1], 62, 330, 0, 2.8))
     te = t - 3.2
     for a0, a1, txt in subs:
         a0, a1 = max(a0, 2.85), min(a1, te)
         if a1 - a0 < 0.15: continue
-        f.append(dt(tmp, txt.upper(), 70, 1360, a0, a1, border=7))
+        f.append(dt(tmp, txt.upper(), 70, ep.get('suby', 1360), a0, a1, border=7))
     f.append(f"drawbox=x=0:y=ih-760:w=iw:h=520:color=black@0.45:t=fill:enable='gt(t,{te:.2f})'")
     f.append(dt(tmp, ep['cta'][0], min(62, int(1750 / max(1, len(ep['cta'][0])))), 1180, te, t + 1, box='0xFFD400@0.95', border=0, color='black'))
     f.append(dt(tmp, ep['cta'][1], 52, 1330, te, t + 1))
@@ -62,7 +62,7 @@ def main(p):
     pin = ep.get('pin', 'Kalkulator PERCUMA · link di bio')
     if pin:
         f.append(dt(tmp, pin, min(44, int(1500 / max(1, len(pin)))), 1700, 2.85, te, box='0x5FA82E@0.92', border=0, color='white'))
-    f.append(dt(tmp, ep['label'], 30, 1840, border=3))
+    f.append(dt(tmp, ep['label'], min(30, int(1900 / max(1, len(ep['label'])))), 1840, border=3))
     mus = os.path.join(HERE, 'out/muzik-ceria.wav')
     if not os.path.exists(mus):
         os.makedirs(os.path.join(HERE, 'out'), exist_ok=True); subprocess.run(['python3', 'muzik.py'], cwd=HERE, check=True)
