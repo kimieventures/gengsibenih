@@ -36,7 +36,7 @@ def main(p):
     ep = json.load(open(p)); tmp = tempfile.mkdtemp(); segs = []; t = 0.0; subs = []; starts = []
     for i, sc in enumerate(ep['scenes']):
         a = f'{tmp}/a{i}.mp3'; d, words = asyncio.run(tts(sc['say'], a)); dur = d + 0.35
-        n = int(dur * FPS); z = "1+0.10*on/%d" % n if sc.get('zoom', 'in') == 'in' else "1.10-0.10*on/%d" % n
+        n = int(dur * FPS); zm = sc.get('zoom', 'in'); z = "1+0.10*on/%d" % n if zm == 'in' else ("1" if zm == 'none' else "1.10-0.10*on/%d" % n)
         v = f'{tmp}/v{i}.mp4'
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-loop', '1', '-i', sc['img'], '-i', a, '-filter_complex',
             f"[0]scale={W}:-2,crop={W}:{H},zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS},format=yuv420p[v];[1]apad=pad_dur=0.35[a]",
