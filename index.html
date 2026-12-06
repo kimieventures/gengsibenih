@@ -79,11 +79,14 @@ input:focus{outline:3px solid var(--gold);outline-offset:1px}
         <div><label for="l-pct">Brokeraj (%)</label><input id="l-pct" type="number" inputmode="decimal" value="0.1" min="0" step="0.01"></div>
         <div><label for="l-min">Caj minimum (RM)</label><input id="l-min" type="number" inputmode="decimal" value="8" min="0" step="0.5"></div>
       </div>
+      <div class="row">
+        <div style="grid-column:1/-1"><label for="l-jenis">Jenis</label><select id="l-jenis" style="width:100%;font:inherit;padding:12px;border:2px solid var(--ink);border-radius:12px;background:#fff"><option value="0">Saham biasa (tiada SST)</option><option value="1">REIT / ETF / waran (+SST 8%)</option></select></div>
+      </div>
       <div class="out">
         <div class="big" id="l-kos">RM0 <small>kos beli</small></div>
         <ul class="lines"><li>Nilai saham (1 lot = 100 unit) <b id="l-nilai"></b></li><li>Kos sebagai % modal <b id="l-kpct"></b></li><li>Perlu naik untuk pulang modal* <b id="l-bep"></b></li></ul>
         <p class="note" id="l-amaran"></p>
-        <p class="note">Anggaran: brokeraj + SST 8%, yuran penjelasan 0.03%, duti setem RM1 setiap RM1,000. Kadar contoh, semak caj broker anda. *Kira kos beli + jual.</p>
+        <p class="note">Anggaran: brokeraj (+ SST 8% untuk REIT, ETF, waran), yuran penjelasan 0.03%, duti setem RM1 setiap RM1,000 atau sebahagiannya. Kadar contoh, semak caj broker anda. *Kira kos beli + jual.</p>
       </div>
     </div>
 
@@ -141,7 +144,7 @@ input:focus{outline:3px solid var(--gold);outline-offset:1px}
     if (kemasTajuk) { $('tajuk').innerHTML = TAJUK[t][0]; $('subtajuk').textContent = TAJUK[t][1]; }
   }
   document.querySelectorAll('.tab').forEach(function (b) { b.addEventListener('click', function () { pilih(b.dataset.t, false); ping('&k=' + b.dataset.t); }); });
-  var awal = /kopi|kecil|duit|sekolah|teh/.test(v) ? 'kecil' : /lot|saham|kos/.test(v) ? 'lot' : /emas/.test(v) ? 'emas' : '';
+  var awal = /kopi|kecil|duit|sekolah|teh/.test(v) ? 'kecil' : /lot|saham|kos|reit|etf/.test(v) ? 'lot' : /emas/.test(v) ? 'emas' : '';
   if (awal) pilih(awal, true);
 
   function kecil() {
@@ -150,7 +153,7 @@ input:focus{outline:3px solid var(--gold);outline-offset:1px}
     $('k-tahun').textContent = rm(b * 12); $('k-5').textContent = rm(b * 60);
   }
   function kosSisi(nilai) {
-    var br = Math.max(nilai * num('l-pct') / 100, num('l-min')), sst = br * 0.08;
+    var br = Math.max(nilai * num('l-pct') / 100, num('l-min')), sst = $('l-jenis').value === '1' ? br * 0.08 : 0;
     var clr = Math.min(nilai * 0.0003, 1000), duti = Math.min(Math.ceil(nilai / 1000), 1000);
     return br + sst + clr + duti;
   }
@@ -169,7 +172,8 @@ input:focus{outline:3px solid var(--gold);outline-offset:1px}
     $('e-pct').textContent = pct.toFixed(1) + '%'; $('e-bep').textContent = bep.toFixed(1) + '%';
   }
   ['k-rm', 'k-hari'].forEach(function (id) { $(id).addEventListener('input', kecil); });
-  ['l-harga', 'l-lot', 'l-pct', 'l-min'].forEach(function (id) { $(id).addEventListener('input', lot); });
+  ['l-harga', 'l-lot', 'l-pct', 'l-min', 'l-jenis'].forEach(function (id) { $(id).addEventListener('input', lot); $(id).addEventListener('change', lot); });
+  if (/reit|etf/.test(v)) $('l-jenis').value = '1';
   ['e-jual', 'e-beli', 'e-gram'].forEach(function (id) { $(id).addEventListener('input', emas); });
   kecil(); lot(); emas();
 
