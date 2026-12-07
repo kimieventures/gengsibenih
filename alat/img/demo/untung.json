@@ -1,0 +1,38 @@
+{
+ "out": "/home/claude/gengsibenih/video/demo-untung-bersih.mp4",
+ "hook": [
+  "RM50 JADI RM32?",
+  "Untung kasar vs untung bersih"
+ ],
+ "cta": [
+  "KIRA UNTUNG BERSIH KORANG",
+  "Kalkulator percuma · link di profil"
+ ],
+ "pin": "Kalkulator kos PERCUMA · link di profil",
+ "scenes": [
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/untung1.jpg",
+   "say": "Untung lima puluh ringgit, masuk poket tiga puluh dua je? Jom kira. Beli sepuluh lot, modal lima ratus. Kos beli sembilan ringgit lima belas sen.",
+   "zoom": "in"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/untung2.jpg",
+   "say": "Harga naik lima sen, korang jual. Nampak untung lima puluh. Tapi kos jual pula sembilan ringgit enam belas sen.",
+   "zoom": "out"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/untung3.jpg",
+   "say": "Tolak dua-dua kos, tinggal lebih kurang tiga puluh dua ringgit. Harga kena naik tiga koma tujuh peratus baru pulang modal.",
+   "zoom": "in"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/untung4.jpg",
+   "say": "Modal dua ribu? Kos cuma setengah peratus. Save video ni. Kalkulator percuma, link di profil.",
+   "zoom": "out"
+  }
+ ],
+ "label": "Angka contoh · watak rekaan · suara AI · bahan pendidikan, bukan nasihat pelaburan",
+ "suby": 1500,
+ "hookbg": 0.8,
+ "muzik": false
+}
