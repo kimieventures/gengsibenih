@@ -43,3 +43,16 @@ Jana sekali di Gemini/Flow dengan spesifikasi di bawah (struktur CH02/CH01 + CH0
 | Kak Ain | `MAHdGtF931M` | https://www.canva.com/M/MAHdGtF931M |
 | Abang Zack | `MAHdGit0N1s` | https://www.canva.com/M/MAHdGit0N1s |
 Guna ID ini sebagai `imageReferences` (Canva) atau lampiran face reference (Flow) dalam setiap storyboard.
+
+## Persona v2 (8 Dis 2026, arahan Azizul — untuk engagement lebih tinggi)
+Berkuat kuasa mulai batch seterusnya. Batch 8 Dis kekal dengan persona v1 kecuali Boss minta jana semula.
+
+| Persona | Gaya | Canva media ID |
+|---|---|---|
+| **Abang Zack v2** | Lelaki Melayu handsome, badan sado/masculine, t-shirt fitted, rambut kemas | `MAHdHNhxaO8` |
+| **Kak Ain v2 (A)** | Cantik, fit/berisi menarik, bertudung, baju fitted tapi sopan | `MAHdHEUv76M` |
+| **Persona F-B** | Cantik, badan mantap, tanpa tudung, baju fitted/stylish tidak mendedahkan | `MAHdHOzTWwM` |
+
+- **A/B test persona perempuan:** produk kecantikan/fesyen/rumah dipecah antara A dan B. Pantau views 3 s, % tonton, klik beg kuning dalam `tracker/prestasi.csv` (kolum `nota` = `persona:A`/`persona:B`). Selepas ±20 post, kekalkan yang menang.
+- Garis merah: tiada pakaian mendedahkan / pose sugestif. TikTok sekat FYP untuk kandungan "sexually suggestive", jadi menarik ≠ seksi melampau.
+- VO: suara persona dijana dalam Flow (prompt §5 `voice`) atau VO berasingan disunting atas klip 20 s (skrip §3).
