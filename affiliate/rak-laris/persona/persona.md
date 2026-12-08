@@ -72,3 +72,4 @@ Tunjuk produk **dipakai & dipadankan di badan**: terletak elok, nampak hebat, se
 - Pakaian default produk gym/apparel: **seluar pendek training (atas lutut) + tee fitted warna trending** (sage green, burnt orange, cobalt blue, washed charcoal) + kasut sneakers bersih.
 - Produk bukan sukan (rumah, gajet): kekal t-shirt fitted biasa.
 - Tetap dalam garis merah: tiada pose sugestif, tiada separuh bogel kecuali konteks renang/pantai.
+- Rujukan visual gaya gym: Canva `MAHdHjdhVOo` (tee sage green + seluar training hitam). Media ini dipakai sebagai presenter untuk video bercakap.
