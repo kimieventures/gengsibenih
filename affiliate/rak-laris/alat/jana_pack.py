@@ -31,7 +31,7 @@ PERSONA = {
     },
     "Kak Ain v2 (A)": {
         "ref": "persona/persona.md#persona-v2 (Canva MAHdHEUv76M)",
-        "desc": "beautiful Malay woman 25-32 wearing a hijab, fit toned figure, modest fitted outfit, natural makeup, confident friendly smile",
+        "desc": "beautiful Malay woman 25-32 wearing a hijab, fit toned curvy figure, fitted athleisure outfit that follows her body shape while covering arms and legs, natural makeup, confident friendly smile",
         "buka": "Weh, dengar dulu.",
         "tutup": "Aku letak kat beg kuning, tengok sendiri.",
     },

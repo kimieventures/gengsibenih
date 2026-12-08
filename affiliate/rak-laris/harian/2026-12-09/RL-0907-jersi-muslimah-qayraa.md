@@ -1,6 +1,6 @@
 # RL-0907 · QAYRAA P1 jersi muslimah athleisure
 
-**Status:** ⏳ MENUNGGU REVIEW AZIZUL · Batch 2026-12-09 · Persona: Kak Ain v2 (A) · Template ITH: T9 Fesyen Muslimah / SB01
+**Status:** ✅ LULUS AZIZUL (8 Dis 2026) — sedia produksi media · Batch 2026-12-09 · Persona: Kak Ain v2 (A) · Template ITH: T9 Fesyen Muslimah / SB01
 
 ## 1. Data produk (petunjuk pasaran)
 | Medan | Nilai |
@@ -20,14 +20,14 @@
 |---|---|---|
 | A | **MUSLIMAH NAK JOGGING?** | "Nak jogging tapi baju sukan semua pendek?" |
 | B | **1 JUTA DAH TERJUAL** | "Jersi muslimah ni kenapa ramai sangat beli?" |
-| C | **ZUMBA TANPA RISAU** | "Zumba petang ni, tak payah risau baju terselak." |
+| C | **ZUMBA TANPA RISAU** | "Zumba petang ni, tetap kemas dan selesa." |
 
 ## 3. Skrip penuh 20 s (Hook A; tukar baris 0–2 s untuk B/C)
 | Saat | Babak | VO (BM santai) | Teks skrin | Visual |
 |---|---|---|---|---|
 | 0–2 | HOOK | "Nak jogging tapi baju sukan semua pendek?" | **MUSLIMAH NAK JOGGING?** | close-up Ain cantik bertudung sukan pegang baju sukan pendek, geleng |
 | 2–7 | MASALAH | "Weh, dengar dulu. Baju sukan biasa pendek & ketat — tak selesa nak bersenam di luar." | Masalah sebenar | Ain betulkan baju terselak masa regang badan di taman |
-| 7–15 | PENYELESAIAN | "Sampai aku jumpa qayraa p1 jersi muslimah athleisure. Labuh menutup, microfiber cepat kering, saiz S–XL (P3 sampai 7XL)." | QAYRAA P1 jersi muslimah athleisure | Ain jogging & zumba dengan jersi labuh, kain bergerak ringan — demo: Ain jogging & zumba pakai jersi labuh, bertudung sukan; tunjuk labuh tutup punggung. |
+| 7–15 | PENYELESAIAN | "Sampai aku jumpa qayraa p1 jersi muslimah athleisure. Potongan muslimah tapi kemas ikut badan, microfiber cepat kering, saiz S–XL (P3 sampai 7XL)." | QAYRAA P1 jersi muslimah athleisure | Ain jogging & zumba dengan jersi fitted ikut bentuk badan, kain bergerak ringan — demo: Ain jogging & zumba pakai jersi fitted ikut bentuk badan, bertudung sukan. |
 | 15–20 | CTA | "Aku letak kat beg kuning, tengok sendiri." | 🛒 TEKAN BEG KUNING | Ain senyum selepas senaman, tunjuk ke bawah |
 
 Jalur tetap dari saat 3: `🛒 Beg kuning · semak varian dulu`. Label sudut: `Video AI · link affiliate`.
@@ -38,7 +38,7 @@ Jalur tetap dari saat 3: `🛒 Beg kuning · semak varian dulu`. Label sudut: `V
   "task": "4-panel storyboard, single image, 2x2 grid, thin borders",
   "aspect_ratio": "9:16",
   "character": {
-    "description": "beautiful Malay woman 25-32 wearing a hijab, fit toned figure, modest fitted outfit, natural makeup, confident friendly smile",
+    "description": "beautiful Malay woman 25-32 wearing a hijab, fit toned curvy figure, fitted athleisure outfit that follows her body shape while covering arms and legs, natural makeup, confident friendly smile",
     "face_reference": "ATTACH persona reference image (100% same face)"
   },
   "product": {
@@ -59,7 +59,7 @@ Jalur tetap dari saat 3: `🛒 Beg kuning · semak varian dulu`. Label sudut: `V
     },
     "panel_3_solution": {
       "shot": "product hero 50mm, bright key light",
-      "action": "Ain jogging & zumba dengan jersi labuh, kain bergerak ringan",
+      "action": "Ain jogging & zumba dengan jersi fitted ikut bentuk badan, kain bergerak ringan",
       "mood": "relief, confident"
     },
     "panel_4_cta": {
@@ -89,7 +89,7 @@ Jalur tetap dari saat 3: `🛒 Beg kuning · semak varian dulu`. Label sudut: `V
   "voice": {
     "type": "character talking",
     "language": "Bahasa Melayu Malaysia, casual",
-    "speaker": "beautiful Malay woman 25-32 wearing a hijab, fit toned figure, modest fitted outfit, natural makeup, confident friendly smile"
+    "speaker": "beautiful Malay woman 25-32 wearing a hijab, fit toned curvy figure, fitted athleisure outfit that follows her body shape while covering arms and legs, natural makeup, confident friendly smile"
   },
   "scenes": [
     {
@@ -127,8 +127,8 @@ Nota: Flow = 8 s (4 panel). Untuk versi 20 s: sambung 2 klip Flow + narasi penuh
 | Instagram Reels | `rl0907_ig` | MUSLIMAH NAK JOGGING? Nak jogging tapi baju sukan semua pendek? ⏎ 👉 Link di bio (Rak Laris). Save untuk nanti! ⏎ #RakLaris #jersimuslimah #muslimahactive #affiliate |
 | Facebook Reels | `rl0907_fb` | MUSLIMAH NAK JOGGING? Nak jogging tapi baju sukan semua pendek? ⏎ Link produk dalam komen pertama 👇 (link affiliate) ⏎ #RakLaris #jersimuslimah #muslimahactive |
 | YouTube Shorts | `rl0907_yt` | QAYRAA P1 jersi muslimah athleisure | Muslimah Nak Jogging? #Shorts #RakLaris #jersimuslimah #muslimahactive |
-| Threads | `rl0907_th` | Nak jogging tapi baju sukan semua pendek? Labuh menutup, microfiber cepat kering, saiz S–XL (P3 sampai 7XL). Aku kumpul dalam Rak Laris: [LINK AFFILIATE rl0907_th] (link affiliate, AI visual) #jersimuslimah |
-| Shopee Video | `rl0907_sv` | QAYRAA P1 jersi muslimah athleisure. Labuh menutup, microfiber cepat kering, saiz S–XL (P3 sampai 7XL). Semak varian sebelum checkout. (Video AI) |
+| Threads | `rl0907_th` | Nak jogging tapi baju sukan semua pendek? Potongan muslimah tapi kemas ikut badan, microfiber cepat kering, saiz S–XL (P3 sampai 7XL). Aku kumpul dalam Rak Laris: [LINK AFFILIATE rl0907_th] (link affiliate, AI visual) #jersimuslimah |
+| Shopee Video | `rl0907_sv` | QAYRAA P1 jersi muslimah athleisure. Potongan muslimah tapi kemas ikut badan, microfiber cepat kering, saiz S–XL (P3 sampai 7XL). Semak varian sebelum checkout. (Video AI) |
 
 ## 7. Pematuhan (Compliance) — semak sebelum LULUS
 - [ ] Produk dalam video sama dengan gambar listing (Flow guna gambar rujukan listing)
@@ -136,7 +136,7 @@ Nota: Flow = 8 s (4 panel). Untuk versi 20 s: sambung 2 klip Flow + narasi penuh
 - [ ] Tiada harga tepat, tiada '100%/paling murah/pasti', tiada claim perubatan, tiada testimoni rekaan
 - [ ] Demo yang dijana AI dilabel 'Ilustrasi' jika menunjukkan hasil
 - [ ] Muzik dari library platform sahaja
-- [ ] **Khusus produk:** Angka terjual ikut FindNiche — sahkan dalam listing. Sahkan varian P1/P2/P3 & saiz.
+- [ ] **Khusus produk:** Angka terjual ikut FindNiche — sahkan dalam listing. Sahkan varian P1/P2/P3 & saiz. Gaya Kak Ain: pakaian fitted menampakkan bentuk badan tetapi menutup aurat; produk dalam video MESTI sama potongan dengan gambar listing (jangan ubah panjang/fit produk).
 
 ## 8. Keputusan Boss
 `LULUS` / `PINDA: <nota>` / `TOLAK` — tulis dalam REVIEW.md (atau komen pada papan review).

@@ -56,3 +56,5 @@ Berkuat kuasa mulai batch seterusnya. Batch 8 Dis kekal dengan persona v1 kecual
 - **A/B test persona perempuan:** produk kecantikan/fesyen/rumah dipecah antara A dan B. Pantau views 3 s, % tonton, klik beg kuning dalam `tracker/prestasi.csv` (kolum `nota` = `persona:A`/`persona:B`). Selepas ±20 post, kekalkan yang menang.
 - Garis merah: tiada pakaian mendedahkan / pose sugestif. TikTok sekat FYP untuk kandungan "sexually suggestive", jadi menarik ≠ seksi melampau.
 - VO: suara persona dijana dalam Flow (prompt §5 `voice`) atau VO berasingan disunting atas klip 20 s (skrip §3).
+
+**Kemas kini 8 Dis (Azizul):** kedua-dua persona v2 LULUS. Gaya Kak Ain v2: pakaian **fitted, menampakkan bentuk badan tetapi menutup aurat** (lengan & kaki bertutup, bertudung), bukan labuh longgar. Produk dalam video tetap ikut potongan sebenar dalam gambar listing.

@@ -1,6 +1,6 @@
 # RL-0909 · Baju renang muslimah sehelai lengan panjang berskirt
 
-**Status:** ⏳ MENUNGGU REVIEW AZIZUL · Batch 2026-12-09 · Persona: Kak Ain v2 (A) · Template ITH: T9 Fesyen Muslimah / SB01
+**Status:** ✅ LULUS AZIZUL (8 Dis 2026) — sedia produksi media · Batch 2026-12-09 · Persona: Kak Ain v2 (A) · Template ITH: T9 Fesyen Muslimah / SB01
 
 ## 1. Data produk (petunjuk pasaran)
 | Medan | Nilai |
@@ -38,7 +38,7 @@ Jalur tetap dari saat 3: `🛒 Beg kuning · semak varian dulu`. Label sudut: `V
   "task": "4-panel storyboard, single image, 2x2 grid, thin borders",
   "aspect_ratio": "9:16",
   "character": {
-    "description": "beautiful Malay woman 25-32 wearing a hijab, fit toned figure, modest fitted outfit, natural makeup, confident friendly smile",
+    "description": "beautiful Malay woman 25-32 wearing a hijab, fit toned curvy figure, fitted athleisure outfit that follows her body shape while covering arms and legs, natural makeup, confident friendly smile",
     "face_reference": "ATTACH persona reference image (100% same face)"
   },
   "product": {
@@ -89,7 +89,7 @@ Jalur tetap dari saat 3: `🛒 Beg kuning · semak varian dulu`. Label sudut: `V
   "voice": {
     "type": "character talking",
     "language": "Bahasa Melayu Malaysia, casual",
-    "speaker": "beautiful Malay woman 25-32 wearing a hijab, fit toned figure, modest fitted outfit, natural makeup, confident friendly smile"
+    "speaker": "beautiful Malay woman 25-32 wearing a hijab, fit toned curvy figure, fitted athleisure outfit that follows her body shape while covering arms and legs, natural makeup, confident friendly smile"
   },
   "scenes": [
     {
@@ -136,7 +136,7 @@ Nota: Flow = 8 s (4 panel). Untuk versi 20 s: sambung 2 klip Flow + narasi penuh
 - [ ] Tiada harga tepat, tiada '100%/paling murah/pasti', tiada claim perubatan, tiada testimoni rekaan
 - [ ] Demo yang dijana AI dilabel 'Ilustrasi' jika menunjukkan hasil
 - [ ] Muzik dari library platform sahaja
-- [ ] **Khusus produk:** Sahkan model termasuk tudung/hood atau tidak; jangan claim 'UV protection' tanpa listing.
+- [ ] **Khusus produk:** Sahkan model termasuk tudung/hood atau tidak; jangan claim 'UV protection' tanpa listing. Gaya Kak Ain: pakaian fitted menampakkan bentuk badan tetapi menutup aurat; produk dalam video MESTI sama potongan dengan gambar listing (jangan ubah panjang/fit produk).
 
 ## 8. Keputusan Boss
 `LULUS` / `PINDA: <nota>` / `TOLAK` — tulis dalam REVIEW.md (atau komen pada papan review).
