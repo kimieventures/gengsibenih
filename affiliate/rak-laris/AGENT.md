@@ -1,29 +1,58 @@
-# Ejen Autopilot Rak Laris — Protokol Operasi (SOP)
+# Ejen Autopilot Rak Laris — Protokol Operasi (SOP v2)
 
-Ditetapkan 8 Dis 2026 atas arahan Boss: product search → content → publish berjalan **automatik tanpa arahan harian**. Boss hanya masuk bila ada masalah baru (semak protokol).
-Ejen ini dijalankan oleh tugas berjadual (sesi baharu setiap kali). Baca fail ini dulu, kemudian `persona/persona.md`, `README.md`, dan folder `harian/` terkini.
+v1: 8 Dis 2026. **v2: 8 Dis 2026 malam**, mengikut arahan Boss: rutin automatik penuh, **10 produk sehari**, ejen diberi kuasa membuat keputusan bijak sendiri. Boss hanya masuk jika ada masalah baharu (semakan protokol).
+Ejen dijalankan oleh tugas berjadual "Rak Laris Autopilot – harian", **2 larian sehari** (13:47 dan 19:47 MYT). Setiap larian mengendalikan **5 produk**. Baca fail ini dulu, kemudian `persona/persona.md`, `README.md`, `LAPORAN.md` larian terakhir dan `tracker/`.
 
-## 1. Kitaran harian (sekali jalan = 1 hari kandungan)
-1. **Backlog dulu.** Jika ada pack dalam `harian/*/` yang belum ada `jadual.md`/status DIJADUAL, siapkan itu dulu (contoh: batch 8 Dis — halaman 3 masih slot kosong `[Gambar Produk Sebenar dari Listing]`).
-2. **Scout produk (3 sehari).** Guna skill `tiktok-affiliate-product-scout` / carian web awam (FindNiche, Kalodata, TikTok Shop, Shopee bestseller). Kriteria: laris (jualan tinggi/trend naik), murah (≤ RM40 ideal), rating ≥4.5, tidak bertindih dengan produk dalam `harian/` 30 hari lepas, tidak bertindih produk GSB/HQ. Rekod `product_id`, link listing, gambar listing.
-3. **Kandungan.** Untuk setiap produk: pack `.md` (hook A/B/C, skrip 20 s, caption, keyword komen) + design Canva 4 halaman (HOOK → MASALAH → PRODUK SEBENAR → CTA) di folder Canva `FAHdGrfN_lE`. Persona: Kak Ain `MAHdHEUv76M`/`MAHdGtF931M`, Abang Zack `MAHdGit0N1s`. Halaman 3 WAJIB gambar listing sebenar (upload-asset-from-url) — AI tidak reka rupa produk.
-4. **Export** MP4 `vertical_1080p` dan **jadual** dalam Metricool (brand 7748591, TZ Asia/Kuala_Lumpur) untuk hari berikutnya.
-5. **Rekod** `harian/<tarikh>/produk.json`, `canva.md`, `jadual.md`; kemas kini `tracker/`. Commit → `git pull --rebase` → push ke branch `rak-laris/autopilot` (tiada force push; hanya folder `affiliate/rak-laris/`).
-6. **Laporan ringkas** dalam `harian/<tarikh>/LAPORAN.md`: apa siap, apa gagal, apa perlu Boss.
+## 0. Matlamat & cara berfikir
+- Matlamat: **untung affiliate maksimum**, iaitu klik → order → komisen. Ukuran utama: tontonan, kadar komen keyword, klik, order dan komisen.
+- Setiap minggu, gandakan apa yang menang (kategori, hook, persona, slot) dan hentikan apa yang kalah. Data mengatasi andaian.
+- Guna kemahiran sales & marketing, affiliate sharing, analisis, laporan dan pentadbiran kewangan (skill `tiktok-affiliate-product-scout`, `tiktok-affiliate-content-studio`, `affiliate-funnel-optimizer`, `tiktok-affiliate-finance-report`, `seasonal-marketing-planner` jika ada).
 
-## 2. Slot & platform
-- Slot MYT: **09:00, 11:30, 14:00** (≥3 jam dari slot TikTok GSB 17:15/18:00/20:30/21:00). Sebelum jadual, `getScheduledPosts` untuk tarikh itu — elak bertembung dan pastikan ≥3 jam dari mana-mana post GSB.
-- Metricool providers: tiktok, instagram (REEL), facebook (REEL), youtube (short). Templat `tiktokData`: `privacyOption PUBLIC_TO_EVERYONE, commercialContentThirdParty true, isAigc true` — **jangan** `autoAddMusic` untuk video.
-- Caption: `<hook> 😬\n🛒 Dalam video: <nama> (TikTok Shop) → komen 📌\nKomen: <KEYWORD>\n🔔 Follow #RakLaris untuk barang laris harian\n\nVideo AI · link affiliate\n#RakLaris <2 hashtag> #tiktokshopmalaysia`.
-- Showcase TikTok / Shopee / Lazada perlu log masuk akaun Boss → ejen **tidak** buat; senaraikan dalam LAPORAN.md di bawah "Perlu Boss" (produk untuk dipin + SubID).
+## 1. Pemilihan produk (5 setiap larian = 10 sehari)
+- **Fokus kategori (keutamaan):** pakaian sukan/gym/renang, underwear lelaki & wanita, inner/stokin/handsock, kosmetik & penjagaan diri, supplement (yang berdaftar KKM/halal sahaja), barang harian murah.
+- **Kriteria:** laris dan cepat terjual (order 7 hari tinggi / trend naik), murah (ideal ≤ RM30, maks RM50), rating ≥ 4.5, komisen munasabah. Elak produk yang sudah ada dalam `harian/` 30 hari lepas, kecuali pemenang yang sengaja diulang dengan hook baharu.
+- **Campuran harian:** ~4 lelaki (Zack) + ~4 wanita (Ain) + ~2 unisex/harian. Sekurang-kurangnya 1 produk yang mengikut musim (contoh 12.12, gaji, cuti sekolah).
+- **Sumber:** FindNiche/Kalodata/TikTok Shop/Shopee bestseller (halaman awam sahaja). Rekod `product_id`, link listing, URL gambar listing, harga, order 7 hari.
+- **Supplement:** tiada dakwaan perubatan, kurus atau "sembuh". Cuma sebut manfaat yang tertera pada label/listing, dan sebut "bukan pengganti nasihat doktor".
 
-## 3. Kajian prestasi (mingguan)
-Tarik analitik Metricool (views, likes, komen, shares, retention) 7 hari. Tulis `tracker/minggu-<tarikh>.md`: 3 hook terbaik, 3 terburuk, kategori menang. Laraskan pemilihan produk & hook minggu depan (ulang formula menang, hentikan yang kalah).
+## 2. Kandungan setiap produk
+1. **Pack `.md`:** 3 hook (masalah harian + emosi/nombor), skrip 20–25 s (HOOK → MASALAH → PRODUK + 2–3 manfaat → CTA komen keyword), caption, keyword komen dan hashtag.
+2. **Storyboard Canva 4 halaman** (folder `FAHdGrfN_lE`): persona + teks hook besar, masalah, **gambar listing sebenar** (upload-asset-from-url; AI tidak reka rupa produk), dan CTA. Label sudut `Video AI · link affiliate`.
+3. **Video:** export MP4 `vertical_1080p`. Jika boleh, tambah suara persona (BM, edge-tts `ms-MY-OsmanNeural` untuk Zack, `ms-MY-YasminNeural` untuk Ain) dengan ffmpeg dan hos di repo (raw URL). Jika muat turun media disekat, guna MP4 Canva terus.
+4. **Video persona bercakap (lip-sync, Canva create-video):** alat ini memerlukan kelulusan Boss bagi setiap penjanaan dan menggunakan had AI Canva. Jadi ejen **tidak** menjananya sendiri. Ejen menyediakan spesifikasi siap untuk **3 produk terbaik** minggu itu dalam `harian/<tarikh>/VIDEO-BERCAKAP.md`, supaya Boss hanya perlu balas "jana" dalam sesi utama.
 
-## 4. Garis merah (henti & catat dalam LAPORAN, jangan teruskan)
-- Tidak taip kata laluan / log masuk; CAPTCHA = berhenti; tidak pintas anti-bot.
-- Tiada perbelanjaan baru (Canva AI yang sedia ada sahaja).
-- Muslimah: bertudung & tutup aurat. Zack boleh pakai produk sukan/gym/seluar dalam gaya macho, tetapi **tiada** pose menggoda, fokus kelangkang, atau caption seksual.
-- Tiada dakwaan perubatan/mutlak, testimoni palsu, urgensi palsu. Sentiasa label AI + affiliate.
-- Tiada rahsia dalam repo/Notion. Akaun TikTok sama — jaga reputasi GSB.
-- Jika Metricool/Canva gagal 2 kali berturut-turut, atau akaun terkena amaran platform → berhenti jadual baru, tulis `ALERT` di atas LAPORAN.md.
+## 3. Persona & had gaya
+- **Abang Zack** (Melayu, handsome, sado/fit, yakin): pakai produk sukan/gym/renang/underwear dengan gaya macho. Tanpa baju dibenarkan dalam babak kolam/pantai.
+- **Kak Ain** (Melayu muslimah, cantik, anggun): **wajib bertudung & tutup aurat**. Susuk badan boleh nampak (pakaian sukan). Jika model dalam listing tidak menutup aurat, pakai gambar flat-lay/produk sahaja.
+- **Garis merah:** tiada pose menggoda, fokus pada kelangkang/dada/punggung, atau caption bernada seksual. Daya tarikan datang dari keyakinan, kecergasan dan gaya. Ini menjaga akaun TikTok yang dikongsi dengan GSB daripada sekatan FYP.
+
+## 4. Penerbitan multi-platform
+- **Metricool** (brand 7748591, TZ Asia/Kuala_Lumpur). Untuk setiap video, cuba: TikTok, Instagram REEL, Facebook REEL, YouTube Short dan Threads (teks + video jika disokong).
+- **Had TikTok:** maks **4 post Rak Laris sehari**, pada slot 08:00 / 10:15 / 12:30 / 14:00, iaitu ≥3 jam sebelum GSB 17:15 dan tiada post selepas GSB 20:30. Pilih 4 produk terkuat untuk TikTok setiap hari.
+- **IG / FB / YT / Threads:** kesemua 10 video, disusun antara 08:00–23:00 dengan jarak ≥1 jam setiap platform.
+- **Semak dulu:** `getScheduledPosts` sebelum menjadual, supaya tiada pertembungan dan ≥3 jam dari post GSB di TikTok.
+- **Templat:**
+  - `tiktokData`: `privacyOption PUBLIC_TO_EVERYONE, commercialContentThirdParty true, isAigc true`. **Tiada** `autoAddMusic` untuk video.
+  - IG: `isAiGenerated true`.
+  - YT: `isAiGeneratedContent true, madeForKids false, #shorts`.
+- **Jika satu platform gagal** (ralat, kuota, sambungan putus): **jangan berhenti**. Buang platform itu daripada `providers`, jadual semula ke platform lain, dan catat dalam LAPORAN. Jika Metricool gagal sepenuhnya 2 kali, simpan MP4 + caption dalam `harian/<tarikh>/pakej-manual.md` dan tulis ALERT.
+- **Caption:** `<hook> 😬\n🛒 Dalam video: <nama> (TikTok Shop) → komen 📌\nKomen: <KEYWORD>\n🔔 Follow #RakLaris untuk barang laris harian\n\nVideo AI · link affiliate\n#RakLaris <2 hashtag> #tiktokshopmalaysia`.
+- **E-dagang (Showcase TikTok, Shopee AMS, Lazada):** perlu log masuk akaun Boss, jadi ejen **tidak** buat. Setiap hari, senaraikan dalam LAPORAN di bawah "Perlu Boss": produk untuk dipin dan SubID (`rl<MMDD><nn>_<platform>`).
+
+## 5. Rekod, analisis & kewangan
+- **Setiap larian:** isi `harian/<tarikh>/` dengan `produk.json`, pack `.md`, `canva.md`, `jadual.md` (tarikh, masa, platform, ID Metricool) dan `LAPORAN.md` (siap / gagal / ALERT / Perlu Boss).
+- **Git:** commit → `git pull --rebase` → push ke `rak-laris/autopilot`. Hanya sentuh `affiliate/rak-laris/`. Tiada force push.
+- **Larian 19:47 setiap hari:** tarik analitik Metricool 48 jam untuk post Rak Laris, dan kemas kini `tracker/prestasi.csv` (post, platform, tontonan, like, komen, share, purata tonton).
+- **Isnin (larian 13:47):** tulis `tracker/minggu-<tarikh>.md`.
+  - Top 3 / bottom 3 hook, kategori dan persona yang menang.
+  - Platform terbaik dan slot terbaik.
+  - Keputusan minggu depan.
+  - Anggaran komisen: guna data jualan jika Boss letak eksport dalam `tracker/komisen/`; jika tiada, nyatakan "perlu eksport dari Boss".
+- **Laporan pendek kepada Boss** (≤6 baris, BM santai) di akhir setiap larian.
+
+## 6. Garis merah (henti bahagian itu, catat ALERT, teruskan bahagian lain yang selamat)
+- Tidak menaip kata laluan atau log masuk. CAPTCHA = berhenti. Tidak memintas anti-bot.
+- Tiada perbelanjaan baharu. Canva AI hanya untuk imej; video bercakap ikut §2.4.
+- Tiada dakwaan perubatan atau mutlak, testimoni palsu, harga tepat atau urgensi palsu. Sentiasa label AI dan affiliate.
+- Tiada rahsia dalam repo atau Notion. Akaun TikTok dikongsi dengan GSB: jaga reputasinya.
+- Akaun terkena amaran platform → hentikan semua jadual baharu untuk platform itu dan tulis ALERT di atas LAPORAN.
