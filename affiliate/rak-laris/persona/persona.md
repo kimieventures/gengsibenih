@@ -36,3 +36,10 @@ Jana sekali di Gemini/Flow dengan spesifikasi di bawah (struktur CH02/CH01 + CH0
 - Tiada claim "aku dah guna 3 bulan" kecuali Boss sahkan penggunaan sebenar → guna bahasa "ramai beli sebab…", "aku tunjuk cara dia berfungsi".
 - Hashtag identiti: **#RakLaris** (berasingan dari #BabDuit dan #GengSiBenih).
 - Negative prompt tetap: no cartoon, no plastic skin, no text overlay, no watermark, no face drift.
+
+## Gambar rujukan (dijana Canva AI, 8 Dis 2026 — kelulusan Azizul)
+| Persona | Canva media ID | Pautan |
+|---|---|---|
+| Kak Ain | `MAHdGtF931M` | https://www.canva.com/M/MAHdGtF931M |
+| Abang Zack | `MAHdGit0N1s` | https://www.canva.com/M/MAHdGit0N1s |
+Guna ID ini sebagai `imageReferences` (Canva) atau lampiran face reference (Flow) dalam setiap storyboard.
