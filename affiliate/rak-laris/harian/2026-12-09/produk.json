@@ -396,51 +396,61 @@
     },
     {
       "id": "RL-0909",
-      "slug": "baju-renang-muslimah",
-      "nama": "Baju renang muslimah sehelai lengan panjang berskirt",
-      "kategori": "Sports & Outdoor",
-      "harga": "RM29.49",
-      "terjual": "18.16K",
-      "order7": "1.46K",
-      "gmv": "RM535.42K",
-      "carian_listing": "Baju Renang Sehelai, untuk Wanita, Nipis dan Lengan Panjang,",
-      "product_id_tiktok": "1729717174504949701",
+      "slug": "inner-kolar-muslimah",
+      "nama": "Inner kolar separuh tinggi muslimah lengan panjang",
+      "kategori": "Muslim Fashion",
+      "harga": "RM9.90",
+      "terjual": null,
+      "order7": "9.48K",
+      "gmv": null,
+      "carian_listing": "Mid-High Collar Inner Wear Muslimah Inner Wear Baju Inner Kolar Separuh Tinggi",
+      "product_id_tiktok": "1729589151575738379",
       "ranking": "#46 Sports & Outdoor MY",
       "persona": "Kak Ain v2 (A)",
       "template": "T9 Fesyen Muslimah / SB01",
-      "audiens": "Muslimah 18–45, family trip pantai/kolam, waterpark",
-      "masalah": "Mandi kolam pakai baju biasa — berat, melekat, nampak tak kemas; akhirnya duduk tepi je tengok anak main.",
-      "demo": "Ain pakai baju renang muslimah, berenang & main air dengan anak, naik dari kolam — baju tak berat, terletak kemas, skirt menutup.",
-      "manfaat": "Sehelai, lengan panjang, berskirt — ringan dalam air, terletak kemas bila naik, yakin join anak main.",
+      "audiens": "Muslimah 18–45 aktif (jogging, gym, kerja)",
+      "masalah": "Tudung terselak masa jogging/gym; pin sana sini, leher tetap terdedah.",
+      "demo": "Ain pakai inner kolar di bawah jersi + tudung sarung, jogging & squat — leher kekal tertutup tanpa pin.",
+      "manfaat": "Kolar separuh tinggi tutup leher, lengan panjang, ringan bawah jersi — tudung sarung terus kemas.",
       "hooks": [
         [
-          "MANDI KOLAM PAKAI T-SHIRT?",
-          "Mandi kolam pakai baju biasa, naik terus berat."
+          "TUDUNG TERSELAK MASA JOGGING?",
+          "Tudung terselak masa jogging, leher nampak."
         ],
         [
-          "POV: MAK PUN JOIN MAIN AIR",
-          "POV: kali ni mak tak duduk tepi, mak join sekali."
+          "PIN SANA SINI, LEHER TETAP TERDEDAH",
+          "Pin sana sini pun leher tetap terdedah."
         ],
         [
-          "NAIK DARI KOLAM, TETAP KEMAS",
-          "Naik dari kolam pun tetap kemas dan yakin."
+          "GYM TANPA PIN TUDUNG",
+          "Pergi gym tak payah pin tudung lagi."
         ]
       ],
       "visual": [
-        "close-up Ain naik kolam dengan t-shirt basah berat, muka tak selesa",
-        "Ain duduk tepi kolam tengok anak main, tak boleh join",
-        "Ain pakai baju renang muslimah (produk listing) main air dengan anak, naik dari kolam — terletak kemas",
-        "Ain senyum yakin bertuala tepi kolam, tunjuk ke bawah"
+        "Ain jogging di taman, betulkan tudung di leher",
+        "Ain depan cermin sibuk pin tudung di leher",
+        "Ain pakai inner kolar (produk listing) bawah jersi, jogging — leher tertutup kemas",
+        "Ain senyum yakin, tunjuk ke bawah"
       ],
       "pengesahan": "Sahkan model termasuk tudung/hood atau tidak; jangan claim 'UV protection' tanpa listing. Gaya Kak Ain: pakaian fitted menampakkan bentuk badan tetapi menutup aurat; produk dalam video MESTI sama potongan dengan gambar listing (jangan ubah panjang/fit produk). PENGALAMAN PEMAKAIAN: tunjuk melalui demo (gerak, cermin, sepanjang hari) — persona AI TIDAK boleh claim 'aku dah pakai X bulan'. Petikan pengalaman pembeli hanya dari ulasan sebenar dalam listing (Boss/Claude salin & sahkan), ditulis 'kata pembeli: …'.",
       "hashtag": [
-        "#bajurenangmuslimah",
-        "#burkini"
+        "#innermuslimah",
+        "#innerkolar"
       ],
       "nama_listing_penuh": "Baju Renang Sehelai, untuk Wanita, Nipis dan Lengan Panjang, Skirt Pelindung Matahari, Gaya Konservatif, Sesuai untuk Pe",
-      "canva_media_listing": "MAHdHoDQZhI",
-      "link_produk_tiktok": "https://shop.tiktok.com/view/product/1729717174504949701?region=MY",
-      "link_affiliate": null
+      "canva_media_listing": "MAHdHu7PYzY",
+      "link_produk_tiktok": "https://shop.tiktok.com/view/product/1729589151575738379?region=MY",
+      "link_affiliate": null,
+      "diganti_dari": {
+        "nama": "Baju renang muslimah sehelai lengan panjang berskirt",
+        "product_id_tiktok": "1729717174504949701",
+        "sebab": "Gambar listing tak bertudung/tak tutup aurat — tak padan konsep muslimah (Boss, 8 Dis)"
+      },
+      "scene_canva": {
+        "hook": "MAHdH10ljS4",
+        "masalah": "MAHdH9urn0g"
+      },
+      "status": "PERLU REVIEW SEMULA (produk ditukar 8 Dis)"
     },
     {
       "id": "RL-0910",

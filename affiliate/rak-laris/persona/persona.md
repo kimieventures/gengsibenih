@@ -73,3 +73,13 @@ Tunjuk produk **dipakai & dipadankan di badan**: terletak elok, nampak hebat, se
 - Produk bukan sukan (rumah, gajet): kekal t-shirt fitted biasa.
 - Tetap dalam garis merah: tiada pose sugestif, tiada separuh bogel kecuali konteks renang/pantai.
 - Rujukan visual gaya gym: Canva `MAHdHjdhVOo` (tee sage green + seluar training hitam). Media ini dipakai sebagai presenter untuk video bercakap.
+
+### Kemas kini gaya persona (8 Dis, arahan Boss — ganti peraturan lama yang bercanggah)
+**Muslimah (Kak Ain A):** WAJIB bertudung + tutup aurat (lengan, kaki, leher, dada bertutup). Pakaian fitted yang menampakkan susuk badan = pilihan, bukan wajib.
+- Gambar listing yang tunjuk model **tak bertudung / tak tutup aurat** → produk itu TIDAK dipakai untuk segmen muslimah (contoh: RL-0909 baju renang ditukar, 8 Dis).
+- Tiada babak baju basah melekat / jarang.
+
+**Pakaian sukan, gym & seluar dalam lelaki (Zack):** persona MEMAKAI produk dan tonjol gaya macho: badan sado, otot lengan/dada/bahu jelas, tee/singlet fitted, compression, seluar training pendek; babak renang/pantai boleh tanpa baju.
+- Seluar dalam lelaki: Zack boleh pakai boxer dalam pose model biasa (berdiri tegak, bingkai pinggang–peha, fokus waistband & potongan), atau boxer + jogger/tee. Gaya atlet yakin, bukan erotik.
+- Garis merah (TikTok/FYP + akaun sama dengan GSB): tiada pose/gerak menggoda, tiada close-up kawasan sulit, tiada bulge-focus, tiada kapsyen/VO berbaur seksual ("menghairahkan", "panas"). Tujuan: "macho, fit, yakin" — bukan "menggoda".
+- Produk dalam video tetap sama dengan gambar listing.

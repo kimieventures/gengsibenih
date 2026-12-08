@@ -35,7 +35,7 @@ Link di bawah = halaman produk TikTok Shop (BUKAN link affiliate). Link affiliat
 | RL-0906 | Seluar pantai/renang lelaki quick-dry taslan | `MAHdHvKOvBs` | https://shop.tiktok.com/view/product/1729539688150763458?region=MY |
 | RL-0907 | QAYRAA P1 jersi muslimah athleisure | `MAHdHpgCXUk` | https://shop.tiktok.com/view/product/1729430965418822572?region=MY |
 | RL-0908 | ELGINI E16243 seluar latihan scuba | `MAHdHqorvGI` | https://shop.tiktok.com/view/product/1729767302647612419?region=MY |
-| RL-0909 | Baju renang muslimah sehelai lengan panjang berskirt | `MAHdHoDQZhI` | https://shop.tiktok.com/view/product/1729717174504949701?region=MY |
+| RL-0909 | Inner kolar separuh tinggi muslimah (GANTI baju renang) | `MAHdHu7PYzY` | https://shop.tiktok.com/view/product/1729589151575738379?region=MY |
 | RL-0910 | Handsock sukan unisex HS7429 (28cm) | `MAHdHuAnJfI` | https://shop.tiktok.com/view/product/1729653752390191683?region=MY |
 
-⚠️ RL-0909: gambar listing tunjuk model lengan pendek / tanpa tudung — tak padan dengan teks "lengan panjang" & persona Ain bertudung. Semak varian sebenar sebelum guna; ganti gambar atau tukar produk.
+✅ RL-0909 ditukar (8 Dis) ke inner kolar muslimah: baju renang asal ditolak sebab gambar listing tak bertudung/tak tutup aurat. Babak hook & masalah dijana semula (Ain bertudung, tutup aurat): `MAHdH10ljS4`, `MAHdH9urn0g`.
