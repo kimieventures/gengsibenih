@@ -23,12 +23,25 @@ PERSONA = {
         "buka": "Jangan scroll dulu.",
         "tutup": "Beg kuning bawah ni, check varian dulu.",
     },
+    "Abang Zack v2": {
+        "ref": "persona/persona.md#persona-v2 (Canva MAHdHNhxaO8)",
+        "desc": "handsome Malay man 25-32, athletic muscular build, broad shoulders, short neat black hair, light stubble, confident warm smile, fitted t-shirt",
+        "buka": "Jangan scroll dulu.",
+        "tutup": "Beg kuning bawah ni, check saiz dulu.",
+    },
+    "Kak Ain v2 (A)": {
+        "ref": "persona/persona.md#persona-v2 (Canva MAHdHEUv76M)",
+        "desc": "beautiful Malay woman 25-32 wearing a hijab, fit toned figure, modest fitted outfit, natural makeup, confident friendly smile",
+        "buka": "Weh, dengar dulu.",
+        "tutup": "Aku letak kat beg kuning, tengok sendiri.",
+    },
 }
-SALURAN = [("tt", "TikTok"), ("ig", "Instagram Reels"), ("fb", "Facebook Reels"),
+SALURAN =[("tt", "TikTok"), ("ig", "Instagram Reels"), ("fb", "Facebook Reels"),
            ("yt", "YouTube Shorts"), ("th", "Threads"), ("sv", "Shopee Video")]
 NEG = ("No face drift between panels / No product drift (design, colour, logo unchanged) / No cartoon / "
        "No plastic skin / No extra fingers / No deformation / No watermark / No subtitle / "
-       "No text overlay or labels in panels or video / No drastic background change")
+       "No text overlay or labels in panels or video / No drastic background change / "
+       "No sexualized or suggestive poses / No person shown wearing only underwear")
 
 
 def pendek(nama):
