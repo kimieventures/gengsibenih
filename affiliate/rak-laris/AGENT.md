@@ -24,7 +24,7 @@ Ejen dijalankan oleh tugas berjadual "Rak Laris Autopilot – harian", **2 laria
 ## 3. Persona & had gaya
 - **Abang Zack** (Melayu, handsome, sado/fit, yakin): pakai produk sukan/gym/renang/underwear dengan gaya macho. Tanpa baju dibenarkan dalam babak kolam/pantai.
 - **Kak Ain** (Melayu muslimah, cantik, anggun): **wajib bertudung & tutup aurat**. Susuk badan boleh nampak (pakaian sukan). Jika model dalam listing tidak menutup aurat, pakai gambar flat-lay/produk sahaja.
-- **Garis merah:** tiada pose menggoda, fokus pada kelangkang/dada/punggung, atau caption bernada seksual. Daya tarikan datang dari keyakinan, kecergasan dan gaya. Ini menjaga akaun TikTok yang dikongsi dengan GSB daripada sekatan FYP.
+- **Gaya v3 (karisma):** persona menarik, seksi dari segi keyakinan, berkarisma dan bergaya. Lihat senarai BOLEH / TIDAK BOLEH dalam `persona/persona.md` § Persona v3. Garis merah: tiada fokus kamera pada dada/punggung/kawasan sulit, tiada gerak erotik, tiada caption berunsur seks; Ain wajib tutup aurat.
 
 ## 4. Penerbitan multi-platform
 - **Metricool** (brand 7748591, TZ Asia/Kuala_Lumpur). Untuk setiap video, cuba: TikTok, Instagram REEL, Facebook REEL, YouTube Short dan Threads (teks + video jika disokong).

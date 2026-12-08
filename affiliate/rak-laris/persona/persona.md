@@ -83,3 +83,19 @@ Tunjuk produk **dipakai & dipadankan di badan**: terletak elok, nampak hebat, se
 - Seluar dalam lelaki: Zack boleh pakai boxer dalam pose model biasa (berdiri tegak, bingkai pinggang–peha, fokus waistband & potongan), atau boxer + jogger/tee. Gaya atlet yakin, bukan erotik.
 - Garis merah (TikTok/FYP + akaun sama dengan GSB): tiada pose/gerak menggoda, tiada close-up kawasan sulit, tiada bulge-focus, tiada kapsyen/VO berbaur seksual ("menghairahkan", "panas"). Tujuan: "macho, fit, yakin" — bukan "menggoda".
 - Produk dalam video tetap sama dengan gambar listing.
+
+## Persona v3 — "Karisma & daya tarikan" (8 Dis malam, arahan Boss — ganti bahagian bercanggah di atas)
+Matlamat: persona nampak **menarik, seksi dari segi keyakinan, berkarisma, bergaya**. Penonton berhenti scroll kerana aura dan keyakinan persona, bukan kerana unsur seks.
+
+**BOLEH (galakkan):**
+- Pandangan mata yakin terus ke kamera, senyum separuh/smirk, kening angkat, kenyit mata ringan.
+- Walk-in slow-mo ke kamera, tolehan rambut (Zack) / betulkan tudung dengan gaya (Ain), cahaya sinematik (golden hour, rim light gym).
+- Zack: otot jelas, kulit berpeluh lepas workout, singlet/compression/tee fitted, tanpa baju di kolam/pantai, flex lengan, pose atlet.
+- Ain: pakaian fitted yang menampakkan susuk tetapi **WAJIB tutup aurat** (bertudung, lengan, kaki, leher dan dada bertutup, tidak jarang, tidak basah melekat). Mekap glam, pose model fesyen, yakin dan anggun.
+- VO dan caption: "nampak power", "confident gila", "terletak cun", "aura lain macam", "bergaya habis".
+
+**TIDAK BOLEH (garis merah — FYP TikTok + akaun dikongsi dengan GSB):**
+- Kamera berlama pada dada, punggung atau kawasan sulit. Bulge-focus.
+- Gigit bibir, sentuh badan sendiri secara sensual, gerak/tarian erotik, pose atas katil.
+- Kata-kata atau caption berunsur seks atau dewasa.
+- Ain tanpa tudung atau aurat terdedah.
