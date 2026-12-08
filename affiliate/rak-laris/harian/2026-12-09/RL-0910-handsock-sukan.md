@@ -1,6 +1,6 @@
 # RL-0910 · Handsock sukan unisex HS7429
 
-**Status:** ✅ LULUS AZIZUL (8 Dis 2026) — sedia produksi media · Batch 2026-12-09 · Persona: Kak Ain v2 (A) · Template ITH: T9 Fesyen Muslimah / SB01
+**Status:** ✅ LULUS AZIZUL (8 Dis 2026) — sedia produksi media · pindaan pengalaman pemakaian (8 Dis) · Batch 2026-12-09 · Persona: Kak Ain v2 (A) · Template ITH: T9 Fesyen Muslimah / SB01
 
 ## 1. Data produk (petunjuk pasaran)
 | Medan | Nilai |
@@ -19,16 +19,16 @@
 | Var | Teks skrin (frame pertama) | VO 0–2 s |
 |---|---|---|
 | A | **HANDSOCK MELOROT LAGI?** | "Angkat tangan sikit, handsock dah melorot." |
-| B | **216 RIBU DAH BELI** | "Benda kecil ni dah lebih 200 ribu terjual." |
+| B | **POV: ANGKAT TANGAN TANPA RISAU** | "POV: angkat tangan tinggi, langsung tak payah betulkan." |
 | C | **RIDER PUN PAKAI** | "Bukan untuk perempuan je — rider pun pakai." |
 
 ## 3. Skrip penuh 20 s (Hook A; tukar baris 0–2 s untuk B/C)
 | Saat | Babak | VO (BM santai) | Teks skrin | Visual |
 |---|---|---|---|---|
 | 0–2 | HOOK | "Angkat tangan sikit, handsock dah melorot." | **HANDSOCK MELOROT LAGI?** | close-up Ain betulkan handsock melorot sambil jogging |
-| 2–7 | MASALAH | "Weh, dengar dulu. Handsock biasa melorot bila bersukan atau tunggang motor." | Masalah sebenar | Ain angkat tangan ikat tudung, lengan terdedah, segan |
-| 7–15 | PENYELESAIAN | "Sampai aku jumpa handsock sukan unisex hs7429. Getah tak melorot, unisex, murah — untuk sukan & ride." | Handsock sukan unisex HS7429 | Ain angkat tangan tinggi & jogging, handsock kekal — demo: Ain jogging & angkat tangan tinggi — handsock tak melorot; Zack cameo pakai masa ride. |
-| 15–20 | CTA | "Aku letak kat beg kuning, tengok sendiri." | 🛒 TEKAN BEG KUNING | Ain & Zack (rider) senyum, tunjuk ke bawah |
+| 2–7 | MASALAH | "Weh, dengar dulu. Handsock melorot setiap kali angkat tangan — asyik betulkan, hilang fokus dan tak yakin." | Masalah sebenar | Ain angkat tangan ikat tudung, lengan terdedah, segan |
+| 7–15 | PENYELESAIAN | "Sampai aku jumpa handsock sukan unisex hs7429. Getah kemas tak melorot, terletak elok di lengan — bergerak bebas dengan yakin." | Handsock sukan unisex HS7429 | Ain pakai handsock (produk listing) + jersi fitted, jogging & angkat tangan tinggi — kekal kemas — demo: Ain pakai handsock dengan jersi fitted, jogging & angkat tangan tinggi ikat tudung — handsock kekal di tempat; Zack cameo pakai masa ride. |
+| 15–20 | CTA | "Aku letak kat beg kuning, tengok sendiri." | 🛒 TEKAN BEG KUNING | Ain & Zack (rider) senyum yakin, tunjuk ke bawah |
 
 Jalur tetap dari saat 3: `🛒 Beg kuning · semak varian dulu`. Label sudut: `Video AI · link affiliate`.
 
@@ -59,12 +59,12 @@ Jalur tetap dari saat 3: `🛒 Beg kuning · semak varian dulu`. Label sudut: `V
     },
     "panel_3_solution": {
       "shot": "product hero 50mm, bright key light",
-      "action": "Ain angkat tangan tinggi & jogging, handsock kekal",
+      "action": "Ain pakai handsock (produk listing) + jersi fitted, jogging & angkat tangan tinggi — kekal kemas",
       "mood": "relief, confident"
     },
     "panel_4_cta": {
       "shot": "half body 35mm, warm golden light",
-      "action": "Ain & Zack (rider) senyum, tunjuk ke bawah",
+      "action": "Ain & Zack (rider) senyum yakin, tunjuk ke bawah",
       "mood": "warm, trust, light urgency"
     }
   },
@@ -100,7 +100,7 @@ Jalur tetap dari saat 3: `🛒 Beg kuning · semak varian dulu`. Label sudut: `V
     {
       "panel": 2,
       "camera": "handheld slight shake",
-      "dialogue": "Handsock biasa melorot bila bersukan atau tunggang motor."
+      "dialogue": "Handsock melorot setiap kali angkat tangan"
     },
     {
       "panel": 3,
@@ -127,8 +127,8 @@ Nota: Flow = 8 s (4 panel). Untuk versi 20 s: sambung 2 klip Flow + narasi penuh
 | Instagram Reels | `rl0910_ig` | HANDSOCK MELOROT LAGI? Angkat tangan sikit, handsock dah melorot. ⏎ 👉 Link di bio (Rak Laris). Save untuk nanti! ⏎ #RakLaris #handsock #muslimahsport #affiliate |
 | Facebook Reels | `rl0910_fb` | HANDSOCK MELOROT LAGI? Angkat tangan sikit, handsock dah melorot. ⏎ Link produk dalam komen pertama 👇 (link affiliate) ⏎ #RakLaris #handsock #muslimahsport |
 | YouTube Shorts | `rl0910_yt` | Handsock sukan unisex HS7429 | Handsock Melorot Lagi? #Shorts #RakLaris #handsock #muslimahsport |
-| Threads | `rl0910_th` | Angkat tangan sikit, handsock dah melorot. Getah tak melorot, unisex, murah — untuk sukan & ride. Aku kumpul dalam Rak Laris: [LINK AFFILIATE rl0910_th] (link affiliate, AI visual) #handsock |
-| Shopee Video | `rl0910_sv` | Handsock sukan unisex HS7429. Getah tak melorot, unisex, murah — untuk sukan & ride. Semak varian sebelum checkout. (Video AI) |
+| Threads | `rl0910_th` | Angkat tangan sikit, handsock dah melorot. Getah kemas tak melorot, terletak elok di lengan — bergerak bebas dengan yakin. Aku kumpul dalam Rak Laris: [LINK AFFILIATE rl0910_th] (link affiliate, AI visual) #handsock |
+| Shopee Video | `rl0910_sv` | Handsock sukan unisex HS7429. Getah kemas tak melorot, terletak elok di lengan — bergerak bebas dengan yakin. Semak varian sebelum checkout. (Video AI) |
 
 ## 7. Pematuhan (Compliance) — semak sebelum LULUS
 - [ ] Produk dalam video sama dengan gambar listing (Flow guna gambar rujukan listing)
@@ -136,7 +136,7 @@ Nota: Flow = 8 s (4 panel). Untuk versi 20 s: sambung 2 klip Flow + narasi penuh
 - [ ] Tiada harga tepat, tiada '100%/paling murah/pasti', tiada claim perubatan, tiada testimoni rekaan
 - [ ] Demo yang dijana AI dilabel 'Ilustrasi' jika menunjukkan hasil
 - [ ] Muzik dari library platform sahaja
-- [ ] **Khusus produk:** Sahkan angka terjual & saiz (28CM pendek) dalam listing. Gaya Kak Ain: pakaian fitted menampakkan bentuk badan tetapi menutup aurat; produk dalam video MESTI sama potongan dengan gambar listing (jangan ubah panjang/fit produk).
+- [ ] **Khusus produk:** Sahkan angka terjual & saiz (28CM pendek) dalam listing. Gaya Kak Ain: pakaian fitted menampakkan bentuk badan tetapi menutup aurat; produk dalam video MESTI sama potongan dengan gambar listing (jangan ubah panjang/fit produk). PENGALAMAN PEMAKAIAN: tunjuk melalui demo (gerak, cermin, sepanjang hari) — persona AI TIDAK boleh claim 'aku dah pakai X bulan'. Petikan pengalaman pembeli hanya dari ulasan sebenar dalam listing (Boss/Claude salin & sahkan), ditulis 'kata pembeli: …'.
 
 ## 8. Keputusan Boss
 `LULUS` / `PINDA: <nota>` / `TOLAK` — tulis dalam REVIEW.md (atau komen pada papan review).

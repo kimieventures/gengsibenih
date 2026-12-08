@@ -25,30 +25,30 @@
    "persona": "Abang Zack v2",
    "template": "T1 Fesyen / SB01",
    "audiens": "Lelaki 18–40, kaki gym, rider, pekerja lapangan",
-   "masalah": "Seluar dalam lama longgar, panas dan melekat bila berpeluh — rimas seharian.",
-   "demo": "Regang kain boxer depan kamera, gulung masuk beg gym; pakai di bawah seluar pendek (tiada close-up badan).",
-   "manfaat": "Kain bernafas, set 5 warna — satu untuk setiap hari kerja.",
+   "masalah": "Boxer lama kendur, naik-naik bila squat dan panas melekat — tak yakin nak bergerak.",
+   "demo": "POV satu hari: Zack sarung boxer di bawah jogger, squat & angkat beban di gym — pinggang getah kekal di tempat, tak naik; nampak hanya waistband di atas jogger / pada patung badan (half-body mannequin) untuk tunjuk potongan.",
+   "manfaat": "Pinggang tak bergulung, kain bernafas — gerak bebas, rasa yakin dari pagi sampai gym.",
    "hooks": [
     [
      "BOXER LAMA DAH LONGGAR?",
      "Boxer lama korang dah kendur macam getah nasi lemak?"
     ],
     [
-     "5 HARI, 5 WARNA",
-     "Isnin sampai Jumaat settle, satu set je."
+     "POV: SQUAT TANPA BETULKAN SELUAR",
+     "POV: squat seratus kali, tak payah betulkan apa-apa."
     ],
     [
-     "LEPAS GYM TAK RIMAS",
-     "Lepas gym, benda pertama aku tukar ni."
+     "YAKIN DARI DALAM",
+     "Orang tak nampak, tapi rasa yakin tu datang dari dalam."
     ]
    ],
    "visual": [
     "close-up Zack sado pegang boxer lama yang kendur, angkat kening",
-    "Zack lepas gym berpeluh, tarik baju, muka rimas (berpakaian penuh)",
-    "flat-lay 5 boxer warna-warni, tangan regang kain",
-    "Zack senyum pakai t-shirt fitted, susun boxer dalam laci, tunjuk ke bawah"
+    "Zack di gym squat, tarik-tarik seluar, muka tak selesa (berpakaian penuh)",
+    "Zack pakai jogger + t-shirt fitted, squat & deadlift lancar; waistband boxer (produk listing) nampak sedikit di atas jogger; selang dengan shot patung badan memakai boxer untuk tunjuk potongan",
+    "Zack depan cermin gym, betulkan t-shirt, senyum yakin, tunjuk ke bawah"
    ],
-   "pengesahan": "Paparan produk: flat-lay / di tangan / regang kain sahaja — TIADA model berseluar dalam sahaja (polisi TikTok). Sahkan saiz & bahan ikut listing.",
+   "pengesahan": "Paparan produk: flat-lay / di tangan / regang kain sahaja — TIADA model berseluar dalam sahaja (polisi TikTok). Sahkan saiz & bahan ikut listing. PENGALAMAN PEMAKAIAN: tunjuk melalui demo (gerak, cermin, sepanjang hari) — persona AI TIDAK boleh claim 'aku dah pakai X bulan'. Petikan pengalaman pembeli hanya dari ulasan sebenar dalam listing (Boss/Claude salin & sahkan), ditulis 'kata pembeli: …'.",
    "hashtag": [
     "#boxerlelaki",
     "#seluardalamlelaki"
@@ -295,30 +295,30 @@
    "persona": "Kak Ain v2 (A)",
    "template": "T9 Fesyen Muslimah / SB01",
    "audiens": "Muslimah 18–45, jogging, zumba, aktiviti sekolah",
-   "masalah": "Baju sukan biasa pendek & ketat — tak selesa nak bersenam di luar.",
-   "demo": "Ain jogging & zumba pakai jersi fitted ikut bentuk badan, bertudung sukan.",
-   "manfaat": "Potongan muslimah tapi kemas ikut badan, microfiber cepat kering, saiz S–XL (P3 sampai 7XL).",
+   "masalah": "Baju sukan biasa sama ada terlalu longgar nampak selekeh, atau terlalu pendek tak sopan — hilang yakin nak senam di luar.",
+   "demo": "Ain pakai jersi + seluar sukan fitted, pusing depan cermin tunjuk potongan elok di badan, kemudian jogging, regang tangan tinggi — baju kekal kemas, tak terselak.",
+   "manfaat": "Terletak elok di badan, nampak kemas & bergaya tapi tetap sopan — ringan, cepat kering, rasa yakin bila bergerak.",
    "hooks": [
     [
      "MUSLIMAH NAK JOGGING?",
-     "Nak jogging tapi baju sukan semua pendek?"
+     "Nak jogging tapi baju sukan semua tak kena?"
     ],
     [
-     "1 JUTA DAH TERJUAL",
-     "Jersi muslimah ni kenapa ramai sangat beli?"
+     "POV: OUTFIT JOGGING YANG TERLETAK",
+     "POV: keluar jogging, rasa yakin sebab outfit terletak elok."
     ],
     [
-     "ZUMBA TANPA RISAU",
-     "Zumba petang ni, tetap kemas dan selesa."
+     "SOPAN TAPI NAMPAK HEBAT",
+     "Siapa kata muslimah tak boleh nampak hebat masa bersukan?"
     ]
    ],
    "visual": [
-    "close-up Ain cantik bertudung sukan pegang baju sukan pendek, geleng",
-    "Ain betulkan baju terselak masa regang badan di taman",
-    "Ain jogging & zumba dengan jersi fitted ikut bentuk badan, kain bergerak ringan",
-    "Ain senyum selepas senaman, tunjuk ke bawah"
+    "close-up Ain cantik bertudung sukan tengok baju sukan longgar di cermin, muka tak puas hati",
+    "Ain regang badan di taman, baju lama terselak / berkedut, betulkan",
+    "Ain pakai jersi (produk listing) fitted di badan, pusing depan cermin, kemudian jogging & regang tangan tinggi — kemas, tak terselak",
+    "Ain senyum yakin selepas jogging, lap peluh, tunjuk ke bawah"
    ],
-   "pengesahan": "Angka terjual ikut FindNiche — sahkan dalam listing. Sahkan varian P1/P2/P3 & saiz. Gaya Kak Ain: pakaian fitted menampakkan bentuk badan tetapi menutup aurat; produk dalam video MESTI sama potongan dengan gambar listing (jangan ubah panjang/fit produk).",
+   "pengesahan": "Angka terjual ikut FindNiche — sahkan dalam listing. Sahkan varian P1/P2/P3 & saiz. Gaya Kak Ain: pakaian fitted menampakkan bentuk badan tetapi menutup aurat; produk dalam video MESTI sama potongan dengan gambar listing (jangan ubah panjang/fit produk). PENGALAMAN PEMAKAIAN: tunjuk melalui demo (gerak, cermin, sepanjang hari) — persona AI TIDAK boleh claim 'aku dah pakai X bulan'. Petikan pengalaman pembeli hanya dari ulasan sebenar dalam listing (Boss/Claude salin & sahkan), ditulis 'kata pembeli: …'.",
    "hashtag": [
     "#jersimuslimah",
     "#muslimahactive"
@@ -340,30 +340,30 @@
    "persona": "Kak Ain v2 (A)",
    "template": "T9 Fesyen Muslimah / SB01",
    "audiens": "Wanita 18–45, gym, pilates, kerja & santai",
-   "masalah": "Legging terlalu nipis & melekat — segan nak pakai keluar.",
-   "demo": "Ain gym/pilates dengan seluar scuba, kemudian jalan ke kafe pakai seluar sama.",
-   "manfaat": "Scuba tebal sederhana, stretch, tak jarang — sukan ke santai.",
+   "masalah": "Legging nipis jarang dan melekat tak cantik — segan nak squat, segan nak keluar ke kafe lepas gym.",
+   "demo": "Ain pakai seluar scuba dengan baju sukan fitted, squat & lunge depan cermin gym — tak jarang, potongan terletak; kemudian terus jalan ke kafe dengan yakin.",
+   "manfaat": "Kain tebal sederhana tak jarang, stretch ikut pergerakan, potongan cantik di badan — gym ke kafe tanpa tukar.",
    "hooks": [
     [
      "LEGGING TERLALU JARANG?",
      "Legging nipis sangat sampai segan nak bangun?"
     ],
     [
-     "GYM KE KAFE, SATU SELUAR",
-     "Lepas pilates terus ke kafe — tak tukar."
+     "POV: SQUAT TANPA RISAU",
+     "POV: squat depan cermin gym, langsung tak risau."
     ],
     [
-     "NOMBOR 1 SUKAN MINGGU NI",
-     "Seluar ni nombor satu kategori sukan minggu ni."
+     "GYM KE KAFE, SATU SELUAR",
+     "Lepas pilates terus ke kafe — tak tukar, tetap nampak kemas."
     ]
    ],
    "visual": [
     "close-up Ain bertudung pegang legging nipis dekat cahaya, muka risau",
-    "Ain di gym tarik baju tutup legging, tak selesa",
-    "Ain pilates & lunge dengan seluar scuba, kamera ikut kaki",
-    "Ain jalan masuk kafe, senyum, tunjuk ke bawah"
+    "Ain di gym tarik baju tutup legging, tak selesa nak squat",
+    "Ain pakai seluar scuba (produk listing) + baju sukan fitted, squat & lunge depan cermin — tak jarang, terletak elok",
+    "Ain jalan masuk kafe dengan yakin, senyum, tunjuk ke bawah"
    ],
-   "pengesahan": "'Nombor 1' = ranking FindNiche 7 hari — sebut 'antara paling laris' sahaja. Sahkan bahan & saiz. Gaya Kak Ain: pakaian fitted menampakkan bentuk badan tetapi menutup aurat; produk dalam video MESTI sama potongan dengan gambar listing (jangan ubah panjang/fit produk).",
+   "pengesahan": "'Nombor 1' = ranking FindNiche 7 hari — sebut 'antara paling laris' sahaja. Sahkan bahan & saiz. Gaya Kak Ain: pakaian fitted menampakkan bentuk badan tetapi menutup aurat; produk dalam video MESTI sama potongan dengan gambar listing (jangan ubah panjang/fit produk). PENGALAMAN PEMAKAIAN: tunjuk melalui demo (gerak, cermin, sepanjang hari) — persona AI TIDAK boleh claim 'aku dah pakai X bulan'. Petikan pengalaman pembeli hanya dari ulasan sebenar dalam listing (Boss/Claude salin & sahkan), ditulis 'kata pembeli: …'.",
    "hashtag": [
     "#seluarsukanwanita",
     "#muslimahgym"
@@ -385,30 +385,30 @@
    "persona": "Kak Ain v2 (A)",
    "template": "T9 Fesyen Muslimah / SB01",
    "audiens": "Muslimah 18–45, family trip pantai/kolam, waterpark",
-   "masalah": "Mandi kolam pakai t-shirt & seluar biasa — berat, melekat, tak selesa.",
-   "demo": "Ain di kolam waterpark pakai baju renang muslimah sehelai lengan panjang dengan skirt.",
-   "manfaat": "Sehelai, lengan panjang, ada skirt — sopan dan ringan dalam air.",
+   "masalah": "Mandi kolam pakai baju biasa — berat, melekat, nampak tak kemas; akhirnya duduk tepi je tengok anak main.",
+   "demo": "Ain pakai baju renang muslimah, berenang & main air dengan anak, naik dari kolam — baju tak berat, terletak kemas, skirt menutup.",
+   "manfaat": "Sehelai, lengan panjang, berskirt — ringan dalam air, terletak kemas bila naik, yakin join anak main.",
    "hooks": [
     [
      "MANDI KOLAM PAKAI T-SHIRT?",
      "Mandi kolam pakai baju biasa, naik terus berat."
     ],
     [
-     "WATERPARK CUTI SEKOLAH",
-     "Bawa anak ke waterpark? Mak pun boleh mandi sekali."
+     "POV: MAK PUN JOIN MAIN AIR",
+     "POV: kali ni mak tak duduk tepi, mak join sekali."
     ],
     [
-     "SOPAN TAPI SELESA",
-     "Sopan, ringan, tak melekat bila basah."
+     "NAIK DARI KOLAM, TETAP KEMAS",
+     "Naik dari kolam pun tetap kemas dan yakin."
     ]
    ],
    "visual": [
     "close-up Ain naik kolam dengan t-shirt basah berat, muka tak selesa",
     "Ain duduk tepi kolam tengok anak main, tak boleh join",
-    "Ain pakai baju renang muslimah, main air dengan anak",
-    "Ain senyum tepi kolam bertuala, tunjuk ke bawah"
+    "Ain pakai baju renang muslimah (produk listing) main air dengan anak, naik dari kolam — terletak kemas",
+    "Ain senyum yakin bertuala tepi kolam, tunjuk ke bawah"
    ],
-   "pengesahan": "Sahkan model termasuk tudung/hood atau tidak; jangan claim 'UV protection' tanpa listing. Gaya Kak Ain: pakaian fitted menampakkan bentuk badan tetapi menutup aurat; produk dalam video MESTI sama potongan dengan gambar listing (jangan ubah panjang/fit produk).",
+   "pengesahan": "Sahkan model termasuk tudung/hood atau tidak; jangan claim 'UV protection' tanpa listing. Gaya Kak Ain: pakaian fitted menampakkan bentuk badan tetapi menutup aurat; produk dalam video MESTI sama potongan dengan gambar listing (jangan ubah panjang/fit produk). PENGALAMAN PEMAKAIAN: tunjuk melalui demo (gerak, cermin, sepanjang hari) — persona AI TIDAK boleh claim 'aku dah pakai X bulan'. Petikan pengalaman pembeli hanya dari ulasan sebenar dalam listing (Boss/Claude salin & sahkan), ditulis 'kata pembeli: …'.",
    "hashtag": [
     "#bajurenangmuslimah",
     "#burkini"
@@ -430,17 +430,17 @@
    "persona": "Kak Ain v2 (A)",
    "template": "T9 Fesyen Muslimah / SB01",
    "audiens": "Muslimah & lelaki rider, jogging, kerja luar",
-   "masalah": "Handsock biasa melorot bila bersukan atau tunggang motor.",
-   "demo": "Ain jogging & angkat tangan tinggi — handsock tak melorot; Zack cameo pakai masa ride.",
-   "manfaat": "Getah tak melorot, unisex, murah — untuk sukan & ride.",
+   "masalah": "Handsock melorot setiap kali angkat tangan — asyik betulkan, hilang fokus dan tak yakin.",
+   "demo": "Ain pakai handsock dengan jersi fitted, jogging & angkat tangan tinggi ikat tudung — handsock kekal di tempat; Zack cameo pakai masa ride.",
+   "manfaat": "Getah kemas tak melorot, terletak elok di lengan — bergerak bebas dengan yakin.",
    "hooks": [
     [
      "HANDSOCK MELOROT LAGI?",
      "Angkat tangan sikit, handsock dah melorot."
     ],
     [
-     "216 RIBU DAH BELI",
-     "Benda kecil ni dah lebih 200 ribu terjual."
+     "POV: ANGKAT TANGAN TANPA RISAU",
+     "POV: angkat tangan tinggi, langsung tak payah betulkan."
     ],
     [
      "RIDER PUN PAKAI",
@@ -450,10 +450,10 @@
    "visual": [
     "close-up Ain betulkan handsock melorot sambil jogging",
     "Ain angkat tangan ikat tudung, lengan terdedah, segan",
-    "Ain angkat tangan tinggi & jogging, handsock kekal",
-    "Ain & Zack (rider) senyum, tunjuk ke bawah"
+    "Ain pakai handsock (produk listing) + jersi fitted, jogging & angkat tangan tinggi — kekal kemas",
+    "Ain & Zack (rider) senyum yakin, tunjuk ke bawah"
    ],
-   "pengesahan": "Sahkan angka terjual & saiz (28CM pendek) dalam listing. Gaya Kak Ain: pakaian fitted menampakkan bentuk badan tetapi menutup aurat; produk dalam video MESTI sama potongan dengan gambar listing (jangan ubah panjang/fit produk).",
+   "pengesahan": "Sahkan angka terjual & saiz (28CM pendek) dalam listing. Gaya Kak Ain: pakaian fitted menampakkan bentuk badan tetapi menutup aurat; produk dalam video MESTI sama potongan dengan gambar listing (jangan ubah panjang/fit produk). PENGALAMAN PEMAKAIAN: tunjuk melalui demo (gerak, cermin, sepanjang hari) — persona AI TIDAK boleh claim 'aku dah pakai X bulan'. Petikan pengalaman pembeli hanya dari ulasan sebenar dalam listing (Boss/Claude salin & sahkan), ditulis 'kata pembeli: …'.",
    "hashtag": [
     "#handsock",
     "#muslimahsport"

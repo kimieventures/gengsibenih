@@ -1,6 +1,6 @@
 # RL-0901 · Boxer lelaki set 5 helai
 
-**Status:** ✅ LULUS AZIZUL (8 Dis 2026) — sedia produksi media · Batch 2026-12-09 · Persona: Abang Zack v2 · Template ITH: T1 Fesyen / SB01
+**Status:** ✅ LULUS AZIZUL (8 Dis 2026) — sedia produksi media · pindaan pengalaman pemakaian (8 Dis) · Batch 2026-12-09 · Persona: Abang Zack v2 · Template ITH: T1 Fesyen / SB01
 
 ## 1. Data produk (petunjuk pasaran)
 | Medan | Nilai |
@@ -19,16 +19,16 @@
 | Var | Teks skrin (frame pertama) | VO 0–2 s |
 |---|---|---|
 | A | **BOXER LAMA DAH LONGGAR?** | "Boxer lama korang dah kendur macam getah nasi lemak?" |
-| B | **5 HARI, 5 WARNA** | "Isnin sampai Jumaat settle, satu set je." |
-| C | **LEPAS GYM TAK RIMAS** | "Lepas gym, benda pertama aku tukar ni." |
+| B | **POV: SQUAT TANPA BETULKAN SELUAR** | "POV: squat seratus kali, tak payah betulkan apa-apa." |
+| C | **YAKIN DARI DALAM** | "Orang tak nampak, tapi rasa yakin tu datang dari dalam." |
 
 ## 3. Skrip penuh 20 s (Hook A; tukar baris 0–2 s untuk B/C)
 | Saat | Babak | VO (BM santai) | Teks skrin | Visual |
 |---|---|---|---|---|
 | 0–2 | HOOK | "Boxer lama korang dah kendur macam getah nasi lemak?" | **BOXER LAMA DAH LONGGAR?** | close-up Zack sado pegang boxer lama yang kendur, angkat kening |
-| 2–7 | MASALAH | "Jangan scroll dulu. Seluar dalam lama longgar, panas dan melekat bila berpeluh — rimas seharian." | Masalah sebenar | Zack lepas gym berpeluh, tarik baju, muka rimas (berpakaian penuh) |
-| 7–15 | PENYELESAIAN | "Sampai aku jumpa boxer lelaki set 5 helai. Kain bernafas, set 5 warna — satu untuk setiap hari kerja." | Boxer lelaki set 5 helai | flat-lay 5 boxer warna-warni, tangan regang kain — demo: Regang kain boxer depan kamera, gulung masuk beg gym; pakai di bawah seluar pendek (tiada close-up badan). |
-| 15–20 | CTA | "Beg kuning bawah ni, check saiz dulu." | 🛒 TEKAN BEG KUNING | Zack senyum pakai t-shirt fitted, susun boxer dalam laci, tunjuk ke bawah |
+| 2–7 | MASALAH | "Jangan scroll dulu. Boxer lama kendur, naik-naik bila squat dan panas melekat — tak yakin nak bergerak." | Masalah sebenar | Zack di gym squat, tarik-tarik seluar, muka tak selesa (berpakaian penuh) |
+| 7–15 | PENYELESAIAN | "Sampai aku jumpa boxer lelaki set 5 helai. Pinggang tak bergulung, kain bernafas — gerak bebas, rasa yakin dari pagi sampai gym." | Boxer lelaki set 5 helai | Zack pakai jogger + t-shirt fitted, squat & deadlift lancar; waistband boxer (produk listing) nampak sedikit di atas jogger; selang dengan shot patung badan memakai boxer untuk tunjuk potongan — demo: POV satu hari: Zack sarung boxer di bawah jogger, squat & angkat beban di gym — pinggang getah kekal di tempat, tak naik; nampak hanya waistband di atas jogger / pada patung badan (half-body mannequin) untuk tunjuk potongan. |
+| 15–20 | CTA | "Beg kuning bawah ni, check saiz dulu." | 🛒 TEKAN BEG KUNING | Zack depan cermin gym, betulkan t-shirt, senyum yakin, tunjuk ke bawah |
 
 Jalur tetap dari saat 3: `🛒 Beg kuning · semak varian dulu`. Label sudut: `Video AI · link affiliate`.
 
@@ -54,17 +54,17 @@ Jalur tetap dari saat 3: `🛒 Beg kuning · semak varian dulu`. Label sudut: `V
     },
     "panel_2_problem": {
       "shot": "medium 35mm, slightly underexposed",
-      "action": "Zack lepas gym berpeluh, tarik baju, muka rimas (berpakaian penuh)",
+      "action": "Zack di gym squat, tarik-tarik seluar, muka tak selesa (berpakaian penuh)",
       "mood": "real struggle, empathy"
     },
     "panel_3_solution": {
       "shot": "product hero 50mm, bright key light",
-      "action": "flat-lay 5 boxer warna-warni, tangan regang kain",
+      "action": "Zack pakai jogger + t-shirt fitted, squat & deadlift lancar; waistband boxer (produk listing) nampak sedikit di atas jogger; selang dengan shot patung badan memakai boxer untuk tunjuk potongan",
       "mood": "relief, confident"
     },
     "panel_4_cta": {
       "shot": "half body 35mm, warm golden light",
-      "action": "Zack senyum pakai t-shirt fitted, susun boxer dalam laci, tunjuk ke bawah",
+      "action": "Zack depan cermin gym, betulkan t-shirt, senyum yakin, tunjuk ke bawah",
       "mood": "warm, trust, light urgency"
     }
   },
@@ -100,7 +100,7 @@ Jalur tetap dari saat 3: `🛒 Beg kuning · semak varian dulu`. Label sudut: `V
     {
       "panel": 2,
       "camera": "handheld slight shake",
-      "dialogue": "Seluar dalam lama longgar, panas dan melekat bila berpeluh"
+      "dialogue": "Boxer lama kendur, naik-naik bila squat dan panas melekat"
     },
     {
       "panel": 3,
@@ -127,8 +127,8 @@ Nota: Flow = 8 s (4 panel). Untuk versi 20 s: sambung 2 klip Flow + narasi penuh
 | Instagram Reels | `rl0901_ig` | BOXER LAMA DAH LONGGAR? Boxer lama korang dah kendur macam getah nasi lemak? ⏎ 👉 Link di bio (Rak Laris). Save untuk nanti! ⏎ #RakLaris #boxerlelaki #seluardalamlelaki #affiliate |
 | Facebook Reels | `rl0901_fb` | BOXER LAMA DAH LONGGAR? Boxer lama korang dah kendur macam getah nasi lemak? ⏎ Link produk dalam komen pertama 👇 (link affiliate) ⏎ #RakLaris #boxerlelaki #seluardalamlelaki |
 | YouTube Shorts | `rl0901_yt` | Boxer lelaki set 5 helai | Boxer Lama Dah Longgar? #Shorts #RakLaris #boxerlelaki #seluardalamlelaki |
-| Threads | `rl0901_th` | Boxer lama korang dah kendur macam getah nasi lemak? Kain bernafas, set 5 warna — satu untuk setiap hari kerja. Aku kumpul dalam Rak Laris: [LINK AFFILIATE rl0901_th] (link affiliate, AI visual) #boxerlelaki |
-| Shopee Video | `rl0901_sv` | Boxer lelaki set 5 helai. Kain bernafas, set 5 warna — satu untuk setiap hari kerja. Semak varian sebelum checkout. (Video AI) |
+| Threads | `rl0901_th` | Boxer lama korang dah kendur macam getah nasi lemak? Pinggang tak bergulung, kain bernafas — gerak bebas, rasa yakin dari pagi sampai gym. Aku kumpul dalam Rak Laris: [LINK AFFILIATE rl0901_th] (link affiliate, AI visual) #boxerlelaki |
+| Shopee Video | `rl0901_sv` | Boxer lelaki set 5 helai. Pinggang tak bergulung, kain bernafas — gerak bebas, rasa yakin dari pagi sampai gym. Semak varian sebelum checkout. (Video AI) |
 
 ## 7. Pematuhan (Compliance) — semak sebelum LULUS
 - [ ] Produk dalam video sama dengan gambar listing (Flow guna gambar rujukan listing)
@@ -136,7 +136,7 @@ Nota: Flow = 8 s (4 panel). Untuk versi 20 s: sambung 2 klip Flow + narasi penuh
 - [ ] Tiada harga tepat, tiada '100%/paling murah/pasti', tiada claim perubatan, tiada testimoni rekaan
 - [ ] Demo yang dijana AI dilabel 'Ilustrasi' jika menunjukkan hasil
 - [ ] Muzik dari library platform sahaja
-- [ ] **Khusus produk:** Paparan produk: flat-lay / di tangan / regang kain sahaja — TIADA model berseluar dalam sahaja (polisi TikTok). Sahkan saiz & bahan ikut listing.
+- [ ] **Khusus produk:** Paparan produk: flat-lay / di tangan / regang kain sahaja — TIADA model berseluar dalam sahaja (polisi TikTok). Sahkan saiz & bahan ikut listing. PENGALAMAN PEMAKAIAN: tunjuk melalui demo (gerak, cermin, sepanjang hari) — persona AI TIDAK boleh claim 'aku dah pakai X bulan'. Petikan pengalaman pembeli hanya dari ulasan sebenar dalam listing (Boss/Claude salin & sahkan), ditulis 'kata pembeli: …'.
 
 ## 8. Keputusan Boss
 `LULUS` / `PINDA: <nota>` / `TOLAK` — tulis dalam REVIEW.md (atau komen pada papan review).

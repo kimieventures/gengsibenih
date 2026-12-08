@@ -1,6 +1,6 @@
 # RL-0909 · Baju renang muslimah sehelai lengan panjang berskirt
 
-**Status:** ✅ LULUS AZIZUL (8 Dis 2026) — sedia produksi media · Batch 2026-12-09 · Persona: Kak Ain v2 (A) · Template ITH: T9 Fesyen Muslimah / SB01
+**Status:** ✅ LULUS AZIZUL (8 Dis 2026) — sedia produksi media · pindaan pengalaman pemakaian (8 Dis) · Batch 2026-12-09 · Persona: Kak Ain v2 (A) · Template ITH: T9 Fesyen Muslimah / SB01
 
 ## 1. Data produk (petunjuk pasaran)
 | Medan | Nilai |
@@ -19,16 +19,16 @@
 | Var | Teks skrin (frame pertama) | VO 0–2 s |
 |---|---|---|
 | A | **MANDI KOLAM PAKAI T-SHIRT?** | "Mandi kolam pakai baju biasa, naik terus berat." |
-| B | **WATERPARK CUTI SEKOLAH** | "Bawa anak ke waterpark? Mak pun boleh mandi sekali." |
-| C | **SOPAN TAPI SELESA** | "Sopan, ringan, tak melekat bila basah." |
+| B | **POV: MAK PUN JOIN MAIN AIR** | "POV: kali ni mak tak duduk tepi, mak join sekali." |
+| C | **NAIK DARI KOLAM, TETAP KEMAS** | "Naik dari kolam pun tetap kemas dan yakin." |
 
 ## 3. Skrip penuh 20 s (Hook A; tukar baris 0–2 s untuk B/C)
 | Saat | Babak | VO (BM santai) | Teks skrin | Visual |
 |---|---|---|---|---|
 | 0–2 | HOOK | "Mandi kolam pakai baju biasa, naik terus berat." | **MANDI KOLAM PAKAI T-SHIRT?** | close-up Ain naik kolam dengan t-shirt basah berat, muka tak selesa |
-| 2–7 | MASALAH | "Weh, dengar dulu. Mandi kolam pakai t-shirt & seluar biasa — berat, melekat, tak selesa." | Masalah sebenar | Ain duduk tepi kolam tengok anak main, tak boleh join |
-| 7–15 | PENYELESAIAN | "Sampai aku jumpa baju renang muslimah sehelai lengan panjang berskirt. Sehelai, lengan panjang, ada skirt — sopan dan ringan dalam air." | Baju renang muslimah sehelai lengan panjang berskirt | Ain pakai baju renang muslimah, main air dengan anak — demo: Ain di kolam waterpark pakai baju renang muslimah sehelai lengan panjang dengan skirt. |
-| 15–20 | CTA | "Aku letak kat beg kuning, tengok sendiri." | 🛒 TEKAN BEG KUNING | Ain senyum tepi kolam bertuala, tunjuk ke bawah |
+| 2–7 | MASALAH | "Weh, dengar dulu. Mandi kolam pakai baju biasa — berat, melekat, nampak tak kemas; akhirnya duduk tepi je tengok anak main." | Masalah sebenar | Ain duduk tepi kolam tengok anak main, tak boleh join |
+| 7–15 | PENYELESAIAN | "Sampai aku jumpa baju renang muslimah sehelai lengan panjang berskirt. Sehelai, lengan panjang, berskirt — ringan dalam air, terletak kemas bila naik, yakin join anak main." | Baju renang muslimah sehelai lengan panjang berskirt | Ain pakai baju renang muslimah (produk listing) main air dengan anak, naik dari kolam — terletak kemas — demo: Ain pakai baju renang muslimah, berenang & main air dengan anak, naik dari kolam — baju tak berat, terletak kemas, skirt menutup. |
+| 15–20 | CTA | "Aku letak kat beg kuning, tengok sendiri." | 🛒 TEKAN BEG KUNING | Ain senyum yakin bertuala tepi kolam, tunjuk ke bawah |
 
 Jalur tetap dari saat 3: `🛒 Beg kuning · semak varian dulu`. Label sudut: `Video AI · link affiliate`.
 
@@ -59,12 +59,12 @@ Jalur tetap dari saat 3: `🛒 Beg kuning · semak varian dulu`. Label sudut: `V
     },
     "panel_3_solution": {
       "shot": "product hero 50mm, bright key light",
-      "action": "Ain pakai baju renang muslimah, main air dengan anak",
+      "action": "Ain pakai baju renang muslimah (produk listing) main air dengan anak, naik dari kolam — terletak kemas",
       "mood": "relief, confident"
     },
     "panel_4_cta": {
       "shot": "half body 35mm, warm golden light",
-      "action": "Ain senyum tepi kolam bertuala, tunjuk ke bawah",
+      "action": "Ain senyum yakin bertuala tepi kolam, tunjuk ke bawah",
       "mood": "warm, trust, light urgency"
     }
   },
@@ -100,7 +100,7 @@ Jalur tetap dari saat 3: `🛒 Beg kuning · semak varian dulu`. Label sudut: `V
     {
       "panel": 2,
       "camera": "handheld slight shake",
-      "dialogue": "Mandi kolam pakai t-shirt & seluar biasa"
+      "dialogue": "Mandi kolam pakai baju biasa"
     },
     {
       "panel": 3,
@@ -127,8 +127,8 @@ Nota: Flow = 8 s (4 panel). Untuk versi 20 s: sambung 2 klip Flow + narasi penuh
 | Instagram Reels | `rl0909_ig` | MANDI KOLAM PAKAI T-SHIRT? Mandi kolam pakai baju biasa, naik terus berat. ⏎ 👉 Link di bio (Rak Laris). Save untuk nanti! ⏎ #RakLaris #bajurenangmuslimah #burkini #affiliate |
 | Facebook Reels | `rl0909_fb` | MANDI KOLAM PAKAI T-SHIRT? Mandi kolam pakai baju biasa, naik terus berat. ⏎ Link produk dalam komen pertama 👇 (link affiliate) ⏎ #RakLaris #bajurenangmuslimah #burkini |
 | YouTube Shorts | `rl0909_yt` | Baju renang muslimah sehelai lengan panjang berskirt | Mandi Kolam Pakai T-Shirt? #Shorts #RakLaris #bajurenangmuslimah #burkini |
-| Threads | `rl0909_th` | Mandi kolam pakai baju biasa, naik terus berat. Sehelai, lengan panjang, ada skirt — sopan dan ringan dalam air. Aku kumpul dalam Rak Laris: [LINK AFFILIATE rl0909_th] (link affiliate, AI visual) #bajurenangmuslimah |
-| Shopee Video | `rl0909_sv` | Baju renang muslimah sehelai lengan panjang berskirt. Sehelai, lengan panjang, ada skirt — sopan dan ringan dalam air. Semak varian sebelum checkout. (Video AI) |
+| Threads | `rl0909_th` | Mandi kolam pakai baju biasa, naik terus berat. Sehelai, lengan panjang, berskirt — ringan dalam air, terletak kemas bila naik, yakin join anak main. Aku kumpul dalam Rak Laris: [LINK AFFILIATE rl0909_th] (link affiliate, AI visual) #bajurenangmuslimah |
+| Shopee Video | `rl0909_sv` | Baju renang muslimah sehelai lengan panjang berskirt. Sehelai, lengan panjang, berskirt — ringan dalam air, terletak kemas bila naik, yakin join anak main. Semak varian sebelum checkout. (Video AI) |
 
 ## 7. Pematuhan (Compliance) — semak sebelum LULUS
 - [ ] Produk dalam video sama dengan gambar listing (Flow guna gambar rujukan listing)
@@ -136,7 +136,7 @@ Nota: Flow = 8 s (4 panel). Untuk versi 20 s: sambung 2 klip Flow + narasi penuh
 - [ ] Tiada harga tepat, tiada '100%/paling murah/pasti', tiada claim perubatan, tiada testimoni rekaan
 - [ ] Demo yang dijana AI dilabel 'Ilustrasi' jika menunjukkan hasil
 - [ ] Muzik dari library platform sahaja
-- [ ] **Khusus produk:** Sahkan model termasuk tudung/hood atau tidak; jangan claim 'UV protection' tanpa listing. Gaya Kak Ain: pakaian fitted menampakkan bentuk badan tetapi menutup aurat; produk dalam video MESTI sama potongan dengan gambar listing (jangan ubah panjang/fit produk).
+- [ ] **Khusus produk:** Sahkan model termasuk tudung/hood atau tidak; jangan claim 'UV protection' tanpa listing. Gaya Kak Ain: pakaian fitted menampakkan bentuk badan tetapi menutup aurat; produk dalam video MESTI sama potongan dengan gambar listing (jangan ubah panjang/fit produk). PENGALAMAN PEMAKAIAN: tunjuk melalui demo (gerak, cermin, sepanjang hari) — persona AI TIDAK boleh claim 'aku dah pakai X bulan'. Petikan pengalaman pembeli hanya dari ulasan sebenar dalam listing (Boss/Claude salin & sahkan), ditulis 'kata pembeli: …'.
 
 ## 8. Keputusan Boss
 `LULUS` / `PINDA: <nota>` / `TOLAK` — tulis dalam REVIEW.md (atau komen pada papan review).

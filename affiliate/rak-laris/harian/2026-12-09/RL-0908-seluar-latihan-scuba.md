@@ -1,6 +1,6 @@
 # RL-0908 · ELGINI E16243 seluar latihan scuba
 
-**Status:** ✅ LULUS AZIZUL (8 Dis 2026) — sedia produksi media · Batch 2026-12-09 · Persona: Kak Ain v2 (A) · Template ITH: T9 Fesyen Muslimah / SB01
+**Status:** ✅ LULUS AZIZUL (8 Dis 2026) — sedia produksi media · pindaan pengalaman pemakaian (8 Dis) · Batch 2026-12-09 · Persona: Kak Ain v2 (A) · Template ITH: T9 Fesyen Muslimah / SB01
 
 ## 1. Data produk (petunjuk pasaran)
 | Medan | Nilai |
@@ -19,16 +19,16 @@
 | Var | Teks skrin (frame pertama) | VO 0–2 s |
 |---|---|---|
 | A | **LEGGING TERLALU JARANG?** | "Legging nipis sangat sampai segan nak bangun?" |
-| B | **GYM KE KAFE, SATU SELUAR** | "Lepas pilates terus ke kafe — tak tukar." |
-| C | **NOMBOR 1 SUKAN MINGGU NI** | "Seluar ni nombor satu kategori sukan minggu ni." |
+| B | **POV: SQUAT TANPA RISAU** | "POV: squat depan cermin gym, langsung tak risau." |
+| C | **GYM KE KAFE, SATU SELUAR** | "Lepas pilates terus ke kafe — tak tukar, tetap nampak kemas." |
 
 ## 3. Skrip penuh 20 s (Hook A; tukar baris 0–2 s untuk B/C)
 | Saat | Babak | VO (BM santai) | Teks skrin | Visual |
 |---|---|---|---|---|
 | 0–2 | HOOK | "Legging nipis sangat sampai segan nak bangun?" | **LEGGING TERLALU JARANG?** | close-up Ain bertudung pegang legging nipis dekat cahaya, muka risau |
-| 2–7 | MASALAH | "Weh, dengar dulu. Legging terlalu nipis & melekat — segan nak pakai keluar." | Masalah sebenar | Ain di gym tarik baju tutup legging, tak selesa |
-| 7–15 | PENYELESAIAN | "Sampai aku jumpa elgini e16243 seluar latihan scuba. Scuba tebal sederhana, stretch, tak jarang — sukan ke santai." | ELGINI E16243 seluar latihan scuba | Ain pilates & lunge dengan seluar scuba, kamera ikut kaki — demo: Ain gym/pilates dengan seluar scuba, kemudian jalan ke kafe pakai seluar sama. |
-| 15–20 | CTA | "Aku letak kat beg kuning, tengok sendiri." | 🛒 TEKAN BEG KUNING | Ain jalan masuk kafe, senyum, tunjuk ke bawah |
+| 2–7 | MASALAH | "Weh, dengar dulu. Legging nipis jarang dan melekat tak cantik — segan nak squat, segan nak keluar ke kafe lepas gym." | Masalah sebenar | Ain di gym tarik baju tutup legging, tak selesa nak squat |
+| 7–15 | PENYELESAIAN | "Sampai aku jumpa elgini e16243 seluar latihan scuba. Kain tebal sederhana tak jarang, stretch ikut pergerakan, potongan cantik di badan — gym ke kafe tanpa tukar." | ELGINI E16243 seluar latihan scuba | Ain pakai seluar scuba (produk listing) + baju sukan fitted, squat & lunge depan cermin — tak jarang, terletak elok — demo: Ain pakai seluar scuba dengan baju sukan fitted, squat & lunge depan cermin gym — tak jarang, potongan terletak; kemudian terus jalan ke kafe dengan yakin. |
+| 15–20 | CTA | "Aku letak kat beg kuning, tengok sendiri." | 🛒 TEKAN BEG KUNING | Ain jalan masuk kafe dengan yakin, senyum, tunjuk ke bawah |
 
 Jalur tetap dari saat 3: `🛒 Beg kuning · semak varian dulu`. Label sudut: `Video AI · link affiliate`.
 
@@ -54,17 +54,17 @@ Jalur tetap dari saat 3: `🛒 Beg kuning · semak varian dulu`. Label sudut: `V
     },
     "panel_2_problem": {
       "shot": "medium 35mm, slightly underexposed",
-      "action": "Ain di gym tarik baju tutup legging, tak selesa",
+      "action": "Ain di gym tarik baju tutup legging, tak selesa nak squat",
       "mood": "real struggle, empathy"
     },
     "panel_3_solution": {
       "shot": "product hero 50mm, bright key light",
-      "action": "Ain pilates & lunge dengan seluar scuba, kamera ikut kaki",
+      "action": "Ain pakai seluar scuba (produk listing) + baju sukan fitted, squat & lunge depan cermin — tak jarang, terletak elok",
       "mood": "relief, confident"
     },
     "panel_4_cta": {
       "shot": "half body 35mm, warm golden light",
-      "action": "Ain jalan masuk kafe, senyum, tunjuk ke bawah",
+      "action": "Ain jalan masuk kafe dengan yakin, senyum, tunjuk ke bawah",
       "mood": "warm, trust, light urgency"
     }
   },
@@ -100,7 +100,7 @@ Jalur tetap dari saat 3: `🛒 Beg kuning · semak varian dulu`. Label sudut: `V
     {
       "panel": 2,
       "camera": "handheld slight shake",
-      "dialogue": "Legging terlalu nipis & melekat"
+      "dialogue": "Legging nipis jarang dan melekat tak cantik"
     },
     {
       "panel": 3,
@@ -127,8 +127,8 @@ Nota: Flow = 8 s (4 panel). Untuk versi 20 s: sambung 2 klip Flow + narasi penuh
 | Instagram Reels | `rl0908_ig` | LEGGING TERLALU JARANG? Legging nipis sangat sampai segan nak bangun? ⏎ 👉 Link di bio (Rak Laris). Save untuk nanti! ⏎ #RakLaris #seluarsukanwanita #muslimahgym #affiliate |
 | Facebook Reels | `rl0908_fb` | LEGGING TERLALU JARANG? Legging nipis sangat sampai segan nak bangun? ⏎ Link produk dalam komen pertama 👇 (link affiliate) ⏎ #RakLaris #seluarsukanwanita #muslimahgym |
 | YouTube Shorts | `rl0908_yt` | ELGINI E16243 seluar latihan scuba | Legging Terlalu Jarang? #Shorts #RakLaris #seluarsukanwanita #muslimahgym |
-| Threads | `rl0908_th` | Legging nipis sangat sampai segan nak bangun? Scuba tebal sederhana, stretch, tak jarang — sukan ke santai. Aku kumpul dalam Rak Laris: [LINK AFFILIATE rl0908_th] (link affiliate, AI visual) #seluarsukanwanita |
-| Shopee Video | `rl0908_sv` | ELGINI E16243 seluar latihan scuba. Scuba tebal sederhana, stretch, tak jarang — sukan ke santai. Semak varian sebelum checkout. (Video AI) |
+| Threads | `rl0908_th` | Legging nipis sangat sampai segan nak bangun? Kain tebal sederhana tak jarang, stretch ikut pergerakan, potongan cantik di badan — gym ke kafe tanpa tukar. Aku kumpul dalam Rak Laris: [LINK AFFILIATE rl0908_th] (link affiliate, AI visual) #seluarsukanwanita |
+| Shopee Video | `rl0908_sv` | ELGINI E16243 seluar latihan scuba. Kain tebal sederhana tak jarang, stretch ikut pergerakan, potongan cantik di badan — gym ke kafe tanpa tukar. Semak varian sebelum checkout. (Video AI) |
 
 ## 7. Pematuhan (Compliance) — semak sebelum LULUS
 - [ ] Produk dalam video sama dengan gambar listing (Flow guna gambar rujukan listing)
@@ -136,7 +136,7 @@ Nota: Flow = 8 s (4 panel). Untuk versi 20 s: sambung 2 klip Flow + narasi penuh
 - [ ] Tiada harga tepat, tiada '100%/paling murah/pasti', tiada claim perubatan, tiada testimoni rekaan
 - [ ] Demo yang dijana AI dilabel 'Ilustrasi' jika menunjukkan hasil
 - [ ] Muzik dari library platform sahaja
-- [ ] **Khusus produk:** 'Nombor 1' = ranking FindNiche 7 hari — sebut 'antara paling laris' sahaja. Sahkan bahan & saiz. Gaya Kak Ain: pakaian fitted menampakkan bentuk badan tetapi menutup aurat; produk dalam video MESTI sama potongan dengan gambar listing (jangan ubah panjang/fit produk).
+- [ ] **Khusus produk:** 'Nombor 1' = ranking FindNiche 7 hari — sebut 'antara paling laris' sahaja. Sahkan bahan & saiz. Gaya Kak Ain: pakaian fitted menampakkan bentuk badan tetapi menutup aurat; produk dalam video MESTI sama potongan dengan gambar listing (jangan ubah panjang/fit produk). PENGALAMAN PEMAKAIAN: tunjuk melalui demo (gerak, cermin, sepanjang hari) — persona AI TIDAK boleh claim 'aku dah pakai X bulan'. Petikan pengalaman pembeli hanya dari ulasan sebenar dalam listing (Boss/Claude salin & sahkan), ditulis 'kata pembeli: …'.
 
 ## 8. Keputusan Boss
 `LULUS` / `PINDA: <nota>` / `TOLAK` — tulis dalam REVIEW.md (atau komen pada papan review).

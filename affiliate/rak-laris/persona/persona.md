@@ -58,3 +58,12 @@ Berkuat kuasa mulai batch seterusnya. Batch 8 Dis kekal dengan persona v1 kecual
 - VO: suara persona dijana dalam Flow (prompt §5 `voice`) atau VO berasingan disunting atas klip 20 s (skrip §3).
 
 **Kemas kini 8 Dis (Azizul):** kedua-dua persona v2 LULUS. Gaya Kak Ain v2: pakaian **fitted, menampakkan bentuk badan tetapi menutup aurat** (lengan & kaki bertutup, bertudung), bukan labuh longgar. Produk dalam video tetap ikut potongan sebenar dalam gambar listing.
+
+## Formula "pengalaman pemakaian" (pakaian, inner, muslimah — arahan Azizul 8 Dis)
+Tunjuk produk **dipakai & dipadankan di badan**: terletak elok, nampak hebat, selesa, naikkan keyakinan.
+1. **POV satu hari / satu aktiviti**: pakai → bergerak (squat, jogging, angkat tangan, berenang) → produk kekal kemas.
+2. **Cermin check**: persona pusing depan cermin tunjuk potongan di badan, senyum yakin.
+3. **Padanan outfit**: produk + item lain (jogger, tudung sukan, kasut) yang nampak bergaya.
+4. **Bahasa VO**: "terletak elok", "gerak bebas", "rasa yakin". Ia menerangkan apa yang ditunjuk, bukan testimoni rekaan. Persona AI tidak claim tempoh pemakaian. Pengalaman pembeli hanya dipetik dari ulasan sebenar listing ("kata pembeli: …").
+5. **Seluar dalam**: tunjuk kesan memakai (squat bebas, waistband kemas di atas jogger, patung badan untuk potongan). Tiada model berseluar dalam sahaja dan tiada fokus kawasan sulit (polisi TikTok + FYP).
+6. Rupa produk dalam video = gambar listing (Flow guna gambar listing sebagai rujukan). Imej mood Canva hanya rujukan gaya.
