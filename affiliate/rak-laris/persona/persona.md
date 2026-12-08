@@ -67,3 +67,8 @@ Tunjuk produk **dipakai & dipadankan di badan**: terletak elok, nampak hebat, se
 4. **Bahasa VO**: "terletak elok", "gerak bebas", "rasa yakin". Ia menerangkan apa yang ditunjuk, bukan testimoni rekaan. Persona AI tidak claim tempoh pemakaian. Pengalaman pembeli hanya dipetik dari ulasan sebenar listing ("kata pembeli: …").
 5. **Seluar dalam**: tunjuk kesan memakai (squat bebas, waistband kemas di atas jogger, patung badan untuk potongan). Tiada model berseluar dalam sahaja dan tiada fokus kawasan sulit (polisi TikTok + FYP).
 6. Rupa produk dalam video = gambar listing (Flow guna gambar listing sebagai rujukan). Imej mood Canva hanya rujukan gaya.
+
+### Kemas kini gaya Zack (8 Dis, arahan Boss)
+- Pakaian default produk gym/apparel: **seluar pendek training (atas lutut) + tee fitted warna trending** (sage green, burnt orange, cobalt blue, washed charcoal) + kasut sneakers bersih.
+- Produk bukan sukan (rumah, gajet): kekal t-shirt fitted biasa.
+- Tetap dalam garis merah: tiada pose sugestif, tiada separuh bogel kecuali konteks renang/pantai.

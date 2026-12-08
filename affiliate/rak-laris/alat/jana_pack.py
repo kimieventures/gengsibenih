@@ -25,7 +25,7 @@ PERSONA = {
     },
     "Abang Zack v2": {
         "ref": "persona/persona.md#persona-v2 (Canva MAHdHNhxaO8)",
-        "desc": "handsome Malay man 25-32, athletic muscular build, broad shoulders, short neat black hair, light stubble, confident warm smile, fitted t-shirt",
+        "desc": "handsome Malay man 25-32, athletic muscular build, broad shoulders, short neat black hair, light stubble, confident warm smile, wearing a fitted gym tee in a trending colour (sage green, burnt orange, cobalt blue or washed charcoal) and athletic training shorts just above the knee, clean modern sneakers",
         "buka": "Jangan scroll dulu.",
         "tutup": "Beg kuning bawah ni, check saiz dulu.",
     },
