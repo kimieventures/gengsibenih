@@ -1,6 +1,6 @@
 # RL-0807 · GOSMELL spray deodoran semula jadi 90ML
 
-**Status:** ⏳ MENUNGGU REVIEW AZIZUL · Batch 2026-12-08 · Persona: Abang Zack · Template ITH: SB01 Hook → Problem → Solution → CTA
+**Status:** ✅ LULUS AZIZUL (8 Dis 2026) — sedia produksi media · Batch 2026-12-08 · Persona: Abang Zack · Template ITH: SB01 Hook → Problem → Solution → CTA
 
 ## 1. Data produk (petunjuk pasaran)
 | Medan | Nilai |

@@ -1,6 +1,6 @@
 # RL-0805 · BIYA Gel eyeliner pencil 1.7mm
 
-**Status:** ⏳ MENUNGGU REVIEW AZIZUL · Batch 2026-12-08 · Persona: Kak Ain · Template ITH: B10 Master 3-Scene: Hook + Cuba + Hasil / SB01
+**Status:** ✅ LULUS AZIZUL (8 Dis 2026) — sedia produksi media · Batch 2026-12-08 · Persona: Kak Ain · Template ITH: B10 Master 3-Scene: Hook + Cuba + Hasil / SB01
 
 ## 1. Data produk (petunjuk pasaran)
 | Medan | Nilai |
