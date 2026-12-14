@@ -1,0 +1,38 @@
+{
+ "out": "/home/claude/gengsibenih/video/demo-teh-tarik.mp4",
+ "hook": [
+  "RM3.50 SEHARI = RM4,620?",
+  "Teh tarik hari kerja je"
+ ],
+ "cta": [
+  "KIRA BELANJA KECIL KORANG",
+  "Kalkulator percuma · link di profil"
+ ],
+ "pin": "Kalkulator duit kecil PERCUMA · link di profil",
+ "label": "Angka contoh · watak rekaan · suara AI · bahan pendidikan, bukan nasihat pelaburan",
+ "suby": 1500,
+ "hookbg": 0.8,
+ "muzik": false,
+ "scenes": [
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/teh-1.jpg",
+   "say": "Teh tarik tiga ringgit lima puluh sen, setiap hari kerja. Dua puluh dua hari sebulan, jadi tujuh puluh tujuh ringgit.",
+   "zoom": "in"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/teh-2.jpg",
+   "say": "Setahun, sembilan ratus dua puluh empat ringgit.",
+   "zoom": "out"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/teh-3.jpg",
+   "say": "Lima tahun, empat ribu enam ratus dua puluh ringgit. Itu belum kira kuih.",
+   "zoom": "in"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/teh-4.jpg",
+   "say": "Bukan suruh berhenti. Bancuh sendiri seringgit lima puluh sen, lima tahun cuma seribu sembilan ratus lapan puluh ringgit. Save video ni. Kalkulator percuma, link di profil.",
+   "zoom": "out"
+  }
+ ]
+}

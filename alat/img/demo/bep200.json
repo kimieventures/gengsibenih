@@ -1,0 +1,38 @@
+{
+ "out": "/home/claude/gengsibenih/video/demo-pulang-modal-rm200.mp4",
+ "hook": [
+  "SAHAM RM200: KENA NAIK 9%?",
+  "Baru pulang modal"
+ ],
+ "cta": [
+  "KIRA SEBELUM BELI",
+  "Kalkulator percuma · link di profil"
+ ],
+ "pin": "Kalkulator kos 1 lot PERCUMA · link di profil",
+ "label": "Angka contoh · watak rekaan · suara AI · bahan pendidikan, bukan nasihat pelaburan",
+ "suby": 1500,
+ "hookbg": 0.8,
+ "muzik": false,
+ "scenes": [
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/bep200-1.jpg",
+   "say": "Lima lot, harga empat puluh sen. Modal dua ratus ringgit. Kos beli sembilan ringgit enam sen.",
+   "zoom": "in"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/bep200-2.jpg",
+   "say": "Kira kos beli dan jual, harga kena naik sembilan peratus baru pulang modal. Belum untung satu sen pun.",
+   "zoom": "out"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/bep200-3.jpg",
+   "say": "Kumpul dulu sampai seribu ringgit, dua puluh lima lot. Perlu naik cuma satu koma sembilan peratus.",
+   "zoom": "in"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/bep200-4.jpg",
+   "say": "Kos cuma kosong koma sembilan peratus modal. Mula kecil, tapi jangan terlalu kecil. Save video ni. Kalkulator percuma, link di profil.",
+   "zoom": "out"
+  }
+ ]
+}

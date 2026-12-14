@@ -1,0 +1,38 @@
+{
+ "out": "/home/claude/gengsibenih/video/demo-delivery.mp4",
+ "hook": [
+  "DELIVERY 2X SEMINGGU = RM5,760?",
+  "Kira 5 tahun"
+ ],
+ "cta": [
+  "KIRA BELANJA KECIL KORANG",
+  "Kalkulator percuma · link di profil"
+ ],
+ "pin": "Kalkulator duit kecil PERCUMA · link di profil",
+ "label": "Angka contoh · watak rekaan · suara AI · bahan pendidikan, bukan nasihat pelaburan",
+ "suby": 1500,
+ "hookbg": 0.8,
+ "muzik": false,
+ "scenes": [
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/delivery-1.jpg",
+   "say": "Order makanan dua belas ringgit, lapan kali sebulan. Sembilan puluh enam ringgit sebulan.",
+   "zoom": "in"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/delivery-2.jpg",
+   "say": "Setahun, seribu seratus lima puluh dua ringgit.",
+   "zoom": "out"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/delivery-3.jpg",
+   "say": "Lima tahun, lima ribu tujuh ratus enam puluh ringgit.",
+   "zoom": "in"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/delivery-4.jpg",
+   "say": "Kurangkan separuh, empat kali sebulan. Lima tahun, jimat dua ribu lapan ratus lapan puluh ringgit. Save video ni. Kalkulator percuma, link di profil.",
+   "zoom": "out"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "out": "/home/claude/gengsibenih/video/demo-emas-1-gram.mp4",
+ "hook": [
+  "EMAS 1 GRAM, HILANG RM35?",
+  "Gram kecil, peratus tetap sama"
+ ],
+ "cta": [
+  "TANYA DUA HARGA DULU",
+  "Kalkulator percuma · link di profil"
+ ],
+ "pin": "Kalkulator dua harga emas PERCUMA · link di profil",
+ "label": "Angka contoh · watak rekaan · suara AI · bahan pendidikan, bukan nasihat pelaburan",
+ "suby": 1500,
+ "hookbg": 0.8,
+ "muzik": false,
+ "scenes": [
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/emas1g-1.jpg",
+   "say": "Beli emas satu gram. Kedai jual empat ratus enam puluh, beli balik empat ratus dua puluh lima. Tiga puluh lima ringgit hilang serta merta.",
+   "zoom": "in"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/emas1g-2.jpg",
+   "say": "Harga emas kena naik lapan koma dua peratus, baru pulang modal.",
+   "zoom": "out"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/emas1g-3.jpg",
+   "say": "Beli dua puluh gram pun sama, lapan koma dua peratus. Beza dua harga yang tentukan, bukan berat.",
+   "zoom": "in"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/emas1g-4.jpg",
+   "say": "Kalau beza dua harga lebih kecil, contoh beli balik empat ratus empat puluh, perlu naik cuma empat koma lima peratus. Save video ni. Kalkulator percuma, link di profil.",
+   "zoom": "out"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "out": "/home/claude/gengsibenih/video/demo-rm100-vs-rm1000.mp4",
+ "hook": [
+  "RM100 ATAU RM1,000?",
+  "Kos beli hampir sama: RM9"
+ ],
+ "cta": [
+  "KIRA KOS IKUT MODAL KORANG",
+  "Kalkulator percuma · link di profil"
+ ],
+ "pin": "Kalkulator kos 1 lot PERCUMA · link di profil",
+ "label": "Angka contoh · watak rekaan · suara AI · bahan pendidikan, bukan nasihat pelaburan",
+ "suby": 1500,
+ "hookbg": 0.8,
+ "muzik": false,
+ "scenes": [
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/kos100-1.jpg",
+   "say": "Modal seratus ringgit atau seribu ringgit, kos beli hampir sama. Jom kira. Dua lot, harga lima puluh sen. Kos beli sembilan ringgit tiga sen.",
+   "zoom": "in"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/kos100-2.jpg",
+   "say": "Itu sembilan peratus modal hilang sebelum mula. Harga kena naik lapan belas peratus baru pulang modal.",
+   "zoom": "out"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/kos100-3.jpg",
+   "say": "Sekarang dua puluh lot, modal seribu. Kos beli sembilan ringgit tiga puluh sen. Hampir sama!",
+   "zoom": "in"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/kos100-4.jpg",
+   "say": "Tapi kali ni cuma kosong koma sembilan peratus modal, sebab caj minimum broker. Save video ni. Kalkulator percuma, link di profil.",
+   "zoom": "out"
+  }
+ ]
+}

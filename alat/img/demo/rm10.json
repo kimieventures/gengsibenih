@@ -1,0 +1,38 @@
+{
+ "out": "/home/claude/gengsibenih/video/demo-saham-rm10.mp4",
+ "hook": [
+  "BELI SAHAM RM10, KOS RM9?",
+  "90% modal hilang sebelum mula"
+ ],
+ "cta": [
+  "SAIZ BELIAN > HARGA MURAH",
+  "Kalkulator percuma · link di profil"
+ ],
+ "pin": "Kalkulator kos 1 lot PERCUMA · link di profil",
+ "label": "Angka contoh · watak rekaan · suara AI · bahan pendidikan, bukan nasihat pelaburan",
+ "suby": 1500,
+ "hookbg": 0.8,
+ "muzik": false,
+ "scenes": [
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/rm10-1.jpg",
+   "say": "Satu lot saham harga sepuluh sen. Modal sepuluh ringgit. Kos beli, sembilan ringgit.",
+   "zoom": "in"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/rm10-2.jpg",
+   "say": "Sembilan puluh peratus modal hilang sebelum mula.",
+   "zoom": "out"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/rm10-3.jpg",
+   "say": "Nak pulang modal, harga kena naik seratus lapan puluh peratus. Kira kos beli dan jual.",
+   "zoom": "in"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/rm10-4.jpg",
+   "say": "Modal seribu ringgit, kos cuma kosong koma sembilan peratus. Saiz belian lebih penting dari harga murah. Save video ni. Kalkulator percuma, link di profil.",
+   "zoom": "out"
+  }
+ ]
+}

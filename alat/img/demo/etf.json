@@ -1,0 +1,38 @@
+{
+ "out": "/home/claude/gengsibenih/video/demo-etf-sst.mp4",
+ "hook": [
+  "ETF RM120, KOS RM9.68?",
+  "Kenapa lebih mahal dari saham biasa"
+ ],
+ "cta": [
+  "PILIH JENIS, TERUS NAMPAK KOS",
+  "Kalkulator percuma · link di profil"
+ ],
+ "pin": "Kalkulator kos 1 lot PERCUMA · link di profil",
+ "label": "Angka contoh · watak rekaan · suara AI · bahan pendidikan, bukan nasihat pelaburan",
+ "suby": 1500,
+ "hookbg": 0.8,
+ "muzik": false,
+ "scenes": [
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/etf-1.jpg",
+   "say": "Satu lot saham biasa, seratus dua puluh ringgit. Kos beli sembilan ringgit empat sen. Brokeraj saham biasa tiada SST.",
+   "zoom": "in"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/etf-2.jpg",
+   "say": "Tukar jenis kepada ETF atau REIT. Kos jadi sembilan ringgit enam puluh lapan sen, sebab brokeraj kena SST lapan peratus.",
+   "zoom": "out"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/etf-3.jpg",
+   "say": "Kira kos beli dan jual, harga kena naik enam belas peratus baru pulang modal.",
+   "zoom": "in"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/etf-4.jpg",
+   "say": "Sepuluh lot, modal seribu dua ratus? Kos turun ke kosong koma sembilan peratus. Save video ni. Kalkulator percuma, link di profil.",
+   "zoom": "out"
+  }
+ ]
+}
