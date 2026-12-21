@@ -1,0 +1,38 @@
+{
+ "out": "/home/claude/gengsibenih/video/demo-reit-rm80-gaji.mp4",
+ "hook": [
+  "REIT RM80, KOS RM9.66?",
+  "Gaji masuk, jangan gopoh"
+ ],
+ "cta": [
+  "KIRA SEBELUM BELI",
+  "Kalkulator percuma · link di profil"
+ ],
+ "pin": "Kalkulator kos 1 lot PERCUMA · link di profil",
+ "label": "Angka contoh · watak rekaan · suara AI · bahan pendidikan, bukan nasihat pelaburan",
+ "suby": 1500,
+ "hookbg": 0.8,
+ "muzik": false,
+ "scenes": [
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/reit80-1.jpg",
+   "say": "Gaji masuk. Dulu aku terus beli satu lot REIT, harga lapan puluh sen. Modal lapan puluh ringgit. Kos beli sembilan ringgit enam puluh enam sen.",
+   "zoom": "in"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/reit80-2.jpg",
+   "say": "REIT ada SST lapan peratus atas brokeraj. Kena naik dua puluh empat peratus baru pulang modal.",
+   "zoom": "out"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/reit80-3.jpg",
+   "say": "Kumpul dulu sampai sepuluh lot, lapan ratus ringgit. Kos sembilan ringgit lapan puluh lapan sen.",
+   "zoom": "in"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/reit80-4.jpg",
+   "say": "Perlu naik dua koma lima peratus je. Gaji masuk, kira dulu, baru beli. Save video ni. Kalkulator percuma, link di profil.",
+   "zoom": "out"
+  }
+ ]
+}

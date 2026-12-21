@@ -1,0 +1,38 @@
+{
+ "out": "/home/claude/gengsibenih/video/demo-rantai-vs-jongkong.mp4",
+ "hook": [
+  "RANTAI 5G, HILANG RM400?",
+  "Tanya DUA harga dulu"
+ ],
+ "cta": [
+  "TANYA DUA HARGA",
+  "Kalkulator percuma · link di profil"
+ ],
+ "pin": "Kalkulator emas PERCUMA · link di profil",
+ "label": "Angka contoh · watak rekaan · suara AI · bahan pendidikan, bukan nasihat pelaburan",
+ "suby": 1500,
+ "hookbg": 0.8,
+ "muzik": false,
+ "scenes": [
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/rantai-1.jpg",
+   "say": "Rantai emas lima gram. Kedai jual empat ratus dua puluh segram, beli balik tiga ratus empat puluh. Empat ratus ringgit hilang masa keluar kedai.",
+   "zoom": "in"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/rantai-2.jpg",
+   "say": "Harga emas kena naik dua puluh tiga koma lima peratus baru pulang modal. Sebab ada upah dan potongan.",
+   "zoom": "out"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/rantai-3.jpg",
+   "say": "Jongkong lima gram, harga contoh. Jual empat ratus tujuh puluh, beli balik empat ratus empat puluh. Beza seratus lima puluh ringgit.",
+   "zoom": "in"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/rantai-4.jpg",
+   "say": "Perlu naik enam koma lapan peratus je. Nak pakai, rantai okey. Nak simpan nilai, tengok beza dua harga dulu. Save video ni. Kalkulator percuma, link di profil.",
+   "zoom": "out"
+  }
+ ]
+}

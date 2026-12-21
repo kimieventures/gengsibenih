@@ -1,0 +1,38 @@
+{
+ "out": "/home/claude/gengsibenih/video/demo-makan-tengah-hari.mp4",
+ "hook": [
+  "LUNCH RM15 = RM19,800?",
+  "Dalam 5 tahun"
+ ],
+ "cta": [
+  "KIRA BELANJA KECIL KORANG",
+  "Kalkulator percuma · link di profil"
+ ],
+ "pin": "Kalkulator duit kecil PERCUMA · link di profil",
+ "label": "Angka contoh · watak rekaan · suara AI · bahan pendidikan, bukan nasihat pelaburan",
+ "suby": 1500,
+ "hookbg": 0.8,
+ "muzik": false,
+ "scenes": [
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/lunch-1.jpg",
+   "say": "Makan tengah hari lima belas ringgit, dua puluh dua hari kerja. Tiga ratus tiga puluh ringgit sebulan.",
+   "zoom": "in"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/lunch-2.jpg",
+   "say": "Dulu aku tak pernah kira. Lima tahun, sembilan belas ribu lapan ratus ringgit.",
+   "zoom": "out"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/lunch-3.jpg",
+   "say": "Bawa bekal dua tiga kali seminggu, purata turun ke sepuluh ringgit. Dua ratus dua puluh sebulan.",
+   "zoom": "in"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/lunch-4.jpg",
+   "say": "Lima tahun tiga belas ribu dua ratus. Beza enam ribu enam ratus ringgit, tanpa berhenti makan sedap. Save video ni. Kalkulator percuma, link di profil.",
+   "zoom": "out"
+  }
+ ]
+}

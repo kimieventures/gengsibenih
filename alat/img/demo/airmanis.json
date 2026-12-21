@@ -1,0 +1,38 @@
+{
+ "out": "/home/claude/gengsibenih/video/demo-air-manis.mp4",
+ "hook": [
+  "RM2.50 SEHARI = RM4,500?",
+  "Air manis setiap hari"
+ ],
+ "cta": [
+  "KIRA BELANJA KECIL KORANG",
+  "Kalkulator percuma · link di profil"
+ ],
+ "pin": "Kalkulator duit kecil PERCUMA · link di profil",
+ "label": "Angka contoh · watak rekaan · suara AI · bahan pendidikan, bukan nasihat pelaburan",
+ "suby": 1500,
+ "hookbg": 0.8,
+ "muzik": false,
+ "scenes": [
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/airmanis-1.jpg",
+   "say": "Air manis dua ringgit lima puluh sen, setiap hari. Tiga puluh hari, tujuh puluh lima ringgit sebulan.",
+   "zoom": "in"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/airmanis-2.jpg",
+   "say": "Dulu aku ingat tak sampai tiga ringgit, apa sangat. Lima tahun, empat ribu lima ratus ringgit.",
+   "zoom": "out"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/airmanis-3.jpg",
+   "say": "Tukar air kosong selang sehari. Lima belas hari je sebulan. Setahun empat ratus lima puluh ringgit.",
+   "zoom": "in"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/airmanis-4.jpg",
+   "say": "Lima tahun jimat dua ribu dua ratus lima puluh ringgit. Kecil, tapi nampak bila dikira. Save video ni. Kalkulator percuma, link di profil.",
+   "zoom": "out"
+  }
+ ]
+}

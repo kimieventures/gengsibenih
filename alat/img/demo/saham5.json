@@ -1,0 +1,38 @@
+{
+ "out": "/home/claude/gengsibenih/video/demo-saham-rm5-1-lot.mp4",
+ "hook": [
+  "SAHAM RM5, MODAL RM500?",
+  "1 lot = 100 unit"
+ ],
+ "cta": [
+  "KIRA SEBELUM BELI",
+  "Kalkulator percuma · link di profil"
+ ],
+ "pin": "Kalkulator kos 1 lot PERCUMA · link di profil",
+ "label": "Angka contoh · watak rekaan · suara AI · bahan pendidikan, bukan nasihat pelaburan",
+ "suby": 1500,
+ "hookbg": 0.8,
+ "muzik": false,
+ "scenes": [
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/saham5-1.jpg",
+   "say": "Dulu aku ingat saham lima ringgit, modal lima ringgit. Rupanya satu lot, seratus unit. Modal lima ratus ringgit.",
+   "zoom": "in"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/saham5-2.jpg",
+   "say": "Kos beli sembilan ringgit lima belas sen. Satu koma lapan peratus modal.",
+   "zoom": "out"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/saham5-3.jpg",
+   "say": "Saham lima puluh sen, sepuluh lot. Modal sama, lima ratus ringgit.",
+   "zoom": "in"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/saham5-4.jpg",
+   "say": "Kos sama, perlu naik tiga koma tujuh peratus juga. Mahal murah ikut saiz belian, bukan harga sesaham. Save video ni. Kalkulator percuma, link di profil.",
+   "zoom": "out"
+  }
+ ]
+}

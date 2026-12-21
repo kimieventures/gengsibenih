@@ -1,0 +1,38 @@
+{
+ "out": "/home/claude/gengsibenih/video/demo-naik-3-masih-rugi.mp4",
+ "hook": [
+  "NAIK 3%, MASIH RUGI?",
+  "Kos beli + kos jual"
+ ],
+ "cta": [
+  "KIRA SEBELUM JUAL",
+  "Kalkulator percuma · link di profil"
+ ],
+ "pin": "Kalkulator kos 1 lot PERCUMA · link di profil",
+ "label": "Angka contoh · watak rekaan · suara AI · bahan pendidikan, bukan nasihat pelaburan",
+ "suby": 1500,
+ "hookbg": 0.8,
+ "muzik": false,
+ "scenes": [
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/naik3-1.jpg",
+   "say": "Enam lot, lima puluh sen. Modal tiga ratus ringgit. Kos beli sembilan ringgit sembilan sen.",
+   "zoom": "in"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/naik3-2.jpg",
+   "say": "Dulu aku ingat naik tiga peratus dah untung. Rupanya kos beli tambah kos jual, kena naik enam peratus baru pulang modal.",
+   "zoom": "out"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/naik3-3.jpg",
+   "say": "Modal dua ribu ringgit, empat puluh lot. Kos sepuluh ringgit enam puluh sen.",
+   "zoom": "in"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/naik3-4.jpg",
+   "say": "Perlu naik satu koma satu peratus je. Kira kos jual sekali sebelum gembira. Save video ni. Kalkulator percuma, link di profil.",
+   "zoom": "out"
+  }
+ ]
+}

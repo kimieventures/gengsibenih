@@ -1,0 +1,38 @@
+{
+ "out": "/home/claude/gengsibenih/video/demo-duit-poket-anak.mp4",
+ "hook": [
+  "RM5 SEHARI = RM6,000?",
+  "Duit poket anak sekolah"
+ ],
+ "cta": [
+  "KIRA DUIT KECIL KORANG",
+  "Kalkulator percuma · link di profil"
+ ],
+ "pin": "Kalkulator duit kecil PERCUMA · link di profil",
+ "label": "Angka contoh · watak rekaan · suara AI · bahan pendidikan, bukan nasihat pelaburan",
+ "suby": 1500,
+ "hookbg": 0.8,
+ "muzik": false,
+ "scenes": [
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/anak-1.jpg",
+   "say": "Sekolah buka empat Januari. Duit poket anak lima ringgit sehari, dua puluh hari sekolah. Seratus ringgit sebulan.",
+   "zoom": "in"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/anak-2.jpg",
+   "say": "Dulu aku ingat lima ringgit tu kecil je. Lima tahun, jadi enam ribu ringgit. Bukan nak potong, cuma tahu nombornya.",
+   "zoom": "out"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/anak-3.jpg",
+   "say": "Cuba ajar anak simpan satu ringgit sehari dari duit poket tu. Setahun dah dua ratus empat puluh ringgit.",
+   "zoom": "in"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/anak-4.jpg",
+   "say": "Lima tahun, seribu dua ratus ringgit, simpanan anak sendiri. Save video ni. Kalkulator percuma, link di profil.",
+   "zoom": "out"
+  }
+ ]
+}
