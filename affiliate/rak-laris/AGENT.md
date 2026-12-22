@@ -48,8 +48,8 @@ Boss tiada API key Shopee/Lazada. Jadi **setiap larian**, ejen sediakan link pro
    - Buang parameter penjejakan (semua selepas `?`).
 2. **Sub ID:** `rl<MMDD><nn>`, contoh `rl121003`. Huruf dan nombor sahaja; panduan Shopee tidak terima `_`. Jika Boss mahu asingkan saluran, tambah hujung `ig` / `fb` / `yt` / `th` (`rl121003ig` = SubID `rl121003_ig` dalam pack dan tracker).
 3. **Tulis fail ikut larian:**
-   - Fail belum ada → cipta tajuk, cara guna dan bahagian `## Larian 13:47`.
-   - Fail sudah ada → baca dulu, kemudian **tambah** bahagian `## Larian 19:47` di hujung. Jangan tulis semula, susun semula atau padam apa-apa yang sudah ada, termasuk link affiliate yang Boss tampal.
+   - Fail belum ada → cipta tajuk, cara guna dan bahagian larian itu (`## Larian 13:47` atau `## Larian 19:47`).
+   - Fail sudah ada → baca dulu, kemudian **tambah** bahagian larian itu di hujung. Jangan tulis semula, susun semula atau padam apa-apa yang sudah ada, termasuk link affiliate yang Boss tampal.
    - Sub ID yang sudah ada dalam fail → langkau, supaya larian ulangan tidak bertindih. Nombor `<nn>` bersambung (larian kedua mula 06).
 4. **Maklum Boss:** letak laluan fail di bawah "Perlu Boss" dalam LAPORAN. Jika push gagal, hantar fail itu terus kepada Boss di akhir larian.
 
