@@ -37,10 +37,24 @@ Ejen dijalankan oleh tugas berjadual "Rak Laris Autopilot – harian", **2 laria
   - YT: `isAiGeneratedContent true, madeForKids false, #shorts`.
 - **Jika satu platform gagal** (ralat, kuota, sambungan putus): **jangan berhenti**. Buang platform itu daripada `providers`, jadual semula ke platform lain, dan catat dalam LAPORAN. Jika Metricool gagal sepenuhnya 2 kali, simpan MP4 + caption dalam `harian/<tarikh>/pakej-manual.md` dan tulis ALERT.
 - **Caption:** `<hook> 😬\n🛒 Dalam video: <nama> (TikTok Shop) → komen 📌\nKomen: <KEYWORD>\n🔔 Follow #RakLaris untuk barang laris harian\n\nVideo AI · link affiliate\n#RakLaris <2 hashtag> #tiktokshopmalaysia`.
-- **E-dagang (Showcase TikTok, Shopee AMS, Lazada):** perlu log masuk akaun Boss, jadi ejen **tidak** buat. Setiap hari, senaraikan dalam LAPORAN di bawah "Perlu Boss": produk untuk dipin dan SubID (`rl<MMDD><nn>_<platform>`).
+- **E-dagang (Showcase TikTok, Shopee AMS, Lazada):** perlu log masuk akaun Boss, jadi ejen **tidak** buat. Setiap hari, senaraikan dalam LAPORAN di bawah "Perlu Boss": produk untuk dipin dan SubID (`rl<MMDD><nn>_<platform>`). Link produk Shopee/Lazada ditulis dalam `LINK-UNTUK-BOSS.md` (§4a).
+
+## 4a. Link harian untuk Boss (`harian/<tarikh>/LINK-UNTUK-BOSS.md`)
+Boss tiada API key Shopee/Lazada. Jadi **setiap larian**, ejen sediakan link produk biasa yang siap disalin, dan Boss tukar sendiri kepada link affiliate dalam dashboard. Contoh siap diisi dan cara guna: `harian/2026-12-09/LINK-UNTUK-BOSS.md`.
+1. **Cari link** bagi 5 produk larian itu dengan carian web (hadkan kepada `shopee.com.my` dan `lazada.com.my`), guna jenama + kod model + nama listing.
+   - Terima halaman produk sahaja: Shopee `…-i.<shop>.<item>`, Lazada `/products/…-i<id>.html`. Tolak halaman `/tag/`, carian, `sv.shopee.com.my` (video) dan `/verify/`.
+   - Jenama dan model mesti sama dengan produk dalam pack. Produk tanpa jenama yang tak dapat dipastikan sama = "belum jumpa".
+   - **Jangan reka atau teka link.** Jangan buka halaman carian Shopee/Lazada (CAPTCHA). Tak jumpa → tulis ❌ dan kata carian supaya Boss boleh cari dalam app.
+   - Buang parameter penjejakan (semua selepas `?`).
+2. **Sub ID:** `rl<MMDD><nn>`, contoh `rl121003`. Huruf dan nombor sahaja; panduan Shopee tidak terima `_`. Jika Boss mahu asingkan saluran, tambah hujung `ig` / `fb` / `yt` / `th` (`rl121003ig` = SubID `rl121003_ig` dalam pack dan tracker).
+3. **Tulis fail ikut larian:**
+   - Fail belum ada → cipta tajuk, cara guna dan bahagian `## Larian 13:47`.
+   - Fail sudah ada → baca dulu, kemudian **tambah** bahagian `## Larian 19:47` di hujung. Jangan tulis semula, susun semula atau padam apa-apa yang sudah ada, termasuk link affiliate yang Boss tampal.
+   - Sub ID yang sudah ada dalam fail → langkau, supaya larian ulangan tidak bertindih. Nombor `<nn>` bersambung (larian kedua mula 06).
+4. **Maklum Boss:** letak laluan fail di bawah "Perlu Boss" dalam LAPORAN. Jika push gagal, hantar fail itu terus kepada Boss di akhir larian.
 
 ## 5. Rekod, analisis & kewangan
-- **Setiap larian:** isi `harian/<tarikh>/` dengan `produk.json`, pack `.md`, `canva.md`, `jadual.md` (tarikh, masa, platform, ID Metricool) dan `LAPORAN.md` (siap / gagal / ALERT / Perlu Boss).
+- **Setiap larian:** isi `harian/<tarikh>/` dengan `produk.json`, pack `.md`, `canva.md`, `jadual.md` (tarikh, masa, platform, ID Metricool), `LINK-UNTUK-BOSS.md` (§4a) dan `LAPORAN.md` (siap / gagal / ALERT / Perlu Boss).
 - **Git:** commit → `git pull --rebase` → push ke `rak-laris/autopilot`. Hanya sentuh `affiliate/rak-laris/`. Tiada force push.
 - **Larian 19:47 setiap hari:** tarik analitik Metricool 48 jam untuk post Rak Laris, dan kemas kini `tracker/prestasi.csv` (post, platform, tontonan, like, komen, share, purata tonton).
 - **Isnin (larian 13:47):** tulis `tracker/minggu-<tarikh>.md`.

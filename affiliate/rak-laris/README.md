@@ -11,6 +11,7 @@ Berasingan dari Bab Duit (#BabDuit) dan GSB (#GengSiBenih). Tidak bertindih SKU 
 | `harian/<tarikh>/produk.json` | Data 10 produk + hook + visual (sumber kebenaran batch) |
 | `harian/<tarikh>/RL-xxxx-*.md` | Content pack: data, 3 hook, skrip 20 s, prompt imej 2×2, prompt video Flow, kapsyen 6 platform, pematuhan |
 | `harian/<tarikh>/REVIEW.md` | Senarai semak Boss (LULUS / PINDA / TOLAK) |
+| `harian/<tarikh>/LINK-UNTUK-BOSS.md` | Link produk Shopee/Lazada + Sub ID untuk Boss tukar kepada link affiliate |
 | `tracker/prestasi.csv` | Prestasi setiap post (SubID, views, klik, order, komisen) |
 | `alat/jana_pack.py` | Jana semula pack dari `produk.json` |
 
