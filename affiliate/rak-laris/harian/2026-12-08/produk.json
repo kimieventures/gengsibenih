@@ -1,0 +1,203 @@
+{
+  "tarikh": "2026-12-08",
+  "sumber_data": "FindNiche — Top 100 TikTok products Malaysia ikut kategori (disusun ikut 7-day orders), diambil 7 Dis 2026. Tetingkap 7 hari tidak dinyatakan sumber; angka = petunjuk.",
+  "produk": [
+    {
+      "id": "RL-0801", "slug": "kipas-tangan-turbo",
+      "nama": "Kipas tangan Turbo-Fan 199 kelajuan (bladeless, 3000mAh, USB-C, paparan LED)",
+      "kategori": "Phones & Electronics", "harga": "RM7.49", "terjual": "187.21K", "order7": "6.80K", "gmv": "RM1.40M",
+      "carian_listing": "Turbo-Fan 199 Speed Handheld Portable Bladeless Mini Fan 3000mAh",
+      "persona": "Kak Ain", "template": "TG13 Masalah + Penyelesaian + Viral / SB01",
+      "audiens": "Pekerja naik LRT/MRT, pelajar, mak-mak tunggu anak sekolah",
+      "masalah": "Berpeluh dalam LRT sesak dan tunggu bas tengah hari — baju lencun sebelum sampai ofis.",
+      "demo": "Keluarkan kipas dari beg tangan, tekan butang, tunjuk paparan LED naik ke 199, rambut/tudung bergerak.",
+      "manfaat": "Kecil muat beg tangan, cas Type-C, tiada bilah terdedah.",
+      "hooks": [
+        ["ORANG KL! LRT PANAS?", "Orang KL, korang sampai ofis dah lencun ke?"],
+        ["RM7 JE. SERIUS.", "Benda bawah sepuluh ringgit ni selamatkan aku dari panas LRT."],
+        ["199 KELAJUAN?!", "Kipas kecik ni ada 199 kelajuan. Aku test tahap paling kuat."]
+      ],
+      "visual": ["close-up Kak Ain dalam gerabak LRT sesak, peluh di dahi", "medium shot berdiri berhimpit, kipas lama/tisu tak membantu", "hero shot kipas putih dalam tangan, paparan LED menyala", "half body senyum tenang dalam LRT, kipas di tangan"],
+      "pengesahan": "Sahkan varian warna & kandungan kotak (tali lanyard?), kapasiti bateri ikut listing. Jangan sebut 'selamat untuk kanak-kanak' melainkan listing sahkan.",
+      "hashtag": ["#kipasmini", "#lrtlife"]
+    },
+    {
+      "id": "RL-0802", "slug": "pengecas-4-dalam-1",
+      "nama": "Pengecas 120W + kabel pengecasan pantas 4-dalam-1 (Type-C 65W)",
+      "kategori": "Phones & Electronics", "harga": "RM15.00", "terjual": "22.12K", "order7": "8.32K", "gmv": "RM331.86K",
+      "carian_listing": "Pengecas 120W Kabel Pengecasan 4-Dalam-1 Type-C 65W",
+      "persona": "Abang Zack", "template": "TG2 Kenapa Gadget Jadi Lembab / SB01",
+      "audiens": "Keluarga ramai gajet, pekerja ofis, orang travel balik kampung",
+      "masalah": "Satu rumah berebut charger — iPhone, Android, earbuds, semua kabel lain-lain dan berselirat.",
+      "demo": "Satu kabel bercabang dicucuk ke iPhone dan Android serentak.",
+      "manfaat": "Satu kabel untuk Lightning + Type-C + Micro USB — kurang kabel dalam beg.",
+      "hooks": [
+        ["SATU RUMAH, SATU CHARGER", "Rumah korang pun berebut charger tiap malam?"],
+        ["BALIK KAMPUNG = BAWA 4 KABEL?", "Balik kampung cuti sekolah ni, jangan bawak empat kabel lagi."],
+        ["IPHONE + ANDROID SEKALI", "Satu kabel, iPhone dengan Android cas sekali. Jom tengok."]
+      ],
+      "visual": ["close-up Abang Zack pegang 4 kabel berselirat, muka bosan", "medium shot ruang tamu, ahli keluarga berebut soket", "hero shot kabel 4-dalam-1 dicucuk ke dua telefon", "half body senyum, letak kabel kemas dalam beg"],
+      "pengesahan": "WAJIB semak listing: watt sebenar (120W/65W) bergantung adaptor & peranti — JANGAN sebut kelajuan cas atau watt dalam VO. Sahkan jenis hujung kabel varian.",
+      "hashtag": ["#kabelcharger", "#gadgetmurah"]
+    },
+    {
+      "id": "RL-0803", "slug": "lampu-projektor-bintang",
+      "nama": "Lampu tayangan bintang dengan alat kawalan jauh (7 corak warna, USB)",
+      "kategori": "Phones & Electronics", "harga": "RM14.50", "terjual": "62.95K", "order7": "8.25K", "gmv": "RM912.77K",
+      "carian_listing": "Lampu Tayangan Bintang Alat Kawalan Jauh 7 Corak Warna USB",
+      "persona": "Kak Ain", "template": "PB7 POV Hidupkan Lampu, Vibe Terus Berubah / HL4",
+      "audiens": "Ibu bapa, pasangan muda, pelajar hiasan bilik; hadiah 12.12",
+      "masalah": "Bilik nampak bosan dan anak susah nak tidur bila lampu besar ditutup.",
+      "demo": "Tutup lampu siling, tekan remote — siling terus penuh corak bintang bergerak.",
+      "manfaat": "Ubah suasana bilik tanpa renovate; remote 7 corak warna; cucuk USB.",
+      "hooks": [
+        ["TUTUP LAMPU. TENGOK SILING.", "Tutup lampu bilik… dan tengok siling ni."],
+        ["HADIAH 12.12 BAWAH RM20", "Cari hadiah 12.12 yang orang terus terkejut? Ni dia."],
+        ["BILIK BOSAN? 3 SAAT JE", "Bilik bosan boleh jadi macam ni dalam tiga saat."]
+      ],
+      "visual": ["close-up Kak Ain di bilik gelap, jari pada suis lampu", "medium shot bilik biasa malap, anak gelisah atas katil", "hero shot projektor di meja sisi memancarkan bintang ke siling", "half body Kak Ain dan bilik penuh cahaya bintang lembut"],
+      "pengesahan": "Corak/warna ikut listing sebenar; video Flow mesti guna gambar produk listing. Jangan claim 'bantu tidur' sebagai fakta — guna 'suasana lebih tenang'.",
+      "hashtag": ["#hiasanbilik", "#hadiah1212"]
+    },
+    {
+      "id": "RL-0804", "slug": "pemegang-telefon-kereta-magnet",
+      "nama": "Pemegang telefon kereta magnetik, putar 360°, cawan sedut vakum",
+      "kategori": "Phones & Electronics", "harga": "RM14.38", "terjual": "9.08K", "order7": "6.75K", "gmv": "RM130.61K",
+      "carian_listing": "Pemegang Telefon Kereta Magnetik 360 Cawan Sedut Vakum",
+      "persona": "Abang Zack", "template": "TG11 POV Guna Tech Orang Pertama / SB01",
+      "audiens": "Pemandu Grab/e-hailing, rider kereta harian, orang guna Waze",
+      "masalah": "Telefon jatuh bawah kaki masa ikut Waze — bahaya dan menyusahkan.",
+      "demo": "Lekat tapak vakum di dashboard, 'tap' telefon pada magnet, pusing 360° landscape/portrait.",
+      "manfaat": "Pasang tanpa skru, telefon kukuh di paras mata, mudah putar.",
+      "hooks": [
+        ["WAZE JATUH LAGI?", "Tengah ikut Waze, telefon jatuh bawah kaki. Pernah?"],
+        ["DRIVER GRAB WAJIB TENGOK", "Driver Grab, benda ni kecik tapi selamatkan mood seharian."],
+        ["TAP. LEKAT. SIAP.", "Tap, lekat, siap. Takde skru, takde klip."]
+      ],
+      "visual": ["close-up Abang Zack dalam kereta, kening berkerut tengok bawah", "medium shot telefon tergelincir dari dashboard ke lantai", "hero shot tangan tap telefon pada pemegang magnet di dashboard", "half body memandu tenang, telefon di pemegang paras mata"],
+      "pengesahan": "Sahkan keserasian casing tebal / perlukan plat magnet; tunjuk dalam kereta berhenti (bukan memandu sambil pegang telefon). Elak claim 'tak akan jatuh'.",
+      "hashtag": ["#aksesorikereta", "#phoneholder"]
+    },
+    {
+      "id": "RL-0805", "slug": "eyeliner-gel-biya",
+      "nama": "BIYA Gel eyeliner pencil 1.7mm (tahan lama, kalis air & peluh)",
+      "kategori": "Beauty & Personal Care", "harga": "RM6.90", "terjual": "94.25K", "order7": "41.09K", "gmv": "RM650.35K",
+      "carian_listing": "BIYA Gel eyeliner pencil 1.7mm",
+      "persona": "Kak Ain", "template": "B10 Master 3-Scene: Hook + Cuba + Hasil / SB01",
+      "audiens": "Wanita bekerja 18–35, pelajar IPT, ibu muda",
+      "masalah": "Eyeliner cair jadi 'panda' tengah hari sebab cuaca panas lembab Malaysia.",
+      "demo": "Lukis garisan pada belakang tangan, tunggu, sapu dengan jari — tunjuk keadaan selepas.",
+      "manfaat": "Hujung 1.7mm senang lukis; pigmen pekat.",
+      "hooks": [
+        ["MATA PANDA PUKUL 2 PETANG?", "Pukul dua petang, mata dah jadi panda?"],
+        ["#1 BEAUTY TIKTOK MINGGU NI", "Ni antara eyeliner paling laju terjual dekat TikTok Malaysia minggu ni."],
+        ["JOM TEST: SAPU JARI", "Orang kata eyeliner murah cepat cair. Jom test dekat tangan."]
+      ],
+      "visual": ["close-up Kak Ain di cermin tandas ofis, eyeliner comot", "medium shot berpeluh di luar bangunan tengah hari", "hero shot pensel eyeliner dalam tangan, garisan kemas di belakang tangan", "half body senyum, mata kemas, pegang produk"],
+      "pengesahan": "'Kalis air/peluh' hanya boleh disebut sebagai ciri listing ('listing kata kalis peluh') — demo sebenar perlu footage Boss; AI demo = label Ilustrasi. Hook B: sahkan masih top ranking semasa siar.",
+      "hashtag": ["#eyelinermurah", "#makeupmalaysia"]
+    },
+    {
+      "id": "RL-0806", "slug": "bedak-kaxier-two-way",
+      "nama": "KAXIER Powder Two Way Cake (high coverage, oil control, matte)",
+      "kategori": "Beauty & Personal Care", "harga": "RM12.90", "terjual": "108.77K", "order7": "26.16K", "gmv": "RM1.40M",
+      "carian_listing": "KAXIER Powder Two Way Cake Pressed Powder",
+      "persona": "Kak Ain", "template": "B8 POV Pelanggan Cuba & Rekomen / SB01",
+      "audiens": "Wanita kulit berminyak, pekerja lapangan, pelajar",
+      "masalah": "Muka berkilat berminyak masa lunch — malu nak meeting petang.",
+      "demo": "Buka compact, tepuk span pada bahagian T-zone, tunjuk cermin compact.",
+      "manfaat": "Compact muat beg; touch-up 10 saat.",
+      "hooks": [
+        ["MUKA BERKILAT LEPAS LUNCH?", "Lepas lunch je, muka berkilat macam lepas goreng pisang?"],
+        ["TOUCH-UP 10 SAAT", "Ada meeting petang? Touch-up sepuluh saat je."],
+        ["108 RIBU ORANG DAH BELI", "Lebih seratus ribu unit terjual. Aku nak tahu kenapa."]
+      ],
+      "visual": ["close-up Kak Ain tengok cermin kereta, muka berkilat", "medium shot di kafeteria ofis, tisu lap minyak", "hero shot compact KAXIER terbuka, span di tangan", "half body di bilik meeting, muka matte, senyum yakin"],
+      "pengesahan": "Shade varian mesti ikut listing. Elak 'hilang jerawat'/'tutup jerawat 100%' — guna 'nampak lebih matte'. Hook C: angka terjual ikut paparan listing semasa siar.",
+      "hashtag": ["#bedakmurah", "#kulitberminyak"]
+    },
+    {
+      "id": "RL-0807", "slug": "deodoran-gosmell",
+      "nama": "GOSMELL spray deodoran semula jadi 90ML (ketiak, badan, kaki)",
+      "kategori": "Beauty & Personal Care", "harga": "RM13.00", "terjual": "149.27K", "order7": "13.03K", "gmv": "RM1.94M",
+      "carian_listing": "Spray Deodoran Semula Jadi GOSMELL 90ML",
+      "persona": "Abang Zack", "template": "SB01 Hook → Problem → Solution → CTA",
+      "audiens": "Lelaki aktif, rider, pekerja lapangan, budak futsal",
+      "masalah": "Bau badan/kasut lepas futsal atau seharian ride motor — segan masuk kereta kawan.",
+      "demo": "Sembur ke ketiak dan dalam kasut futsal, senyum lega.",
+      "manfaat": "Satu botol untuk ketiak dan kaki, saiz muat beg gym.",
+      "hooks": [
+        ["LEPAS FUTSAL, KASUT BAU?", "Lepas futsal, kasut bau sampai kawan tutup hidung?"],
+        ["RIDER, NI UNTUK KORANG", "Rider, seharian bawah panas — benda ni duduk dalam beg aku."],
+        ["SATU BOTOL, DUA TEMPAT", "Satu botol untuk ketiak dengan kasut. Senang."]
+      ],
+      "visual": ["close-up Abang Zack lepas futsal, kawan buat muka tutup hidung (lawak)", "medium shot tanggal kasut di bilik persalinan", "hero shot botol GOSMELL disembur ke dalam kasut", "half body segar, kemas, masuk kereta kawan"],
+      "pengesahan": "Kosmetik — tiada claim perubatan ('ubat bau badan', 'antibakteria 99%'). Sahkan kandungan/arah guna di listing.",
+      "hashtag": ["#baubadan", "#lelakikemas"]
+    },
+    {
+      "id": "RL-0808", "slug": "kaftan-tidur",
+      "nama": "BELLAHAZAHA Kaftan tidur wanita (tidak luntur warna)",
+      "kategori": "Muslim Fashion", "harga": "RM12.49", "terjual": "375.34K", "order7": "21.92K", "gmv": "RM4.69M",
+      "carian_listing": "BELLAHAZAHA Kaftan Dress Kaftan Tidur Perempuan",
+      "persona": "Kak Ain", "template": "T1 Pakai Produk Cara Natural / T9 Master 3-Scene",
+      "audiens": "Isteri, ibu, wanita 20–45; hadiah untuk mak",
+      "masalah": "Baju tidur panas melekat — malam Malaysia panas, tidur tak lena; baju murah cepat luntur.",
+      "demo": "Kak Ain dalam kaftan longgar, pusing sekali, kain jatuh ringan; tunjuk lipatan kain.",
+      "manfaat": "Longgar, ringan, boleh buka pintu terima parcel terus.",
+      "hooks": [
+        ["TIDUR PANAS MELEKAT?", "Malam panas, baju tidur melekat kat badan?"],
+        ["375 RIBU TERJUAL. KENAPA?", "Kaftan ni dah terjual lebih tiga ratus ribu helai. Aku tunjuk kenapa."],
+        ["POV: POSMEN KETUK PINTU", "POV: posmen ketuk pintu, kau tak payah tukar baju."]
+      ],
+      "visual": ["close-up Kak Ain bertudung sarung di rumah waktu malam, kipas berpusing, nampak rimas", "medium shot bilik tidur malam, baju tebal melekat", "hero shot kaftan bercorak dipakai, kain beralun", "half body buka pintu terima parcel, selesa dan sopan"],
+      "pengesahan": "Corak/warna ikut gambar listing; saiz 'free size' sahkan ukuran dada/panjang. 'Tidak luntur' = ciri listing sahaja.",
+      "hashtag": ["#kaftanmurah", "#bajutidur"]
+    },
+    {
+      "id": "RL-0809", "slug": "plastik-sampah-bms",
+      "nama": "BMS Garbamon plastik sampah gulung heavy duty (jumbo, tebal)",
+      "kategori": "Home Supplies", "harga": "RM7.96", "terjual": "114.57K", "order7": "16.30K", "gmv": "RM911.98K",
+      "carian_listing": "BMS Garbamon Garbage Bag Heavy duty on roll Jumbo",
+      "persona": "Kak Ain", "template": "HL3 Produk Kecil, Impak Besar / SB01",
+      "audiens": "Suri rumah, keluarga besar, penyewa rumah",
+      "masalah": "Plastik sampah koyak masa angkat — air sampah meleleh atas lantai dapur.",
+      "demo": "Tarik satu plastik dari gulungan, isi sampah berat, angkat tinggi tanpa koyak.",
+      "manfaat": "Gulungan senang tarik satu-satu; tebal untuk sampah dapur.",
+      "hooks": [
+        ["PLASTIK SAMPAH KOYAK LAGI?!", "Angkat sampah, plastik koyak, air meleleh. Siapa pernah?"],
+        ["16 RIBU ORDER SEMINGGU", "Plastik sampah ni enam belas ribu order seminggu. Ada sebab."],
+        ["JOM TEST: ISI PENUH", "Jom test, isi penuh sampah dapur, angkat tinggi."]
+      ],
+      "visual": ["close-up Kak Ain muka 'alamak' pegang plastik koyak", "medium shot lantai dapur kotor dengan tumpahan", "hero shot gulungan plastik hitam BMS, tarik sehelai", "half body angkat beg sampah penuh dengan yakin keluar rumah"],
+      "pengesahan": "Saiz & bilangan helai ikut varian listing. Elak claim 'takkan koyak' — guna 'lebih tebal dari plastik biasa yang aku pakai' hanya jika diuji; jika tidak, 'listing kata heavy duty'.",
+      "hashtag": ["#plastiksampah", "#rumahkemas"]
+    },
+    {
+      "id": "RL-0810", "slug": "perfume-bella-park",
+      "nama": "BELLA PARK Perfume Pink Edition",
+      "kategori": "Beauty & Personal Care (Fragrance)", "harga": "RM35.00", "terjual": "227.70K", "order7": "13.16K", "gmv": "RM7.97M",
+      "carian_listing": "BELLA PARK PERFUME PINK EDITION",
+      "persona": "Kak Ain", "template": "P3 POV Bila Orang Tanya Pakai Pewangi Apa / P11",
+      "audiens": "Wanita 18–35, hadiah 12.12 / hari jadi",
+      "masalah": "Pewangi murah hilang sebelum tengah hari; pewangi mahal tak mampu.",
+      "demo": "Sembur sekali di pergelangan tangan, kawan pejabat lalu dan tanya.",
+      "manfaat": "Harga mampu milik untuk hadiah; botol cantik untuk gift.",
+      "hooks": [
+        ["POV: KAWAN TANYA PAKAI APA", "POV: kawan ofis tanya, 'Kau pakai perfume apa ni?'"],
+        ["HADIAH 12.12 YANG SELAMAT", "Tak tahu nak hadiahkan apa 12.12? Ni pilihan selamat."],
+        ["227 RIBU BOTOL TERJUAL", "Dua ratus ribu lebih botol terjual. Aku nak bau sendiri."]
+      ],
+      "visual": ["close-up Kak Ain di meja ofis, rakan sekerja condong bertanya", "medium shot pagi tergesa, pewangi lama tak terasa", "hero shot botol pink Bella Park disembur di pergelangan", "half body berjalan yakin di lobi ofis, botol di tangan"],
+      "pengesahan": "Bau tidak boleh dibuktikan dalam video — jangan claim 'tahan 12 jam'. Pastikan listing kedai rasmi/asli (elak tiruan). Harga RM35 = Yield (komisen per unit lebih besar).",
+      "hashtag": ["#perfumemurah", "#hadiah1212"]
+    }
+  ],
+  "simpanan": [
+    "COLORKEY Luminous B5 facial sheet mask (RM25.80, 22.27K/7h)",
+    "SOLE EC-H11 jam tangan pintar (RM32.00, 6.77K/7h)",
+    "Botol minyak masak picit (RM3.92, 5.16K/7h)",
+    "Grill pan Korea non-stick (RM7.90, 5.79K/7h)",
+    "YUTE inner scarf anak tudung (RM10.00, 14.13K/7h)"
+  ]
+}
