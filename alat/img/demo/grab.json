@@ -1,0 +1,38 @@
+{
+ "out": "/home/claude/gengsibenih/video/demo-grab-ke-kerja.mp4",
+ "hook": [
+  "E-HAILING RM12 = RM15,840?",
+  "Ke kerja 22 hari sebulan"
+ ],
+ "cta": [
+  "KIRA TAMBANG KORANG",
+  "Kalkulator percuma · link di profil"
+ ],
+ "pin": "Kalkulator duit kecil PERCUMA · link di profil",
+ "label": "Angka contoh · watak rekaan · suara AI · bahan pendidikan, bukan nasihat pelaburan",
+ "suby": 1500,
+ "hookbg": 0.8,
+ "muzik": false,
+ "scenes": [
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/grab-1.jpg",
+   "say": "Dua belas ringgit sehari naik e-hailing ke kerja. Dua puluh dua hari, dua ratus enam puluh empat ringgit sebulan.",
+   "zoom": "in"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/grab-2.jpg",
+   "say": "Dulu aku ingat tambang tu kos wajib. Bila kira, lima tahun lima belas ribu lapan ratus empat puluh ringgit.",
+   "zoom": "out"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/grab-3.jpg",
+   "say": "Tukar kongsi kereta atau pengangkutan awam, purata lima ringgit sehari. Seratus sepuluh ringgit sebulan.",
+   "zoom": "in"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/grab-4.jpg",
+   "say": "Lima tahun enam ribu enam ratus. Bukan wajib tukar, cuma tahu nombornya. Save video ni. Kalkulator percuma, link di profil.",
+   "zoom": "out"
+  }
+ ]
+}

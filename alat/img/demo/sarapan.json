@@ -1,0 +1,38 @@
+{
+ "out": "/home/claude/gengsibenih/video/demo-sarapan-luar.mp4",
+ "hook": [
+  "SARAPAN RM7 = RM9,240?",
+  "Sekolah buka, rutin pagi bermula"
+ ],
+ "cta": [
+  "KIRA PAGI KORANG",
+  "Kalkulator percuma · link di profil"
+ ],
+ "pin": "Kalkulator duit kecil PERCUMA · link di profil",
+ "label": "Angka contoh · watak rekaan · suara AI · bahan pendidikan, bukan nasihat pelaburan",
+ "suby": 1500,
+ "hookbg": 0.8,
+ "muzik": false,
+ "scenes": [
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/sarapan-1.jpg",
+   "say": "Sarapan luar tujuh ringgit sehari, dua puluh dua hari. Seratus lima puluh empat ringgit sebulan.",
+   "zoom": "in"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/sarapan-2.jpg",
+   "say": "Dulu aku ingat sarapan tu kecil je. Lima tahun, sembilan ribu dua ratus empat puluh ringgit.",
+   "zoom": "out"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/sarapan-3.jpg",
+   "say": "Roti dan kopi di rumah, purata tiga ringgit. Enam puluh enam ringgit sebulan.",
+   "zoom": "in"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/sarapan-4.jpg",
+   "say": "Lima tahun tiga ribu sembilan ratus enam puluh. Sekali sekala makan luar, tak apa. Save video ni. Kalkulator percuma, link di profil.",
+   "zoom": "out"
+  }
+ ]
+}

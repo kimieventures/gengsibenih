@@ -1,0 +1,38 @@
+{
+ "out": "/home/claude/gengsibenih/video/demo-emas-dua-kedai.mp4",
+ "hook": [
+  "HARGA SAMA, RUGI 2 KALI?",
+  "Emas 10g, dua kedai"
+ ],
+ "cta": [
+  "TANYA DUA HARGA",
+  "Kalkulator percuma · link di profil"
+ ],
+ "pin": "Kalkulator dua harga emas PERCUMA · link di profil",
+ "label": "Angka contoh · watak rekaan · suara AI · bahan pendidikan, bukan nasihat pelaburan",
+ "suby": 1500,
+ "hookbg": 0.8,
+ "muzik": false,
+ "scenes": [
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/duakedai-1.jpg",
+   "say": "Kedai A jual empat ratus tujuh puluh segram, beli balik empat ratus empat puluh. Sepuluh gram, tiga ratus ringgit hilang serta-merta.",
+   "zoom": "in"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/duakedai-2.jpg",
+   "say": "Kedai B harga jual sama. Tapi beli balik empat ratus sepuluh. Enam ratus ringgit hilang. Dua kali ganda.",
+   "zoom": "out"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/duakedai-3.jpg",
+   "say": "Dulu aku tanya harga jual je. Kedai B, emas kena naik empat belas koma enam peratus baru pulang modal.",
+   "zoom": "in"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/duakedai-4.jpg",
+   "say": "Kedai A cuma enam koma lapan peratus. Harga jual sama tak bermakna kos sama. Save video ni. Kalkulator percuma, link di profil.",
+   "zoom": "out"
+  }
+ ]
+}

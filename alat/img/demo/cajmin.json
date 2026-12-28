@@ -1,0 +1,38 @@
+{
+ "out": "/home/claude/gengsibenih/video/demo-caj-minimum-broker.mp4",
+ "hook": [
+  "CAJ MINIMUM RM8 VS RM3?",
+  "1 lot RM300, kos lain-lain"
+ ],
+ "cta": [
+  "SEMAK CAJ BROKER",
+  "Kalkulator percuma · link di profil"
+ ],
+ "pin": "Kalkulator kos 1 lot PERCUMA · link di profil",
+ "label": "Angka contoh · watak rekaan · suara AI · bahan pendidikan, bukan nasihat pelaburan",
+ "suby": 1500,
+ "hookbg": 0.8,
+ "muzik": false,
+ "scenes": [
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/cajmin-1.jpg",
+   "say": "Satu lot, harga tiga ringgit. Modal tiga ratus ringgit. Caj minimum lapan ringgit, kos beli sembilan ringgit sembilan sen.",
+   "zoom": "in"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/cajmin-2.jpg",
+   "say": "Dulu aku cuma tengok peratus brokeraj. Rupanya untuk belian kecil, caj minimum yang menentukan. Kena naik enam koma satu peratus baru pulang modal.",
+   "zoom": "out"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/cajmin-3.jpg",
+   "say": "Belian sama, caj minimum tiga ringgit. Kos beli empat ringgit sembilan sen.",
+   "zoom": "in"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/cajmin-4.jpg",
+   "say": "Perlu naik dua koma tujuh peratus sahaja. Semak caj minimum broker korang dulu. Save video ni. Kalkulator percuma, link di profil.",
+   "zoom": "out"
+  }
+ ]
+}

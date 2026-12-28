@@ -1,0 +1,38 @@
+{
+ "out": "/home/claude/gengsibenih/video/demo-etf-rm200-azam.mp4",
+ "hook": [
+  "ETF RM200, KOS 4.9%?",
+  "Azam 2027: mula melabur"
+ ],
+ "cta": [
+  "KIRA SEBELUM BELI",
+  "Kalkulator percuma · link di profil"
+ ],
+ "pin": "Kalkulator kos 1 lot PERCUMA · link di profil",
+ "label": "Angka contoh · watak rekaan · suara AI · bahan pendidikan, bukan nasihat pelaburan",
+ "suby": 1500,
+ "hookbg": 0.8,
+ "muzik": false,
+ "scenes": [
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/etf200-1.jpg",
+   "say": "Azam tahun baru, mula ETF. Dua lot, satu ringgit seunit. Modal dua ratus ringgit. Kos beli sembilan ringgit tujuh puluh sen.",
+   "zoom": "in"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/etf200-2.jpg",
+   "say": "Dulu aku tak tahu ETF ada SST lapan peratus atas brokeraj. Kos makan empat koma sembilan peratus. Perlu naik sembilan koma tujuh peratus baru pulang modal.",
+   "zoom": "out"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/etf200-3.jpg",
+   "say": "Kumpul dulu sampai sepuluh lot, seribu ringgit. Kos sembilan ringgit sembilan puluh empat sen.",
+   "zoom": "in"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/etf200-4.jpg",
+   "say": "Perlu naik dua peratus sahaja. Mula kecil boleh, tapi kira saiz belian dulu. Save video ni. Kalkulator percuma, link di profil.",
+   "zoom": "out"
+  }
+ ]
+}

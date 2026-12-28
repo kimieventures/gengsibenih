@@ -1,0 +1,38 @@
+{
+ "out": "/home/claude/gengsibenih/video/demo-azam-rm10-sehari.mp4",
+ "hook": [
+  "RM10 SEHARI = RM18,000?",
+  "Azam 2027 yang boleh dikira"
+ ],
+ "cta": [
+  "KIRA AZAM KORANG",
+  "Kalkulator percuma · link di profil"
+ ],
+ "pin": "Kalkulator duit kecil PERCUMA · link di profil",
+ "label": "Angka contoh · watak rekaan · suara AI · bahan pendidikan, bukan nasihat pelaburan",
+ "suby": 1500,
+ "hookbg": 0.8,
+ "muzik": false,
+ "scenes": [
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/azam10-1.jpg",
+   "say": "Sepuluh ringgit sehari, tiga puluh hari. Tiga ratus ringgit sebulan.",
+   "zoom": "in"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/azam10-2.jpg",
+   "say": "Dulu aku ingat azam simpan duit kena tunggu gaji naik. Rupanya sepuluh ringgit sehari, lima tahun jadi lapan belas ribu ringgit.",
+   "zoom": "out"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/azam10-3.jpg",
+   "say": "Tak larat sepuluh? Mula lima ringgit sehari. Setahun seribu lapan ratus.",
+   "zoom": "in"
+  },
+  {
+   "img": "/home/claude/gengsibenih/alat/img/demo/azam10-4.jpg",
+   "say": "Lima tahun sembilan ribu ringgit. Azam yang ada nombor, senang nak ikut. Save video ni. Kalkulator percuma, link di profil.",
+   "zoom": "out"
+  }
+ ]
+}
