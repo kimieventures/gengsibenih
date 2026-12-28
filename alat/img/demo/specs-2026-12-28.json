@@ -1,0 +1,37 @@
+[
+{"name":"azam10","v":"kecil","shots":[
+ {"set":{"k-rm":"10","k-hari":"30"},"circle":"k-bulan","tunas":"T_idea.png"},
+ {"set":{"k-rm":"10","k-hari":"30"},"circle":"k-5","tunas":"T_shock.png"},
+ {"set":{"k-rm":"5","k-hari":"30"},"circle":"k-tahun","tunas":"T_kanta.png"},
+ {"set":{"k-rm":"5","k-hari":"30"},"circle":"k-5","tunas":"T_thumb.png"}]},
+{"name":"cajmin","v":"lot","shots":[
+ {"set":{"l-harga":"3","l-lot":"1","l-min":"8"},"circle":"l-kos","tunas":"T_kanta.png"},
+ {"set":{"l-harga":"3","l-lot":"1","l-min":"8"},"circle":"l-bep","tunas":"T_shock.png"},
+ {"set":{"l-harga":"3","l-lot":"1","l-min":"3"},"circle":"l-kos","tunas":"T_idea.png"},
+ {"set":{"l-harga":"3","l-lot":"1","l-min":"3"},"circle":"l-bep","tunas":"T_thumb.png"}]},
+{"name":"duakedai","v":"emas","shots":[
+ {"set":{"e-jual":"470","e-beli":"440","e-gram":"10"},"circle":"e-beza","tunas":"T_kanta.png"},
+ {"set":{"e-jual":"470","e-beli":"410","e-gram":"10"},"circle":"e-beza","tunas":"T_shock.png"},
+ {"set":{"e-jual":"470","e-beli":"410","e-gram":"10"},"circle":"e-bep","tunas":"T_cemas.png"},
+ {"set":{"e-jual":"470","e-beli":"440","e-gram":"10"},"circle":"e-bep","tunas":"T_thumb.png"}]},
+{"name":"grab","v":"kecil","shots":[
+ {"set":{"k-rm":"12","k-hari":"22"},"circle":"k-bulan","tunas":"T_phone.png"},
+ {"set":{"k-rm":"12","k-hari":"22"},"circle":"k-5","tunas":"T_shock.png"},
+ {"set":{"k-rm":"5","k-hari":"22"},"circle":"k-bulan","tunas":"T_idea.png"},
+ {"set":{"k-rm":"5","k-hari":"22"},"circle":"k-5","tunas":"T_thumb.png"}]},
+{"name":"etf200","v":"etf","shots":[
+ {"set":{"l-harga":"1","l-lot":"2"},"circle":"l-kos","tunas":"T_kanta.png"},
+ {"set":{"l-harga":"1","l-lot":"2"},"circle":"l-bep","tunas":"T_shock.png"},
+ {"set":{"l-harga":"1","l-lot":"10"},"circle":"l-kos","tunas":"T_idea.png"},
+ {"set":{"l-harga":"1","l-lot":"10"},"circle":"l-bep","tunas":"T_thumb.png"}]},
+{"name":"sarapan","v":"kecil","shots":[
+ {"set":{"k-rm":"7","k-hari":"22"},"circle":"k-bulan","tunas":"T_kanta.png"},
+ {"set":{"k-rm":"7","k-hari":"22"},"circle":"k-5","tunas":"T_shock.png"},
+ {"set":{"k-rm":"3","k-hari":"22"},"circle":"k-bulan","tunas":"T_idea.png"},
+ {"set":{"k-rm":"3","k-hari":"22"},"circle":"k-5","tunas":"T_thumb.png"}]},
+{"name":"limasen","v":"lot","shots":[
+ {"set":{"l-harga":"0.50","l-lot":"2"},"circle":"l-kos","tunas":"T_kanta.png"},
+ {"set":{"l-harga":"0.50","l-lot":"2"},"circle":"l-bep","tunas":"T_shock.png"},
+ {"set":{"l-harga":"0.50","l-lot":"20"},"circle":"l-kos","tunas":"T_idea.png"},
+ {"set":{"l-harga":"0.50","l-lot":"20"},"circle":"l-bep","tunas":"T_thumb.png"}]}
+]
